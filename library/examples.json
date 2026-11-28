@@ -1,0 +1,103 @@
+{
+  "format": "shruti-guru-playlists",
+  "version": 1,
+  "playlists": [
+    {
+      "name": "Shruti Guru examples",
+      "items": [
+        {
+          "url": "https://www.youtube.com/watch?v=kvtYYBQ4q70",
+          "videoId": "kvtYYBQ4q70",
+          "label": "Kaushik Dhawni Vilambit Jod",
+          "track": {
+            "format": "avartan-track",
+            "version": 2,
+            "title": "Kaushik Dhawni Vilambit Jod",
+            "audio": "youtube:kvtYYBQ4q70",
+            "table": {
+              "title": "Kaushik Dhawni Vilambit Jod",
+              "markers": [
+                {
+                  "label": "Avartan 1",
+                  "time": 88
+                },
+                {
+                  "label": "Avartan 2",
+                  "time": 136
+                },
+                {
+                  "label": "Avartan 3",
+                  "time": 184
+                },
+                {
+                  "label": "Avartan 4",
+                  "time": 232
+                },
+                {
+                  "label": "Avartan 5",
+                  "time": 280
+                },
+                {
+                  "label": "Avartan 6",
+                  "time": 328
+                },
+                {
+                  "label": "Avartan 7",
+                  "time": 376
+                },
+                {
+                  "label": "Avartan 8",
+                  "time": 424
+                },
+                {
+                  "label": "Avartan 9",
+                  "time": 472
+                },
+                {
+                  "label": "Avartan 10",
+                  "time": 520
+                },
+                {
+                  "label": "Avartan 11",
+                  "time": 568
+                },
+                {
+                  "label": "Avartan 12",
+                  "time": 616
+                },
+                {
+                  "label": "Avartan 13",
+                  "time": 664
+                },
+                {
+                  "label": "Avartan 14",
+                  "time": 712
+                },
+                {
+                  "label": "Avartan 15",
+                  "time": 760
+                },
+                {
+                  "label": "Avartan 16",
+                  "time": 808
+                }
+              ],
+              "groups": [
+                {
+                  "name": "Alaap",
+                  "startTime": 88
+                },
+                {
+                  "name": "Jod",
+                  "startTime": 232
+                }
+              ],
+              "bpm": 15,
+              "beatsPerSection": 12
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
