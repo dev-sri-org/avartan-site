@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Track library — Avartan</title>
+<meta name="description" content="Ready-made practice tracks for Avartan — Taal Practice: taal, sam, avartans and saṃchaya already marked. Load one with a link and start practising.">
+<link rel="icon" href="icon-128.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<main class="library">
+<header class="hero">
+  <img src="icon-128.png" width="72" height="72" alt="">
+  <div>
+    <h1>Track library <span class="deva">संग्रह</span></h1>
+    <p class="lead">Ready-made practice tracks: the taal, sam, avartans and saṃchaya are already marked, so you can loop, slow down and practise straight away.</p>
+  </div>
+</header>
+
+<details class="howto" open>
+  <summary>How to load a track</summary>
+  <ol>
+    <li>Install <a href="./">Avartan</a> and open any video page.</li>
+    <li>Click <strong>Copy link</strong> on a track below.</li>
+    <li>In Avartan, open the <strong>🎵 Playlists</strong> pane (in version 1.0.0: ⚙️ › Playlists), paste the link into <em>Load a shared playlist</em> and click <strong>Load</strong>.</li>
+    <li>The tracks appear in your playlists; press ▶ to play. They are kept on your computer, and your own changes are saved with them.</li>
+  </ol>
+</details>
+
+<div class="lib-filters" role="search">
+  <input id="q" type="search" placeholder="Search raag, taal, artist, title…" aria-label="Search the library">
+  <select id="f-taal" aria-label="Taal"><option value="">All taals</option></select>
+  <select id="f-laya" aria-label="Laya"><option value="">All layas</option></select>
+  <select id="f-type" aria-label="Type"><option value="">All types</option></select>
+</div>
+<p id="count" class="muted" aria-live="polite">Loading the library…</p>
+<div id="entries"></div>
+
+<h2>Suggest a track</h2>
+<p>The library is curated for now. If you've marked up a recording that others would find useful, export it from the Playlists pane (tick it, then 📥) and <a href="https://github.com/dev-sri-org/avartan-site/issues/new?template=suggest-a-track.yml">suggest it here</a>. Please only suggest tracks for recordings you have the right to share, or that are publicly available.</p>
+
+<footer>
+  <a href="./">Avartan</a> ·
+  <a href="raag-prastuti.html">Raag Prastuti</a> ·
+  <a href="privacy.html">Privacy policy</a> ·
+  <a href="https://github.com/dev-sri-org/avartan-site/issues">Feedback &amp; support</a>
+</footer>
+</main>
+<script src="library.js"></script>
+</body>
+</html>

@@ -70,3 +70,34 @@ section { scroll-margin-top: 16px; }
 }
 .part-sub { margin-top: 0.6em; color: var(--muted); }
 .part-sub > .deva:first-child { margin-left: 0; font-size: 1.05em; }
+
+/* ---- Track library ---- */
+.library { max-width: 880px; }
+.howto { margin: 24px 0 18px; padding: 10px 18px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; font-size: 0.95rem; }
+.howto summary { cursor: pointer; color: var(--gold); font-weight: 600; }
+.howto ol { margin: 8px 0 4px; padding-left: 1.4em; }
+.lib-filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 6px; }
+.lib-filters input, .lib-filters select { font: inherit; font-size: 0.95rem; color: var(--fg); background: #120e0b; border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 8px; padding: 7px 10px; }
+.lib-filters input { flex: 1 1 260px; }
+.lib-filters input:focus, .lib-filters select:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+.lib-card { margin: 14px 0; padding: 14px 18px 12px; background: rgba(255, 255, 255, 0.04); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; scroll-margin-top: 16px; }
+.lib-card:target { border-color: var(--gold); }
+.lib-head { display: flex; align-items: baseline; gap: 12px; }
+.lib-head h3 { margin: 0; font-size: 1.15rem; flex: 1; }
+.lib-n { font-size: 0.85rem; white-space: nowrap; }
+.lib-card p { margin: 8px 0; font-size: 0.95rem; }
+.lib-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.lib-tag { font-size: 0.78rem; padding: 2px 9px; border-radius: 999px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.14); }
+.lib-tag-taal { background: rgba(255, 106, 54, 0.14); border-color: rgba(255, 106, 54, 0.45); }
+.lib-tag-raag { background: rgba(255, 210, 122, 0.14); border-color: rgba(255, 210, 122, 0.45); }
+.lib-tag-laya { background: rgba(95, 211, 138, 0.12); border-color: rgba(95, 211, 138, 0.4); }
+.lib-tracks { margin: 6px 0 10px; padding-left: 1.2em; font-size: 0.92rem; }
+.lib-tracks li { margin: 3px 0; }
+.lib-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
+.lib-spacer { flex: 1; }
+.lib-by { font-size: 0.85rem; }
+.lib-btn { font: inherit; font-size: 0.88rem; padding: 5px 12px; border-radius: 8px; border: 1px solid rgba(255, 255, 255, 0.22); background: rgba(255, 255, 255, 0.07); color: var(--fg); text-decoration: none; cursor: pointer; }
+.lib-btn:hover { background: rgba(255, 255, 255, 0.13); }
+.lib-primary { background: var(--accent); border-color: var(--accent); color: #1c1612; font-weight: 600; }
+.lib-primary:hover { background: #ff8457; }
+.lib-support { border-color: rgba(255, 210, 122, 0.5); }

@@ -1,0 +1,57 @@
+name: Suggest a track
+description: Suggest a practice track or playlist for the Avartan library
+title: "Track: "
+labels: ["library"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing! Export your playlist from Avartan's Playlists pane (tick it, then 📥) and attach the `.json` file below.
+        Please only suggest tracks for recordings you have the right to share, or that are publicly available.
+  - type: input
+    id: title
+    attributes:
+      label: Title
+      placeholder: "Raag Yaman — vilambit Ektaal bandish"
+    validations:
+      required: true
+  - type: input
+    id: raag
+    attributes:
+      label: Raag (if any)
+  - type: input
+    id: laya
+    attributes:
+      label: Laya
+      placeholder: "Vilambit / Madhya / Drut"
+  - type: input
+    id: artist
+    attributes:
+      label: Artist / recording
+      description: Whose recording is it? Link the video if you like.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: One or two sentences on what it's good for practising.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit as
+      description: Your name as it should appear ("curated by …"), and optionally a website or a support link (Ko-fi, UPI page).
+  - type: textarea
+    id: file
+    attributes:
+      label: Playlist file
+      description: Drag the exported .json file here.
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: Sharing
+      options:
+        - label: The recording is publicly available or I have the right to share notes on it, and I'm happy for this track to be listed in the library.
+          required: true
