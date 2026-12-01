@@ -11,7 +11,7 @@
 <main>
 <p><a href="./">← Avartan</a></p>
 <h1>Privacy policy</h1>
-<p class="muted">Last updated: 28 November 2026</p>
+<p class="muted">Last updated: 1 December 2026</p>
 
 <p>Avartan — Taal Practice is a browser extension for practising Indian classical music with video recordings. It is built to work entirely on your own computer.</p>
 
@@ -24,10 +24,15 @@
 <h2>Network requests</h2>
 <ul>
   <li><strong>Loading from a link.</strong> When you paste a link (in the Playlists pane, or <em>Settings › Files › Load from a link</em>), the extension downloads that file, without cookies — and, for a library composition, the video file it names next to it. Only those addresses are contacted.</li>
-  <li><strong>The library.</strong> When you open the Library tab of the Playlists pane, or press ⟳ Refresh there (and at most once a day after that), the extension downloads the library’s list (<code>dev-sri-org.github.io/avartan-site/library/index.json</code>), without cookies. The videos and compositions you choose to import are then downloaded from the same site. Nothing about you or your practice is sent; GitHub Pages, which hosts the library, may keep ordinary web server logs.</li>
-  <li><strong>Links you open.</strong> Notation links, playlist videos and the optional “Sponsor a chai” link open in your browser like any other link; the sites you visit have their own privacy policies.</li>
+  <li><strong>The library.</strong> The extension downloads the library’s list (<code>dev-sri-org.github.io/avartan-site/library/index.json</code>) and its raag and taal reference lists (<code>raags.json</code> and <code>taals.json</code> in the same folder), without cookies:
+    <ul>
+      <li>when you open the Library tab of the Playlists pane (at most once a day), or press ⟳ Refresh there or in ℹ️ Raag &amp; Taal;</li>
+      <li>once, if you open ℹ️ Raag &amp; Taal, or pick a composition that names a raag, before the raag and taal lists have been downloaded.</li>
+    </ul>
+    The lists are then kept on your computer. The videos and compositions you choose to import are downloaded from the same site. These are the same files for everyone: nothing about you or your practice is sent. GitHub Pages, which hosts the library, may keep ordinary web server logs (such as your IP address), as any website does.</li>
+  <li><strong>Links you open.</strong> Notation links, playlist videos, the user guide and the optional “Sponsor a chai” link open in your browser like any other link; the sites you visit have their own privacy policies.</li>
 </ul>
-<p>The extension makes no other network requests.</p>
+<p>The extension makes no other network requests. It never sends what you watch, your settings or your practice data anywhere.</p>
 
 <h2>Files you save or share</h2>
 <p>Track, playlist and composition files are only created when you click a download button, and only go where you put them. If you host them publicly (for example on GitHub Pages), anyone with the link can read them.</p>

@@ -168,3 +168,19 @@ a.rt-tab { text-decoration: none; display: inline-block; }
 .rt-thaat-raags { display: flex; flex-wrap: wrap; gap: 2px 8px; margin-top: 6px; font-size: 0.95rem; }
 .rt-tag-link { text-decoration: none; color: var(--fg); }
 .rt-tag-link:hover { border-color: var(--gold); }
+
+/* ---- User guide ---- */
+.guide h3 { font-size: 1.15rem; color: var(--gold); }
+.guide section > h3:first-child { margin-top: 1.6em; }
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 18px 0 6px; font-size: 0.95rem; }
+.cta { display: inline-block; padding: 10px 20px; border-radius: 10px; background: var(--accent); color: #1c1612; font-weight: 700; text-decoration: none; }
+.cta:hover { background: #ff8457; }
+.shot { margin: 26px 0 18px; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid rgba(255, 255, 255, 0.12); box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45); }
+.shot.narrow img { max-width: 360px; margin: 0 auto; }
+.shot figcaption { margin-top: 8px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+.guide .card h3 { font-size: 1.02rem; }
+.guide .card ol { font-size: 0.93rem; }
+kbd { display: inline-block; min-width: 1.6em; padding: 1px 6px; border-radius: 5px; border: 1px solid rgba(255, 255, 255, 0.25); border-bottom-width: 2px; background: rgba(255, 255, 255, 0.06); font: 0.85em ui-monospace, Consolas, monospace; text-align: center; }
+.guide .toc strong { display: block; margin-top: 8px; }
+.guide .toc div > strong:first-child { margin-top: 0; }
