@@ -34,7 +34,8 @@
       "offset": 0,
       "bMatra": 1,
       "subdiv": 1,
-      "clickMode": "off"
+      "clickMode": "off",
+      "readOnly": true
     },
     "table": {
       "title": "Vilambit Ek Taal — E Scale, 15 BPM",

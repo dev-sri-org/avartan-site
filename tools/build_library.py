@@ -122,7 +122,7 @@ def check_composition(path, vid, taal_of_video):
         'avartans': avartans,
         'file': rel,
         'version': version_of(c),
-    }
+    } | ({'readOnly': True} if c.get('readOnly') is True else {})
 
 
 def track_facts(track):
@@ -218,6 +218,9 @@ def main():
             'updated': prev['updated'] if prev and prev.get('version') == version else today,
             'compositions': [{k: c[k] for k in c if k != 'taal'} for c in comps],
         }
+        # read-only: its taal, tempo, sam and avartans can't be changed in Avartan
+        if (track.get('settings') or {}).get('readOnly') is True:
+            entry['readOnly'] = True
         entry['laya'] = as_list(entry['laya'])
         entry['tags'] = as_list(entry['tags'])
         videos.append(entry)

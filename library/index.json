@@ -2,7 +2,7 @@
   "format": "avartan-library-index",
   "version": 1,
   "name": "Avartan library",
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "videos": [
     {
       "videoId": "kvtYYBQ4q70",
@@ -107,9 +107,10 @@
       "avartans": 38,
       "sanchay": 10,
       "file": "videos/_sUlkwS77Ck/video.json",
-      "version": "4bad840a88a8",
-      "updated": "2026-11-30",
-      "compositions": []
+      "version": "3688fc1db24a",
+      "updated": "2026-12-01",
+      "compositions": [],
+      "readOnly": true
     }
   ]
 }
