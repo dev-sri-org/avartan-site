@@ -1,0 +1,201 @@
+{
+  "format": "avartan-notation",
+  "version": 1,
+  "videoId": "KNF9l0XR_uU",
+  "video": "../video.json",
+  "id": "kaushik-dhwani-practice",
+  "title": "Raag Kaushik Dhwani — practice",
+  "raag": "Kaushik Dhwani",
+  "taal": "teentaal",
+  "kind": "composition",
+  "cycle": true,
+  "author": "Avartan",
+  "laya": [
+    "Madhya"
+  ],
+  "tags": [
+    "alankar",
+    "sargam",
+    "dugun",
+    "chaugun"
+  ],
+  "description": "Alankars in Raag Kaushik Dhwani (aroh S G M D N S', avroh S' N D M G S; vadi Ma, samvadi Sa) in Teentaal, each played twice: 1-, 2-, 3- and 4-note groups, zigzag, meend and gamak in thah (one note per matra), then in dugun (two per matra), then in chaugun (four per matra; not meend and gamak). The set goes round again until the recording ends.",
+  "sanchay": [
+    {
+      "name": "1-note · thah",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "Aroh and avroh, one note per matra.",
+      "avartans": [
+        "S G M D N S' : : S' N D M G S : :"
+      ]
+    },
+    {
+      "name": "2-note · thah",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "Pairs going up and coming down: N,S SG GM MD DN NS′ · S′N ND DM MG GS SN,.",
+      "avartans": [
+        "N, S S G G M M D D N N S' : : : :",
+        "S' N N D D M M G G S S N, S : : :"
+      ]
+    },
+    {
+      "name": "3-note · thah",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "Groups of three: SGM GMD MDN DNS′ · S′ND NDM DMG MGS.",
+      "avartans": [
+        "S G M G M D M D N D N S' : : : :",
+        "S' N D N D M D M G M G S : : : :"
+      ]
+    },
+    {
+      "name": "4-note · thah",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "Groups of four: SGMD GMDN MDNS′ · S′NDM NDMG DMGS.",
+      "avartans": [
+        "S G M D G M D N M D N S' : : : :",
+        "S' N D M N D M G D M G S : : : :"
+      ]
+    },
+    {
+      "name": "Zigzag · thah",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "Up two, back one: SM GD MN DS′, then down the same way.",
+      "avartans": [
+        "S M G D M N D S' S' D N M D G M S"
+      ]
+    },
+    {
+      "name": "Meend · thah",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "Glide between neighbouring notes, holding each glide over two matras.",
+      "avartans": [
+        "(G : M) : (M : D) : (D : N) : (N : S') :",
+        "(S' : N) : (N : D) : (D : M) : (M : G) :"
+      ]
+    },
+    {
+      "name": "Gamak · thah",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "A gamak on each note, up to Sa and back.",
+      "avartans": [
+        "G~ : M~ : D~ : N~ : S'~ : : : - - - -",
+        "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+      ]
+    },
+    {
+      "name": "1-note · dugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "2 notes per matra.",
+      "avartans": [
+        "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+      ]
+    },
+    {
+      "name": "2-note · dugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "2 notes per matra.",
+      "avartans": [
+        "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+      ]
+    },
+    {
+      "name": "3-note · dugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "2 notes per matra.",
+      "avartans": [
+        "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+      ]
+    },
+    {
+      "name": "4-note · dugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "2 notes per matra.",
+      "avartans": [
+        "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+      ]
+    },
+    {
+      "name": "Zigzag · dugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "2 notes per matra.",
+      "avartans": [
+        "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+      ]
+    },
+    {
+      "name": "Meend · dugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "2 notes per matra.",
+      "avartans": [
+        "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+      ]
+    },
+    {
+      "name": "Gamak · dugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "2 notes per matra.",
+      "avartans": [
+        "G~M~ D~N~ S'~S'~ N~D~ M~G~ SS G~M~ D~N~ S'~S'~ N~D~ M~G~ SS : : : :"
+      ]
+    },
+    {
+      "name": "1-note · chaugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "4 notes per matra.",
+      "avartans": [
+        "SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS :"
+      ]
+    },
+    {
+      "name": "2-note · chaugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "4 notes per matra.",
+      "avartans": [
+        "N,SSG GMMD DNNS' S'NND DMMG GSSN, N,SSG GMMD DNNS' S'NND DMMG GSSN, : : : :"
+      ]
+    },
+    {
+      "name": "3-note · chaugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "4 notes per matra.",
+      "avartans": [
+        "SGMG MDMD NDNS' S'NDN DMDM GMGS SGMG MDMD NDNS' S'NDN DMDM GMGS : : : :"
+      ]
+    },
+    {
+      "name": "4-note · chaugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "4 notes per matra.",
+      "avartans": [
+        "SGMD GMDN MDNS' S'NDM NDMG DMGS SGMD GMDN MDNS' S'NDM NDMG DMGS : : : :"
+      ]
+    },
+    {
+      "name": "Zigzag · chaugun",
+      "ang": "alankar",
+      "repeat": 2,
+      "note": "4 notes per matra.",
+      "avartans": [
+        "SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS"
+      ]
+    }
+  ]
+}

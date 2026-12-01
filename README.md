@@ -1,64 +1,77 @@
-# Avartan — website and track library
+# Avartan — website and library
 
 Public site for the Avartan — Taal Practice browser extension, served by GitHub Pages at
 https://dev-sri-org.github.io/avartan-site/
 
 - `index.html`: landing page
-- `library.html` + `library.js`: the track library, listing `library/catalog.json`
+- `library.html` + `library.js`: the library on the web (reads `library/index.json`)
 - `raag-prastuti.html`: Raag Prastuti compendium
 - `privacy.html`: privacy policy (linked from the Chrome Web Store listing)
-- `library/`: the shared track and playlist files, and `catalog.json`
-- `tools/build_catalog.py`: checks the library and fills in track details
+- `library/`: the library (below)
+- `tools/build_library.py`: checks the library and writes `library/index.json`
 
-## Adding a track to the library
+## The library
 
-1. In the extension, tick the playlist in the Playlists pane and click 📥.
-   The file includes the tracks (taal, sam, avartans, saṃchaya) for its videos.
-2. Copy the file into `library/` with a short, lowercase name, e.g.
-   `library/yaman-vilambit-ektaal.json`.
-3. Add an entry to `entries` in `library/catalog.json`. Write only these
-   fields by hand:
+One folder per YouTube video:
 
-   ```json
-   {
-     "id": "yaman-vilambit-ektaal",
-     "file": "yaman-vilambit-ektaal.json",
-     "title": "Raag Yaman, vilambit Ektaal",
-     "description": "One or two sentences: what it is good for practising.",
-     "type": "Bandish",
-     "raag": "Yaman",
-     "laya": ["Vilambit"],
-     "scale": "C#",
-     "artist": "Whose recording it is",
-     "curator": "Who marked it up",
-     "curatorUrl": "https://…",
-     "supportUrl": "https://ko-fi.com/…",
-     "tags": ["bandish"],
-     "added": "2026-12-01"
-   }
-   ```
+```
+library/
+  index.json                          generated: every video and its compositions
+  videos/
+    <videoId>/
+      video.json                      the video file
+      compositions/
+        <composition-id>.json         one file per composition
+  demo.json, examples.json            old playlist files (Avartan 1.0 loads them by link)
+```
 
-   `id`, `file`, `title`, `description`, `curator` and `added` are required;
-   leave the others empty (`""` or `[]`) if they don't apply. Use the same
-   words for `type` and `laya` across entries (e.g. Practice track, Bandish,
-   Recording; Vilambit, Madhya, Drut): they become the page's filters.
-4. Run `python tools/build_catalog.py`. It adds each entry's `kind`, `taal`
-   and `tracks` (title, video, taal, BPM, avartans) from its file, sorts the
-   entries newest first, and reports anything wrong. Fix it until it says
-   0 problems.
-5. Commit and push; the library page updates within a minute or two.
+**`video.json`** (`"format": "avartan-video"`) holds the video's *track*
+(taal, tempo, sam, avartans, sanchay — what Avartan's ⚙️ › Files › ⬇ Save
+track writes) and what's said about it, written by hand:
 
-Link to one entry: `library.html#<id>`; to a search: `library.html?q=yaman`.
+```json
+{
+  "format": "avartan-video", "version": 1,
+  "videoId": "KNF9l0XR_uU",
+  "title": "Teen Taal — E Scale, 120 BPM",
+  "description": "One or two sentences.",
+  "type": "Practice track", "raag": "", "laya": ["Madhya"], "scale": "E",
+  "artist": "", "curator": "Avartan", "curatorUrl": "https://…", "supportUrl": "https://…",
+  "tags": ["beginner"], "added": "2026-11-28",
+  "track": { "format": "avartan-track", "version": 2, "audio": "youtube:KNF9l0XR_uU", "settings": {…}, "table": {…} },
+  "compositions": [ … kept up to date by build_library.py … ]
+}
+```
+
+**A composition** is an Avartan notation file (`"format": "avartan-notation"`)
+for that video: write it in Avartan (⚙️ › Composition, then ⬇ Download), or
+with a script (e.g. `tools/make_kaushik_dhwani_practice.py` in the extension
+repo). Add `"video": "../video.json"` so that loading the composition's link
+alone also brings its video; `laya` and `tags` (lists) help people find it.
+
+### Adding to the library
+
+1. A new video: make `library/videos/<videoId>/` and write its `video.json`
+   (the track from ⚙️ › Files › ⬇ Save track goes under `"track"`).
+2. A new composition: put its file in `library/videos/<videoId>/compositions/`.
+3. Run `python tools/build_library.py`. It checks everything (formats, video
+   ids, matra counts per avartan, that every avartan is in a sanchay…), updates
+   each `video.json`'s composition list, and writes `library/index.json` with a
+   version per video and composition (so Avartan can say "Update available").
+   Fix anything it reports until it says 0 problems.
+4. Commit and push; the library page and the extension's Library tab show the
+   change after a refresh.
+
+Links: a video's `video.json` link, pasted into Avartan, offers its compositions
+to choose from; a composition's link loads it (and its video, if needed). On the
+web page: `library.html#<videoId>` and `library.html?q=yaman`.
 
 ## Suggestions
 
-People can suggest tracks with the *Suggest a track* issue form
-(`.github/ISSUE_TEMPLATE/suggest-a-track.yml`), attaching their exported
-file. Review it, then add it as above with their credit.
-
-Opening it up later: contributors send a pull request that adds the file and
-the catalog entry. `tools/build_catalog.py` exits with an error when
-something is wrong, so it can run as a GitHub Actions check on each pull
-request.
+People can suggest videos and compositions with the *Suggest a track* issue
+form (`.github/ISSUE_TEMPLATE/suggest-a-track.yml`), attaching their files.
+Opening it up later: contributors send a pull request adding a composition file
+(or a video folder); `tools/build_library.py` exits with an error when something
+is wrong, so it can run as a GitHub Actions check on each pull request.
 
 Feedback and support: open an issue in this repository.

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Track library — Avartan</title>
-<meta name="description" content="Ready-made practice tracks for Avartan — Taal Practice: taal, sam, avartans and saṃchaya already marked. Load one with a link and start practising.">
+<title>Library — Avartan</title>
+<meta name="description" content="Practice videos for Avartan — Taal Practice, with taal, sam, avartans and sanchay already marked, and compositions (notes per matra) to practise on them.">
 <link rel="icon" href="icon-128.png">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -13,32 +13,32 @@
 <header class="hero">
   <img src="icon-128.png" width="72" height="72" alt="">
   <div>
-    <h1>Track library <span class="deva">संग्रह</span></h1>
-    <p class="lead">Ready-made practice tracks: the taal, sam, avartans and saṃchaya are already marked, so you can loop, slow down and practise straight away.</p>
+    <h1>Library <span class="deva">संग्रह</span></h1>
+    <p class="lead">Practice videos with the taal, sam, avartans and sanchay already marked — and compositions for them: the notes of each matra, shown as the video plays.</p>
   </div>
 </header>
 
 <details class="howto" open>
-  <summary>How to load a track</summary>
+  <summary>How to use the library</summary>
   <ol>
     <li>Install <a href="./">Avartan</a> and open any video page.</li>
-    <li>Click <strong>Copy link</strong> on a track below.</li>
-    <li>In Avartan, open the <strong>🎵 Playlists</strong> pane (in version 1.0.0: ⚙️ › Playlists), paste the link into <em>Load a shared playlist</em> and click <strong>Load</strong>.</li>
-    <li>The tracks appear in your playlists; press ▶ to play. They are kept on your computer, and your own changes are saved with them.</li>
+    <li>Open the <strong>🎵 Playlists</strong> pane and its <strong>Library</strong> tab: search, tick the compositions you want, and <strong>Import</strong>. ⟳ Refresh shows what’s new.</li>
+    <li>Or copy a link below and paste it into <em>Load a shared playlist</em> in the Playlists pane: a video’s link lets you choose its compositions; a composition’s link brings its video too.</li>
   </ol>
+  <p class="muted">Avartan 1.0 can load the <a href="library/demo.json">demo playlist</a> (paste its link in ⚙️ › Playlists).</p>
 </details>
 
 <div class="lib-filters" role="search">
-  <input id="q" type="search" placeholder="Search raag, taal, artist, title…" aria-label="Search the library">
+  <input id="q" type="search" placeholder="Search raag, title, author…" aria-label="Search the library">
   <select id="f-taal" aria-label="Taal"><option value="">All taals</option></select>
-  <select id="f-laya" aria-label="Laya"><option value="">All layas</option></select>
-  <select id="f-type" aria-label="Type"><option value="">All types</option></select>
+  <select id="f-raag" aria-label="Raag"><option value="">All raags</option></select>
+  <select id="f-kind" aria-label="Kind"><option value="">Videos and compositions</option><option value="with">Videos with compositions</option></select>
 </div>
 <p id="count" class="muted" aria-live="polite">Loading the library…</p>
 <div id="entries"></div>
 
-<h2>Suggest a track</h2>
-<p>The library is curated for now. If you've marked up a recording that others would find useful, export it from the Playlists pane (tick it, then 📥) and <a href="https://github.com/dev-sri-org/avartan-site/issues/new?template=suggest-a-track.yml">suggest it here</a>. Please only suggest tracks for recordings you have the right to share, or that are publicly available.</p>
+<h2>Add to the library</h2>
+<p>The library is curated for now. Made a composition for one of these videos, or marked up a new practice video? Download it from Avartan (⚙️ › Composition › ⬇ Download, or a playlist’s 📥) and <a href="https://github.com/dev-sri-org/avartan-site/issues/new?template=suggest-a-track.yml">suggest it here</a>. Please only suggest recordings that are publicly available or that you have the right to share.</p>
 
 <footer>
   <a href="./">Avartan</a> ·

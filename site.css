@@ -101,3 +101,15 @@ section { scroll-margin-top: 16px; }
 .lib-primary { background: var(--accent); border-color: var(--accent); color: #1c1612; font-weight: 600; }
 .lib-primary:hover { background: #ff8457; }
 .lib-support { border-color: rgba(255, 210, 122, 0.5); }
+
+/* Library: a video's compositions */
+.lib-facts { margin: 4px 0 8px; font-size: 0.88rem; }
+.lib-comps { list-style: none; margin: 6px 0 12px; padding: 0; }
+.lib-comp { margin: 6px 0; padding: 8px 12px; border-left: 3px solid var(--gold); background: rgba(255, 210, 122, 0.06); border-radius: 0 8px 8px 0; }
+.lib-comp-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.lib-comp-title { font-weight: 600; }
+.lib-comp-bits { font-size: 0.85rem; margin-top: 2px; }
+.lib-comp-desc { font-size: 0.9rem; margin: 4px 0 0; }
+.lib-tag-bpm { background: rgba(90, 166, 255, 0.12); border-color: rgba(90, 166, 255, 0.4); }
+.lib-card h3 a { color: var(--fg); text-decoration: none; }
+.lib-card h3 a:hover { text-decoration: underline; }

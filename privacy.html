@@ -19,17 +19,18 @@
 <p><strong>Nothing.</strong> Avartan has no accounts, no analytics, no tracking and no advertising, and it does not send any information about you or your use of it to the developer or to anyone else.</p>
 
 <h2>What it stores, and where</h2>
-<p>Your practice data — taal and tempo settings, avartan and saṃchaya names and times, notation links, pitch settings, playlists and display preferences — is saved with your browser's extension storage (<code>chrome.storage.local</code>) on your own computer. It stays there until you remove it or uninstall the extension.</p>
+<p>Your practice data — taal and tempo settings, avartan and sanchay names and times, notation links, pitch settings, playlists and display preferences — is saved with your browser's extension storage (<code>chrome.storage.local</code>) on your own computer. It stays there until you remove it or uninstall the extension.</p>
 
 <h2>Network requests</h2>
 <ul>
-  <li><strong>Loading from a link.</strong> When you paste a link in <em>Settings › Files › Load from a link</em>, the extension downloads that one file, without cookies. Only the address you entered is contacted.</li>
+  <li><strong>Loading from a link.</strong> When you paste a link (in the Playlists pane, or <em>Settings › Files › Load from a link</em>), the extension downloads that file, without cookies — and, for a library composition, the video file it names next to it. Only those addresses are contacted.</li>
+  <li><strong>The library.</strong> When you open the Library tab of the Playlists pane, or press ⟳ Refresh there (and at most once a day after that), the extension downloads the library’s list (<code>dev-sri-org.github.io/avartan-site/library/index.json</code>), without cookies. The videos and compositions you choose to import are then downloaded from the same site. Nothing about you or your practice is sent; GitHub Pages, which hosts the library, may keep ordinary web server logs.</li>
   <li><strong>Links you open.</strong> Notation links, playlist videos and the optional “Sponsor a chai” link open in your browser like any other link; the sites you visit have their own privacy policies.</li>
 </ul>
 <p>The extension makes no other network requests.</p>
 
 <h2>Files you save or share</h2>
-<p>Track and playlist files are only created when you click a download button, and only go where you put them. If you host them publicly (for example on GitHub Pages), anyone with the link can read them.</p>
+<p>Track, playlist and composition files are only created when you click a download button, and only go where you put them. If you host them publicly (for example on GitHub Pages), anyone with the link can read them.</p>
 
 <h2>Permissions</h2>
 <ul>

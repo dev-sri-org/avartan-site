@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for sharing! Export your playlist from Avartan's Playlists pane (tick it, then 📥) and attach the `.json` file below.
+        Thanks for sharing! Attach your files below: a composition (Avartan ⚙️ › Composition › ⬇ Download) or a playlist (tick it in the Playlists pane, then 📥).
         Please only suggest tracks for recordings you have the right to share, or that are publicly available.
   - type: input
     id: title
