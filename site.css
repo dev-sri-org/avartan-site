@@ -113,3 +113,47 @@ section { scroll-margin-top: 16px; }
 .lib-tag-bpm { background: rgba(90, 166, 255, 0.12); border-color: rgba(90, 166, 255, 0.4); }
 .lib-card h3 a { color: var(--fg); text-decoration: none; }
 .lib-card h3 a:hover { text-decoration: underline; }
+
+/* ---- Raags & Taals page ---- */
+.rt-tabs { display: flex; align-items: center; gap: 8px; margin: 26px 0 4px; }
+.rt-tab { font: inherit; font-size: 1rem; font-weight: 600; padding: 7px 16px; border-radius: 10px; border: 1px solid rgba(255, 255, 255, 0.18); background: rgba(255, 255, 255, 0.05); color: var(--fg); cursor: pointer; }
+.rt-tab .deva { font-size: 0.85em; }
+.rt-tab-on { background: var(--accent); border-color: var(--accent); color: #1c1612; }
+.rt-tab-on .deva { color: #1c1612; }
+.rt-lang { display: inline-flex; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 9px; overflow: hidden; }
+.rt-lang-btn { font: inherit; font-size: 0.9rem; padding: 5px 11px; border: none; background: transparent; color: var(--muted); cursor: pointer; }
+.rt-lang-btn.deva-btn { font-family: "Nirmala UI", "Noto Sans Devanagari", Mangal, sans-serif; }
+.rt-lang-on { background: rgba(255, 210, 122, 0.18); color: var(--gold); font-weight: 600; }
+.rt-card h3 .rt-alt { font-size: 0.8em; color: var(--muted); }
+.rt-anchor { text-decoration: none; font-size: 0.95rem; }
+.rt-dl { display: grid; grid-template-columns: minmax(110px, 150px) 1fr; gap: 6px 16px; margin: 12px 0 4px; font-size: 0.95rem; }
+.rt-dl dt { color: var(--muted); font-size: 0.88rem; padding-top: 3px; }
+.rt-dl dd { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 6px; }
+.rt-notes { display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 2px 7px; }
+.rt-bar { color: var(--muted); padding: 0 3px; }
+.rt-item { margin-right: 6px; }
+.rt-small { font-size: 0.85em; }
+.rt-word { color: var(--muted); }
+.rt-lib { margin: 0; padding-left: 1.1em; font-size: 0.92rem; }
+.rt-lib li { margin: 2px 0; }
+/* a note: like the extension's matra boxes */
+.sw { position: relative; display: inline-block; font-weight: 700; font-size: 1.08rem; color: #ffe2a8; padding: 4px 1px 4px; line-height: 1.1; }
+.sw-hi { font-family: "Nirmala UI", "Noto Sans Devanagari", Mangal, sans-serif; font-weight: 600; }
+.sw-komal.sw-hi { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
+.sw-tivra.sw-hi::before { content: ''; position: absolute; left: 50%; top: -3px; width: 1.5px; height: 7px; background: currentColor; }
+.sw-tivra.sw-en::after { content: '^'; position: absolute; left: 50%; top: -6px; transform: translateX(-50%); font-size: 0.7em; }
+.sw-taar.sw-en::after { content: '′'; position: static; font-size: 0.9em; }
+.sw-taar.sw-hi::before { content: ''; position: absolute; left: 50%; top: -1px; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: currentColor; }
+.sw-mandra::after { content: ''; position: absolute; left: 50%; bottom: -1px; width: 4px; height: 4px; margin-left: -2px; border-radius: 50%; background: currentColor; }
+.sw-tivra.sw-taar.sw-en::after { content: '^′'; }
+/* theka laid out by vibhag */
+.rt-theka { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 6px; }
+.rt-vibhag { display: flex; flex-direction: column; gap: 4px; padding: 6px 8px 8px; border-radius: 10px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); }
+.rt-vibhag.rt-khali { background: rgba(62, 166, 255, 0.08); border-color: rgba(62, 166, 255, 0.3); }
+.rt-mark { font-weight: 800; color: var(--gold); font-size: 0.95rem; }
+.rt-sam .rt-mark { color: var(--accent); }
+.rt-khali .rt-mark { color: #7cc4ff; }
+.rt-bols { display: flex; gap: 4px; }
+.rt-bol { display: flex; flex-direction: column; align-items: center; min-width: 40px; padding: 4px 6px; border-radius: 7px; background: rgba(0, 0, 0, 0.25); font-weight: 600; font-size: 0.9rem; }
+.rt-matra { font-size: 0.72rem; font-weight: 400; }
+@media (max-width: 600px) { .rt-dl { grid-template-columns: 1fr; } .rt-dl dt { padding-top: 6px; } }
