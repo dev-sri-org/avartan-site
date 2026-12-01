@@ -57,7 +57,11 @@ def track_info(track, fallback_vid='', fallback_title=''):
     bpm = settings.get('bpm') or table.get('bpm')
     markers = table.get('markers') if isinstance(table.get('markers'), list) else []
     groups = table.get('groups') if isinstance(table.get('groups'), list) else []
+    times = [float(m['time']) for m in markers if isinstance(m, dict) and isinstance(m.get('time'), (int, float))]
+    starts = [float(g['startTime']) for g in groups if isinstance(g, dict) and isinstance(g.get('startTime'), (int, float))]
+    ungrouped = sum(1 for t in times if not starts or t < min(starts))
     info = {
+        'ungrouped': ungrouped,
         'title': (track.get('title') or table.get('title') or fallback_title or vid or '').strip(),
         'videoId': vid,
         'taal': TAALS.get(taal_id, '') if taal_id else '',
@@ -101,6 +105,9 @@ def derive(entry):
     for t in tracks:
         if not t['videoId']:
             problem(f"{entry['id']}: a track has no video id")
+        if t.pop('ungrouped', 0):
+            problem(f"{entry['id']}: '{t['title']}' has avartans before its first saṃchaya "
+                    "(every avartan must be in one; the extension adds 'Saṃchaya 0' at 0:00)")
     taals = []
     for t in tracks:
         if t['taal'] and t['taal'] not in taals:
