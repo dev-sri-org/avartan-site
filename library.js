@@ -55,7 +55,7 @@
   }
 
   function trackRow(t) {
-    const bits = [t.taal, t.bpm ? `${t.bpm} bpm` : '', t.avartans ? `${t.avartans} avartans` : '', t.samchaya ? `${t.samchaya} saṃchaya` : '']
+    const bits = [t.notation ? `♪ notation: ${t.notation}` : '', t.taal, t.bpm ? `${t.bpm} bpm` : '', t.avartans ? `${t.avartans} avartans` : '', t.samchaya && !t.notation ? `${t.samchaya} saṃchaya` : '']
       .filter(Boolean).join(' · ');
     const vid = /^[\w-]{11}$/.test(t.videoId || '') ? t.videoId : null;
     return h('li', null,

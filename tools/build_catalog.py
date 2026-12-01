@@ -94,7 +94,16 @@ def derive(entry):
                     continue
                 if not it.get('track'):
                     problem(f"{entry['id']}: '{it.get('label') or it.get('url')}' has no track data (export with the tracks included)")
-                tracks.append(track_info(it.get('track'), it.get('videoId', ''), it.get('label', '')))
+                info = track_info(it.get('track'), it.get('videoId', ''), it.get('label', ''))
+                nt = it.get('notation')
+                if isinstance(nt, dict):
+                    if nt.get('format') != 'avartan-notation' or not nt.get('title') or not nt.get('samchaya'):
+                        problem(f"{entry['id']}: '{info['title']}' has a notation that isn't a valid notation file")
+                    elif nt.get('videoId') and nt.get('videoId') != info['videoId']:
+                        problem(f"{entry['id']}: '{info['title']}' has a notation for another video ({nt.get('videoId')})")
+                    else:
+                        info['notation'] = nt['title']
+                tracks.append(info)
     elif isinstance(data, dict) and (data.get('settings') or data.get('table')):
         kind = 'track'
         tracks.append(track_info(data))

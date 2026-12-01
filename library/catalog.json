@@ -3,6 +3,46 @@
   "version": 1,
   "entries": [
     {
+      "id": "kaushik-dhwani-practice",
+      "file": "kaushik-dhwani-practice.json",
+      "title": "Raag Kaushik Dhwani — practice",
+      "description": "Alankars in Kaushik Dhwani on the Teen Taal practice track: 1-, 2-, 3- and 4-note groups, zigzag, meend and gamak, each played twice — in thah (one note per matra), then dugun (two), then chaugun (four). The notes show in the SWAR lane and the matra boxes (English or Hindi), one saṃchaya per alankar and speed. Needs Avartan 1.1.",
+      "type": "Raag practice",
+      "raag": "Kaushik Dhwani",
+      "laya": [
+        "Madhya"
+      ],
+      "scale": "E",
+      "artist": "",
+      "curator": "Avartan",
+      "curatorUrl": "https://dev-sri-org.github.io/avartan-site/",
+      "supportUrl": "https://ko-fi.com/devsri",
+      "tags": [
+        "alankar",
+        "notation",
+        "sargam",
+        "dugun",
+        "chaugun"
+      ],
+      "added": "2026-11-30",
+      "kind": "playlist",
+      "taal": [
+        "Teentaal"
+      ],
+      "tracks": [
+        {
+          "title": "Teen Taal — E Scale, 120 BPM",
+          "videoId": "KNF9l0XR_uU",
+          "taal": "Teentaal",
+          "bpm": 120,
+          "avartans": 227,
+          "samchaya": 57,
+          "notation": "Raag Kaushik Dhwani — practice"
+        }
+      ],
+      "updated": "2026-11-30"
+    },
+    {
       "id": "avartan-demo",
       "file": "demo.json",
       "title": "Avartan demo",
