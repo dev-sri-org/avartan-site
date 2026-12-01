@@ -3,6 +3,16 @@
   "version": 1,
   "name": "Avartan library",
   "generated": "2026-12-01",
+  "raags": {
+    "file": "raags.json",
+    "version": "3b6926a0a585",
+    "count": 31
+  },
+  "taals": {
+    "file": "taals.json",
+    "version": "dc41c79e5a84",
+    "count": 14
+  },
   "videos": [
     {
       "videoId": "kvtYYBQ4q70",

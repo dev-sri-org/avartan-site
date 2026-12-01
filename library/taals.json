@@ -1,0 +1,409 @@
+{
+  "format": "avartan-taals",
+  "version": 1,
+  "reviewed": false,
+  "source": "Avartan library — corrections welcome (github.com/dev-sri-org/avartan-site/issues)",
+  "about": "Taals with their matras, vibhags, tali (numbers) and khali (0), theka and uses. \"id\" matches the taal ids of Avartan track files.",
+  "taals": [
+    {
+      "id": "teentaal",
+      "name": "Teentaal",
+      "nameHi": "तीनताल",
+      "matras": 16,
+      "vibhags": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "marks": "X 2 0 3",
+      "theka": "Dha Dhin Dhin Dha | Dha Dhin Dhin Dha | Dha Tin Tin Ta | Ta Dhin Dhin Dha",
+      "instrument": "Tabla",
+      "laya": [
+        "Vilambit",
+        "Madhya",
+        "Drut"
+      ],
+      "usedFor": [
+        "Khayal (madhya and drut)",
+        "Instrumental gats",
+        "Kathak",
+        "Tarana"
+      ],
+      "description": "The most common taal of Hindustani music: four equal vibhags, khali on the 9th matra.",
+      "aliases": [
+        "Tintal",
+        "Trital"
+      ]
+    },
+    {
+      "id": "tilwada",
+      "name": "Tilwada",
+      "nameHi": "तिलवाड़ा",
+      "matras": 16,
+      "vibhags": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "marks": "X 2 0 3",
+      "theka": "Dha TiRaKiTa Dhin Dhin | Dha Dha Tin Tin | Ta TiRaKiTa Dhin Dhin | Dha Dha Dhin Dhin",
+      "instrument": "Tabla",
+      "laya": [
+        "Vilambit"
+      ],
+      "usedFor": [
+        "Bada khayal"
+      ],
+      "description": "A 16-matra taal for slow khayal, heavier than Teentaal.",
+      "similar": [
+        "teentaal"
+      ]
+    },
+    {
+      "id": "ektaal",
+      "name": "Ektaal",
+      "nameHi": "एकताल",
+      "matras": 12,
+      "vibhags": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "marks": "X 0 2 0 3 4",
+      "theka": "Dhin Dhin | DhaGe TiRaKiTa | Tu Na | Kat Ta | DhaGe TiRaKiTa | Dhi Na",
+      "instrument": "Tabla",
+      "laya": [
+        "Vilambit",
+        "Madhya",
+        "Drut"
+      ],
+      "usedFor": [
+        "Bada khayal",
+        "Chhota khayal"
+      ],
+      "description": "Six vibhags of two matras; khali on the 3rd and 7th.",
+      "similar": [
+        "vilambitektaal",
+        "chautaal"
+      ]
+    },
+    {
+      "id": "vilambitektaal",
+      "name": "Vilambit Ektaal",
+      "nameHi": "विलंबित एकताल",
+      "matras": 12,
+      "vibhags": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "marks": "X 0 2 0 3 4",
+      "theka": "Dhin-TiRaKiTa Dhin-TiRaKiTa | DhaGe TiRaKiTa | Tu Na | Kat Ta | DhaGe TiRaKiTa | Dhi Na",
+      "instrument": "Tabla",
+      "laya": [
+        "Ati-vilambit",
+        "Vilambit"
+      ],
+      "usedFor": [
+        "Bada khayal"
+      ],
+      "description": "Ektaal at a very slow tempo, each matra filled out with subdivisions (Dhin-TiRaKiTa).",
+      "similar": [
+        "ektaal"
+      ]
+    },
+    {
+      "id": "chautaal",
+      "name": "Chautaal",
+      "nameHi": "चौताल",
+      "matras": 12,
+      "vibhags": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "marks": "X 0 2 0 3 4",
+      "theka": "Dha Dha | Din Ta | KiTa Dha | Din Ta | TiTa KaTa | GaDi GaNa",
+      "instrument": "Pakhawaj",
+      "laya": [
+        "Madhya",
+        "Drut"
+      ],
+      "usedFor": [
+        "Dhrupad"
+      ],
+      "description": "The main taal of dhrupad, played on the pakhawaj.",
+      "aliases": [
+        "Chautal"
+      ],
+      "similar": [
+        "ektaal"
+      ]
+    },
+    {
+      "id": "jhaptaal",
+      "name": "Jhaptaal",
+      "nameHi": "झपताल",
+      "matras": 10,
+      "vibhags": [
+        2,
+        3,
+        2,
+        3
+      ],
+      "marks": "X 2 0 3",
+      "theka": "Dhi Na | Dhi Dhi Na | Ti Na | Dhi Dhi Na",
+      "instrument": "Tabla",
+      "laya": [
+        "Vilambit",
+        "Madhya"
+      ],
+      "usedFor": [
+        "Khayal",
+        "Sadra (dhrupad style)",
+        "Instrumental"
+      ],
+      "description": "Vibhags of 2 and 3 matras, khali on the 6th.",
+      "aliases": [
+        "Jhaptal"
+      ],
+      "similar": [
+        "sooltaal"
+      ]
+    },
+    {
+      "id": "sooltaal",
+      "name": "Sooltaal",
+      "nameHi": "सूलताल",
+      "matras": 10,
+      "vibhags": [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "marks": "X 0 2 3 0",
+      "theka": "Dha Dha | Din Ta | KiTa Dha | TiTa KaTa | GaDi GaNa",
+      "instrument": "Pakhawaj",
+      "laya": [
+        "Madhya",
+        "Drut"
+      ],
+      "usedFor": [
+        "Dhrupad"
+      ],
+      "description": "A 10-matra dhrupad taal in five vibhags of two.",
+      "aliases": [
+        "Sultal"
+      ],
+      "similar": [
+        "jhaptaal"
+      ]
+    },
+    {
+      "id": "rupak",
+      "name": "Rupak",
+      "nameHi": "रूपक",
+      "matras": 7,
+      "vibhags": [
+        3,
+        2,
+        2
+      ],
+      "marks": "0 1 2",
+      "theka": "Tin Tin Na | Dhi Na | Dhi Na",
+      "instrument": "Tabla",
+      "laya": [
+        "Madhya"
+      ],
+      "usedFor": [
+        "Khayal",
+        "Bhajan",
+        "Light classical",
+        "Instrumental"
+      ],
+      "description": "Seven matras, 3+2+2. Its sam is khali: the cycle starts on an empty beat (Tin).",
+      "aliases": [
+        "Rupaktal"
+      ]
+    },
+    {
+      "id": "jhoomra",
+      "name": "Jhoomra",
+      "nameHi": "झूमरा",
+      "matras": 14,
+      "vibhags": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "marks": "X 2 0 3",
+      "theka": "Dhin -Dha TiRaKiTa | Dhin Dhin DhaGe TiRaKiTa | Tin -Ta TiRaKiTa | Dhin Dhin DhaGe TiRaKiTa",
+      "instrument": "Tabla",
+      "laya": [
+        "Vilambit"
+      ],
+      "usedFor": [
+        "Bada khayal"
+      ],
+      "description": "A 14-matra taal for slow khayal.",
+      "aliases": [
+        "Jhumra"
+      ],
+      "similar": [
+        "deepchandi",
+        "adachautaal"
+      ]
+    },
+    {
+      "id": "deepchandi",
+      "name": "Deepchandi",
+      "nameHi": "दीपचंदी",
+      "matras": 14,
+      "vibhags": [
+        3,
+        4,
+        3,
+        4
+      ],
+      "marks": "X 2 0 3",
+      "theka": "Dha Dhin - | Dha Dha Tin - | Ta Tin - | Dha Dha Dhin -",
+      "instrument": "Tabla",
+      "laya": [
+        "Madhya"
+      ],
+      "usedFor": [
+        "Thumri",
+        "Hori",
+        "Light classical"
+      ],
+      "description": "A lilting 14-matra taal of thumri and hori.",
+      "aliases": [
+        "Chanchar"
+      ],
+      "similar": [
+        "jhoomra"
+      ]
+    },
+    {
+      "id": "adachautaal",
+      "name": "Ada Chautaal",
+      "nameHi": "आड़ा चौताल",
+      "matras": 14,
+      "vibhags": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "marks": "X 2 0 3 0 4 0",
+      "theka": "Dhin TiRaKiTa | Dhi Na | Tu Na | Kat Ta | TiRaKiTa Dhi | Na Dhi | Dhi Na",
+      "instrument": "Tabla",
+      "laya": [
+        "Vilambit",
+        "Madhya"
+      ],
+      "usedFor": [
+        "Khayal"
+      ],
+      "description": "Seven vibhags of two matras, with three khali.",
+      "aliases": [
+        "Ada Chautal"
+      ],
+      "similar": [
+        "jhoomra"
+      ]
+    },
+    {
+      "id": "dhamar",
+      "name": "Dhamar",
+      "nameHi": "धमार",
+      "matras": 14,
+      "vibhags": [
+        5,
+        2,
+        3,
+        4
+      ],
+      "marks": "X 2 0 3",
+      "theka": "Ka Dhi Ta Dhi Ta | Dha - | Ga Ti Ta | Ti Ta Ta -",
+      "instrument": "Pakhawaj",
+      "laya": [
+        "Madhya"
+      ],
+      "usedFor": [
+        "Dhamar (Hori in dhrupad style)"
+      ],
+      "description": "The pakhawaj taal of the dhamar, songs of Holi in dhrupad style; uneven vibhags 5+2+3+4."
+    },
+    {
+      "id": "dadra",
+      "name": "Dadra",
+      "nameHi": "दादरा",
+      "matras": 6,
+      "vibhags": [
+        3,
+        3
+      ],
+      "marks": "X 0",
+      "theka": "Dha Dhi Na | Dha Ti Na",
+      "instrument": "Tabla",
+      "laya": [
+        "Madhya",
+        "Drut"
+      ],
+      "usedFor": [
+        "Dadra",
+        "Ghazal",
+        "Bhajan",
+        "Folk",
+        "Light music"
+      ],
+      "description": "Six matras in two halves: tali, then khali."
+    },
+    {
+      "id": "keherwa",
+      "name": "Keherwa",
+      "nameHi": "कहरवा",
+      "matras": 8,
+      "vibhags": [
+        4,
+        4
+      ],
+      "marks": "X 0",
+      "theka": "Dha Ge Na Ti | Na Ka Dhi Na",
+      "instrument": "Tabla",
+      "laya": [
+        "Madhya",
+        "Drut"
+      ],
+      "usedFor": [
+        "Bhajan",
+        "Ghazal",
+        "Qawwali",
+        "Folk",
+        "Film music"
+      ],
+      "description": "The common eight-matra taal of light and folk music.",
+      "aliases": [
+        "Kaharwa"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,710 @@
+{
+  "format": "avartan-raags",
+  "version": 1,
+  "reviewed": false,
+  "source": "Avartan library — corrections welcome (github.com/dev-sri-org/avartan-site/issues)",
+  "about": "Raags with their thaat, jati, aroh, avroh, vadi, samvadi, nyas, pakad and time. Notes: S r R g G M M# P d D n N (lowercase komal, M# tivra), S' taar, N, mandra; \" | \" separates phrases.",
+  "raags": [
+    {
+      "id": "yaman",
+      "name": "Yaman",
+      "nameHi": "यमन",
+      "thaat": "Kalyan",
+      "jati": "Sampurna–Sampurna",
+      "aroh": "N, R G M# P D N S'",
+      "avroh": "S' N D P M# G R S",
+      "vadi": "G",
+      "samvadi": "N",
+      "nyas": [
+        "G",
+        "P",
+        "N"
+      ],
+      "varjit": [],
+      "pakad": "N, R G R | N, R S | P M# G R S",
+      "chalan": "N, R G | M# P | M# D N S' | N D P | M# G R | N, R S",
+      "time": "First prahar of the night (about 6–9 pm)",
+      "notes": "Tivra Ma, all other notes shuddha. Phrases often begin from mandra Ni; Sa and Pa are lightly touched in aroh.",
+      "similar": [
+        "yaman-kalyan",
+        "shuddh-kalyan"
+      ],
+      "aliases": [
+        "Kalyan",
+        "Iman"
+      ]
+    },
+    {
+      "id": "bhupali",
+      "name": "Bhupali",
+      "nameHi": "भूपाली",
+      "thaat": "Kalyan",
+      "jati": "Audav–Audav",
+      "aroh": "S R G P D S'",
+      "avroh": "S' D P G R S",
+      "vadi": "G",
+      "samvadi": "D",
+      "nyas": [
+        "G",
+        "P",
+        "S"
+      ],
+      "varjit": [
+        "M",
+        "N"
+      ],
+      "pakad": "G R S D, | S R G | P G | D P G | R S",
+      "time": "First prahar of the night (about 6–9 pm)",
+      "notes": "Pentatonic; the same notes as Deshkar, but with the weight in the lower half (Ga).",
+      "similar": [
+        "deshkar",
+        "shuddh-kalyan"
+      ],
+      "aliases": [
+        "Bhoop"
+      ]
+    },
+    {
+      "id": "durga",
+      "name": "Durga",
+      "nameHi": "दुर्गा",
+      "thaat": "Bilawal",
+      "jati": "Audav–Audav",
+      "aroh": "S R M P D S'",
+      "avroh": "S' D P M R S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "D"
+      ],
+      "varjit": [
+        "G",
+        "N"
+      ],
+      "pakad": "M P D | M R | P, D, S",
+      "time": "Second prahar of the night (about 9 pm–midnight)"
+    },
+    {
+      "id": "bilawal",
+      "name": "Alhaiya Bilawal",
+      "nameHi": "अल्हैया बिलावल",
+      "thaat": "Bilawal",
+      "jati": "Shadav–Sampurna",
+      "aroh": "S R G P D N S'",
+      "avroh": "S' N D P D n D P M G M R S",
+      "vadi": "D",
+      "samvadi": "G",
+      "nyas": [
+        "G",
+        "P",
+        "D"
+      ],
+      "varjit": [],
+      "pakad": "G R G P | D N S' | D n D P | M G M R S",
+      "time": "First prahar of the day (about 6–9 am)",
+      "notes": "All shuddha notes; komal Ni appears only in the descent (D n D P). Ma is weak in the ascent.",
+      "aliases": [
+        "Bilawal"
+      ]
+    },
+    {
+      "id": "bhairav",
+      "name": "Bhairav",
+      "nameHi": "भैरव",
+      "thaat": "Bhairav",
+      "jati": "Sampurna–Sampurna",
+      "aroh": "S r G M P d N S'",
+      "avroh": "S' N d P M G r S",
+      "vadi": "d",
+      "samvadi": "r",
+      "nyas": [
+        "S",
+        "M",
+        "P"
+      ],
+      "varjit": [],
+      "pakad": "S G M P d P | G M r S",
+      "time": "Dawn (sandhi prakash, about 4–7 am)",
+      "notes": "Komal Re and komal Dha are sung with a slow oscillation (andolan).",
+      "similar": [
+        "ahir-bhairav",
+        "kalingada"
+      ]
+    },
+    {
+      "id": "ahir-bhairav",
+      "name": "Ahir Bhairav",
+      "nameHi": "अहीर भैरव",
+      "thaat": "Bhairav",
+      "jati": "Sampurna–Sampurna",
+      "aroh": "S r G M P D n S'",
+      "avroh": "S' n D P M G r S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "S"
+      ],
+      "varjit": [],
+      "pakad": "G M r S | n, D, n, r S",
+      "time": "Dawn (sandhi prakash, about 4–7 am)",
+      "notes": "Bhairav below (komal Re) and Kafi above (shuddha Dha, komal Ni)."
+    },
+    {
+      "id": "bhairavi",
+      "name": "Bhairavi",
+      "nameHi": "भैरवी",
+      "thaat": "Bhairavi",
+      "jati": "Sampurna–Sampurna",
+      "aroh": "S r g M P d n S'",
+      "avroh": "S' n d P M g r S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "S",
+        "P"
+      ],
+      "varjit": [],
+      "pakad": "M g S r S | d, n, S",
+      "time": "First prahar of the day (about 6–9 am)",
+      "notes": "Traditionally sung at the end of a concert; light forms freely add other notes."
+    },
+    {
+      "id": "todi",
+      "name": "Miyan ki Todi",
+      "nameHi": "मियाँ की तोड़ी",
+      "thaat": "Todi",
+      "jati": "Sampurna–Sampurna",
+      "aroh": "S r g M# P d N S'",
+      "avroh": "S' N d P M# g r S",
+      "vadi": "d",
+      "samvadi": "g",
+      "nyas": [
+        "g",
+        "d"
+      ],
+      "varjit": [],
+      "pakad": "d, N, S r g r S | M# g r g r S",
+      "time": "Second prahar of the day (about 9 am–noon)",
+      "notes": "Pa is weak and often skipped in the ascent (M# d N S').",
+      "similar": [
+        "gujari-todi",
+        "multani"
+      ],
+      "aliases": [
+        "Todi"
+      ]
+    },
+    {
+      "id": "khamaj",
+      "name": "Khamaj",
+      "nameHi": "खमाज",
+      "thaat": "Khamaj",
+      "jati": "Shadav–Sampurna",
+      "aroh": "S G M P D N S'",
+      "avroh": "S' n D P M G R S",
+      "vadi": "G",
+      "samvadi": "N",
+      "nyas": [
+        "G",
+        "P"
+      ],
+      "varjit": [
+        "R (aroh)"
+      ],
+      "pakad": "n D M P D | M G | R S",
+      "time": "Second prahar of the night (about 9 pm–midnight)",
+      "notes": "Shuddha Ni in the ascent, komal Ni in the descent. A favourite for thumri."
+    },
+    {
+      "id": "desh",
+      "name": "Desh",
+      "nameHi": "देस",
+      "thaat": "Khamaj",
+      "jati": "Audav–Sampurna",
+      "aroh": "S R M P N S'",
+      "avroh": "S' n D P M G R S",
+      "vadi": "R",
+      "samvadi": "P",
+      "nyas": [
+        "R",
+        "P"
+      ],
+      "varjit": [
+        "G (aroh)",
+        "D (aroh)"
+      ],
+      "pakad": "R M P | n D P | D M G R | G N, S",
+      "time": "Second prahar of the night (about 9 pm–midnight)",
+      "notes": "Shuddha Ni going up, komal Ni coming down; R–P and M–R movements give it its character.",
+      "aliases": [
+        "Des"
+      ]
+    },
+    {
+      "id": "kafi",
+      "name": "Kafi",
+      "nameHi": "काफ़ी",
+      "thaat": "Kafi",
+      "jati": "Sampurna–Sampurna",
+      "aroh": "S R g M P D n S'",
+      "avroh": "S' n D P M g R S",
+      "vadi": "P",
+      "samvadi": "S",
+      "nyas": [
+        "P",
+        "S"
+      ],
+      "varjit": [],
+      "pakad": "S S R R g g M M P",
+      "time": "Second prahar of the night (about 9 pm–midnight)",
+      "notes": "Komal Ga and komal Ni; used widely in hori, thumri and folk."
+    },
+    {
+      "id": "bageshri",
+      "name": "Bageshri",
+      "nameHi": "बागेश्री",
+      "thaat": "Kafi",
+      "jati": "Audav–Sampurna",
+      "aroh": "S g M D n S'",
+      "avroh": "S' n D M P D M g R S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "D"
+      ],
+      "varjit": [
+        "R (aroh)",
+        "P (aroh)"
+      ],
+      "pakad": "D, n, S M | M g | M D n D | M g R S",
+      "time": "Second prahar of the night (about 9 pm–midnight)",
+      "notes": "Pa is used sparingly, mostly as D M P D in the descent."
+    },
+    {
+      "id": "bhimpalasi",
+      "name": "Bhimpalasi",
+      "nameHi": "भीमपलासी",
+      "thaat": "Kafi",
+      "jati": "Audav–Sampurna",
+      "aroh": "n, S g M P n S'",
+      "avroh": "S' n D P M g R S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "P",
+        "S"
+      ],
+      "varjit": [
+        "R (aroh)",
+        "D (aroh)"
+      ],
+      "pakad": "n, S M | M g | P M | g M g R S",
+      "time": "Third prahar of the day (about noon–3 pm)"
+    },
+    {
+      "id": "patdeep",
+      "name": "Patdeep",
+      "nameHi": "पटदीप",
+      "thaat": "Kafi",
+      "jati": "Audav–Sampurna",
+      "aroh": "N, S g M P N S'",
+      "avroh": "S' N D P M g R S",
+      "vadi": "P",
+      "samvadi": "S",
+      "nyas": [
+        "P",
+        "S"
+      ],
+      "varjit": [
+        "R (aroh)",
+        "D (aroh)"
+      ],
+      "pakad": "g M P N S' | N D P | M g R S",
+      "time": "Third prahar of the day (about noon–3 pm)",
+      "notes": "Like Bhimpalasi but with shuddha Ni."
+    },
+    {
+      "id": "brindavani-sarang",
+      "name": "Brindavani Sarang",
+      "nameHi": "वृंदावनी सारंग",
+      "thaat": "Kafi",
+      "jati": "Audav–Audav",
+      "aroh": "N, S R M P N S'",
+      "avroh": "S' n P M R S",
+      "vadi": "R",
+      "samvadi": "P",
+      "nyas": [
+        "R",
+        "P"
+      ],
+      "varjit": [
+        "G",
+        "D"
+      ],
+      "pakad": "N, S R | M R | P M R | n, S",
+      "time": "Midday",
+      "notes": "Shuddha Ni going up, komal Ni coming down.",
+      "aliases": [
+        "Vrindavani Sarang"
+      ]
+    },
+    {
+      "id": "malkauns",
+      "name": "Malkauns",
+      "nameHi": "मालकौंस",
+      "thaat": "Bhairavi",
+      "jati": "Audav–Audav",
+      "aroh": "S g M d n S'",
+      "avroh": "S' n d M g S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "S"
+      ],
+      "varjit": [
+        "R",
+        "P"
+      ],
+      "pakad": "M g M d n d M | g M g S",
+      "time": "Third prahar of the night (about midnight–3 am)",
+      "notes": "A deep, slow late-night raag; Ma is its centre.",
+      "aliases": [
+        "Malkosh"
+      ]
+    },
+    {
+      "id": "darbari",
+      "name": "Darbari Kanada",
+      "nameHi": "दरबारी कान्हड़ा",
+      "thaat": "Asavari",
+      "jati": "Sampurna–Shadav",
+      "aroh": "S R g M P d n S'",
+      "avroh": "S' d n P M P g M R S",
+      "vadi": "R",
+      "samvadi": "P",
+      "nyas": [
+        "R",
+        "P",
+        "S"
+      ],
+      "varjit": [],
+      "pakad": "g R R S | d, n, P, | M, P, n, S | R S",
+      "time": "Third prahar of the night (about midnight–3 am)",
+      "notes": "Komal Ga and komal Dha are sung with a slow, heavy andolan; mostly in the lower and middle octaves.",
+      "aliases": [
+        "Darbari"
+      ]
+    },
+    {
+      "id": "jaunpuri",
+      "name": "Jaunpuri",
+      "nameHi": "जौनपुरी",
+      "thaat": "Asavari",
+      "jati": "Shadav–Sampurna",
+      "aroh": "S R M P d n S'",
+      "avroh": "S' n d P M g R S",
+      "vadi": "d",
+      "samvadi": "g",
+      "nyas": [
+        "P",
+        "d"
+      ],
+      "varjit": [
+        "g (aroh)"
+      ],
+      "pakad": "M P n d P | d M P g R M P",
+      "time": "Second prahar of the day (about 9 am–noon)"
+    },
+    {
+      "id": "asavari",
+      "name": "Asavari",
+      "nameHi": "आसावरी",
+      "thaat": "Asavari",
+      "jati": "Audav–Sampurna",
+      "aroh": "S R M P d S'",
+      "avroh": "S' n d P M g R S",
+      "vadi": "d",
+      "samvadi": "g",
+      "nyas": [
+        "P",
+        "d"
+      ],
+      "varjit": [
+        "g (aroh)",
+        "n (aroh)"
+      ],
+      "pakad": "R M P | n d P | M P g R S",
+      "time": "Second prahar of the day (about 9 am–noon)"
+    },
+    {
+      "id": "bihag",
+      "name": "Bihag",
+      "nameHi": "बिहाग",
+      "thaat": "Bilawal",
+      "jati": "Audav–Sampurna",
+      "aroh": "N, S G M P N S'",
+      "avroh": "S' N D P M# P G M G R S",
+      "vadi": "G",
+      "samvadi": "N",
+      "nyas": [
+        "G",
+        "P",
+        "S"
+      ],
+      "varjit": [
+        "R (aroh)",
+        "D (aroh)"
+      ],
+      "pakad": "N S G M P | G M G | R S",
+      "time": "Second prahar of the night (about 9 pm–midnight)",
+      "notes": "Tivra Ma appears in passing in the descent (P M# P G M G)."
+    },
+    {
+      "id": "kedar",
+      "name": "Kedar",
+      "nameHi": "केदार",
+      "thaat": "Kalyan",
+      "jati": "Audav–Shadav",
+      "aroh": "S M P D N S'",
+      "avroh": "S' N D P M# P D P M R S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "P"
+      ],
+      "varjit": [
+        "R (aroh)",
+        "G (aroh)"
+      ],
+      "pakad": "S M | M P | D P M | P M | R S",
+      "time": "First prahar of the night (about 6–9 pm)",
+      "notes": "Both Ma; the leap S–M opens it. Komal Ni is touched in some phrases (D n D P)."
+    },
+    {
+      "id": "hameer",
+      "name": "Hameer",
+      "nameHi": "हमीर",
+      "thaat": "Kalyan",
+      "jati": "Sampurna–Sampurna",
+      "aroh": "S R G M D N S'",
+      "avroh": "S' N D P M# P D P G M R S",
+      "vadi": "D",
+      "samvadi": "G",
+      "nyas": [
+        "D",
+        "P"
+      ],
+      "varjit": [],
+      "pakad": "S R S | G M D | N D P",
+      "time": "First prahar of the night (about 6–9 pm)",
+      "notes": "Both Ma; Dha is held and approached from Ma (G M D).",
+      "aliases": [
+        "Hamir"
+      ]
+    },
+    {
+      "id": "marwa",
+      "name": "Marwa",
+      "nameHi": "मारवा",
+      "thaat": "Marwa",
+      "jati": "Shadav–Shadav",
+      "aroh": "N, r G M# D N r' S'",
+      "avroh": "r' N D M# G r S",
+      "vadi": "r",
+      "samvadi": "D",
+      "nyas": [
+        "r",
+        "D"
+      ],
+      "varjit": [
+        "P"
+      ],
+      "pakad": "D M# G r | G M# G | r S",
+      "time": "Dusk (sandhi prakash, about 6–7 pm)",
+      "notes": "Sa is kept in the background; the phrases rest on komal Re and Dha.",
+      "similar": [
+        "puriya",
+        "sohni"
+      ]
+    },
+    {
+      "id": "puriya-dhanashri",
+      "name": "Puriya Dhanashri",
+      "nameHi": "पूरिया धनाश्री",
+      "thaat": "Purvi",
+      "jati": "Sampurna–Sampurna",
+      "aroh": "N, r G M# P d N S'",
+      "avroh": "r' N d P M# G M# r G r S",
+      "vadi": "P",
+      "samvadi": "r",
+      "nyas": [
+        "P",
+        "G"
+      ],
+      "varjit": [],
+      "pakad": "N, r G M# P | M# G M# r G | r S",
+      "time": "Dusk (sandhi prakash, about 6–7 pm)"
+    },
+    {
+      "id": "multani",
+      "name": "Multani",
+      "nameHi": "मुलतानी",
+      "thaat": "Todi",
+      "jati": "Audav–Sampurna",
+      "aroh": "N, S g M# P N S'",
+      "avroh": "S' N d P M# g r S",
+      "vadi": "P",
+      "samvadi": "S",
+      "nyas": [
+        "P",
+        "S"
+      ],
+      "varjit": [
+        "r (aroh)",
+        "d (aroh)"
+      ],
+      "pakad": "N, S M# g | M# P | M# g r S",
+      "time": "Fourth prahar of the day (about 3–6 pm)"
+    },
+    {
+      "id": "lalit",
+      "name": "Lalit",
+      "nameHi": "ललित",
+      "thaat": "Marwa",
+      "jati": "Shadav–Shadav",
+      "aroh": "N, r G M M# M d N S'",
+      "avroh": "r' N d M# M G r S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "S"
+      ],
+      "varjit": [
+        "P"
+      ],
+      "pakad": "N r G M | M# M G | M d M# M G | r S",
+      "time": "Dawn (sandhi prakash, about 4–7 am)",
+      "notes": "Both Ma, often next to each other (M M# M)."
+    },
+    {
+      "id": "hansadhwani",
+      "name": "Hansadhwani",
+      "nameHi": "हंसध्वनि",
+      "thaat": "Bilawal",
+      "jati": "Audav–Audav",
+      "aroh": "S R G P N S'",
+      "avroh": "S' N P G R S",
+      "vadi": "G",
+      "samvadi": "N",
+      "nyas": [
+        "G",
+        "P",
+        "S"
+      ],
+      "varjit": [
+        "M",
+        "D"
+      ],
+      "pakad": "N, R G P | G R | N, R S",
+      "time": "First prahar of the night (about 6–9 pm)",
+      "notes": "From the Karnatak tradition (Hamsadhwani)."
+    },
+    {
+      "id": "kaushik-dhwani",
+      "name": "Kaushik Dhwani",
+      "nameHi": "कौशिक ध्वनि",
+      "thaat": "Bilawal",
+      "jati": "Audav–Audav",
+      "aroh": "S G M D N S'",
+      "avroh": "S' N D M G S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "S",
+        "G"
+      ],
+      "varjit": [
+        "R",
+        "P"
+      ],
+      "pakad": "G M D M G S | N, D, N, S",
+      "time": "Third prahar of the night (about midnight–3 am)",
+      "notes": "All shuddha notes without Re and Pa: Malkauns’s shape with shuddha notes.",
+      "aliases": [
+        "Bhinna Shadja"
+      ]
+    },
+    {
+      "id": "rageshri",
+      "name": "Rageshri",
+      "nameHi": "रागेश्री",
+      "thaat": "Khamaj",
+      "jati": "Audav–Shadav",
+      "aroh": "S G M D n S'",
+      "avroh": "S' n D M G R S",
+      "vadi": "G",
+      "samvadi": "n",
+      "nyas": [
+        "G",
+        "M"
+      ],
+      "varjit": [
+        "P",
+        "R (aroh)"
+      ],
+      "pakad": "n D M G | M G R S",
+      "time": "Second prahar of the night (about 9 pm–midnight)"
+    },
+    {
+      "id": "jog",
+      "name": "Jog",
+      "nameHi": "जोग",
+      "thaat": "Khamaj",
+      "jati": "Audav–Audav",
+      "aroh": "S G M P n S'",
+      "avroh": "S' n P M G M g S",
+      "vadi": "M",
+      "samvadi": "S",
+      "nyas": [
+        "M",
+        "S"
+      ],
+      "varjit": [
+        "R",
+        "D"
+      ],
+      "pakad": "g M G | n, S",
+      "time": "Second prahar of the night (about 9 pm–midnight)",
+      "notes": "Both Ga: shuddha Ga going up, komal Ga coming down (G M g S)."
+    },
+    {
+      "id": "tilak-kamod",
+      "name": "Tilak Kamod",
+      "nameHi": "तिलक कामोद",
+      "thaat": "Khamaj",
+      "jati": "Audav–Sampurna",
+      "aroh": "P, N, S R G S | R M P D M P S'",
+      "avroh": "S' P D M G | S R G S N, P,",
+      "vadi": "R",
+      "samvadi": "P",
+      "nyas": [
+        "G",
+        "S",
+        "P"
+      ],
+      "varjit": [],
+      "pakad": "P, N, S R G S | R P M G | S N,",
+      "time": "Second prahar of the night (about 9 pm–midnight)",
+      "notes": "Vakra (zigzag) phrases; komal Ni appears only in passing."
+    }
+  ]
+}

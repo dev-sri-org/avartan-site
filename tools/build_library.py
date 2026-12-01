@@ -18,6 +18,8 @@ This script then:
 - checks every video and composition (formats, the video ids match their
   folder, every avartan has the taal's matra count, notes parse roughly);
 - keeps each video.json's "compositions" list in step with its folder;
+- checks the reference lists library/raags.json and library/taals.json
+  (see tools/make_raags_taals.py) and warns about raag names it doesn't know;
 - writes library/index.json, which the extension's Library browser and the
   site's library page read: every video, with its compositions, and a
   version for each (a hash of the file), so Avartan can tell what changed.
@@ -36,6 +38,7 @@ LIB = ROOT / 'library'
 VIDEOS = LIB / 'videos'
 INDEX = LIB / 'index.json'
 LEGACY = {'demo.json', 'examples.json'}  # playlist files 1.0 users load by link
+REFS = {'raags.json': ('avartan-raags', 'raags'), 'taals.json': ('avartan-taals', 'taals')}  # reference lists
 
 # Taal ids as the extension stores them, with their matra counts.
 TAALS = {
@@ -51,6 +54,7 @@ VIDEO_WORDS = ['title', 'description', 'type', 'raag', 'laya', 'scale', 'artist'
 NOTE = re.compile(r"^[:(<)>{}\-Xx]*$|^[(<)>{}:]*([SrRgGMPdDnN][#',’~]*[(<)>{}]*\+?)+:?$")
 
 problems = []
+warnings = []
 today = datetime.date.today().isoformat()
 
 
@@ -142,7 +146,50 @@ def track_facts(track):
     }
 
 
+def raag_key(name):
+    return re.sub(r'[^a-z]', '', re.sub(r'^(raag|raga|rag)\s+', '', str(name).strip().lower()))
+
+
+def check_refs():
+    """The raag and taal lists: their entries in the index, and the raag names known."""
+    refs, known = {}, set()
+    for fname, (fmt, key) in REFS.items():
+        f = LIB / fname
+        if not f.is_file():
+            problem(f'library/{fname}: missing')
+            continue
+        try:
+            d = json.loads(f.read_text(encoding='utf-8'))
+        except Exception as e:  # noqa: BLE001
+            problem(f'library/{fname}: not valid JSON ({e})')
+            continue
+        items = d.get(key) if isinstance(d.get(key), list) else []
+        if d.get('format') != fmt or not items:
+            problem(f'library/{fname}: should be "{fmt}" with a "{key}" list')
+            continue
+        ids = [x.get('id') for x in items]
+        if len(set(ids)) != len(ids) or not all(ids):
+            problem(f'library/{fname}: every entry needs its own "id"')
+        for x in items:
+            if key == 'taals':
+                if x['id'] not in TAALS:
+                    problem(f'library/{fname}: "{x["id"]}" is not a taal id Avartan knows')
+                elif sum(x.get('vibhags', [])) != x.get('matras') or TAALS[x['id']][1] != x.get('matras'):
+                    problem(f'library/{fname}: {x["id"]}: matras and vibhags don’t add up')
+            else:
+                for f2 in ('aroh', 'avroh', 'pakad', 'chalan'):
+                    for tok in str(x.get(f2, '')).split():
+                        if tok != '|' and not NOTE.match(tok):
+                            problem(f'library/{fname}: {x["id"]}: {f2}: “{tok}” isn’t a note')
+                known.add(raag_key(x['name']))
+                known.update(raag_key(a) for a in x.get('aliases', []))
+        refs[key] = {'file': fname, 'version': version_of(d), 'count': len(items)}
+        print(f'{fname}: {len(items)} {key}')
+    return refs, known
+
+
 def main():
+    refs, known_raags = check_refs()
     old = {}
     if INDEX.exists():
         try:
@@ -189,6 +236,8 @@ def main():
         for cf in sorted(cdir.glob('*.json')) if cdir.exists() else []:
             c = check_composition(cf, vid, facts['taalId'])
             if c:
+                if c['raag'] and known_raags and raag_key(c['raag']) not in known_raags:
+                    warnings.append(f'videos/{vid}: composition “{c["title"]}”: raag “{c["raag"]}” isn’t in raags.json')
                 prev = next((x for x in old.get(vid, {}).get('compositions', []) if x['id'] == c['id']), None)
                 c['updated'] = prev['updated'] if prev and prev.get('version') == c['version'] else today
                 comps.append(c)
@@ -227,7 +276,7 @@ def main():
         print(f'  ✓ {facts["taal"] or "taal not set"}, {facts["bpm"]} bpm, {facts["avartans"]} avartans, {len(comps)} composition(s)')
 
     for f in sorted(LIB.glob('*.json')):
-        if f.name not in LEGACY | {'index.json'}:
+        if f.name not in LEGACY | set(REFS) | {'index.json'}:
             problem(f'library/{f.name}: files go in a video folder now (library/videos/<videoId>/…)')
 
     videos.sort(key=lambda e: e['title'])
@@ -237,10 +286,17 @@ def main():
         'version': 1,
         'name': 'Avartan library',
         'generated': today,
+        **refs,
         'videos': videos,
     }
     text = json.dumps(index, ensure_ascii=False, indent=2) + '\n'
-    changed = not INDEX.exists() or json.loads(INDEX.read_text(encoding='utf-8')).get('videos') != videos
+    prev_ix = json.loads(INDEX.read_text(encoding='utf-8')) if INDEX.exists() else {}
+    changed = prev_ix.get('videos') != videos or any(prev_ix.get(k) != v for k, v in refs.items())
+    for v in videos:
+        if v.get('raag') and known_raags and raag_key(v['raag']) not in known_raags:
+            warnings.append(f'videos/{v["videoId"]}: raag “{v["raag"]}” isn’t in raags.json')
+    for w in warnings:
+        print(f'  note: {w}')
     if changed:
         INDEX.write_text(text, encoding='utf-8', newline='\n')
     n_c = sum(len(v['compositions']) for v in videos)

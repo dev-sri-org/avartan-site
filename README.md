@@ -9,6 +9,7 @@ https://dev-sri-org.github.io/avartan-site/
 - `privacy.html`: privacy policy (linked from the Chrome Web Store listing)
 - `library/`: the library (below)
 - `tools/build_library.py`: checks the library and writes `library/index.json`
+- `tools/make_raags_taals.py`: writes `library/raags.json` and `library/taals.json`
 
 ## The library
 
@@ -17,6 +18,8 @@ One folder per YouTube video:
 ```
 library/
   index.json                          generated: every video and its compositions
+  raags.json                          raags: thaat, jati, aroh, avroh, vadi, samvadi, nyas, pakad…
+  taals.json                          taals: matras, vibhags, tali/khali, theka, uses
   videos/
     <videoId>/
       video.json                      the video file
@@ -48,6 +51,17 @@ for that video: write it in Avartan (⚙️ › Composition, then ⬇ Download),
 with a script (e.g. `tools/make_kaushik_dhwani_practice.py` in the extension
 repo). Add `"video": "../video.json"` so that loading the composition's link
 alone also brings its video; `laya` and `tags` (lists) help people find it.
+
+**`raags.json`** (`"avartan-raags"`) and **`taals.json`** (`"avartan-taals"`)
+are reference lists. Avartan fetches them with the index (when their version
+changes) and keeps them on the machine: its ℹ️ Raag & Taal view shows the open
+video's taal and its composition's raag, and the composition editor suggests
+raag names. Notes use the composition grammar (`S r R g G M M# P d D n N`,
+`S'` taar, `N,` mandra, ` | ` between phrases). Edit them in
+`tools/make_raags_taals.py` and run it, then `build_library.py` (which checks
+every note, that taal ids match Avartan's, and notes raag names in videos and
+compositions that aren't in the list). `"reviewed": false` until a guru has
+been through the raags.
 
 ### Adding to the library
 
