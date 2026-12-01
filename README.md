@@ -6,6 +6,7 @@ https://dev-sri-org.github.io/avartan-site/
 - `index.html`: landing page
 - `library.html` + `library.js`: the library on the web (reads `library/index.json`)
 - `raag-prastuti.html`: Raag Prastuti compendium
+- `raags.html` (raags, with an index by thaat) and `taals.html`, both drawn by `raags-taals.js` from `library/raags.json` and `library/taals.json` (`raags-taals.html` forwards to them)
 - `privacy.html`: privacy policy (linked from the Chrome Web Store listing)
 - `library/`: the library (below)
 - `tools/build_library.py`: checks the library and writes `library/index.json`

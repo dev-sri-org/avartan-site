@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taals — Avartan</title>
+<meta name="description" content="Hindustani taals with their matras, vibhags, tali, khali and theka laid out by vibhag — the taal list of the Avartan library.">
+<link rel="icon" href="icon-128.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="taals">
+<main class="library rt">
+<header class="hero">
+  <img src="icon-128.png" width="72" height="72" alt="">
+  <div>
+    <h1>Taals <span class="deva">ताल</span></h1>
+    <p class="lead">Each taal’s matras, vibhags, tali and khali, and its theka laid out by vibhag. Raags have <a href="raags.html">their own page</a>.</p>
+  </div>
+</header>
+
+<div class="rt-tabs">
+  <a class="rt-tab" href="raags.html">Raags <span class="deva">राग</span></a>
+  <a class="rt-tab rt-tab-on" href="taals.html">Taals <span class="deva">ताल</span></a>
+  <span class="lib-spacer"></span>
+  <span class="rt-lang" role="group" aria-label="Notes in">
+    <button id="lang-en" class="rt-lang-btn" type="button" title="Notes in English: lowercase komal, M with a caret tivra">S R G</button>
+    <button id="lang-hi" class="rt-lang-btn deva-btn" type="button" title="Notes in Hindi (Bhatkhande): komal underlined, tivra with a stroke above">सा रे ग</button>
+  </span>
+</div>
+
+<div class="lib-filters" role="search">
+  <input id="q" type="search" placeholder="Search…" aria-label="Search">
+  <select id="f-1" aria-label="Filter"></select>
+  <select id="f-2" aria-label="Filter"></select>
+</div>
+<p id="count" class="muted" aria-live="polite">Loading…</p>
+<div id="entries"></div>
+
+<details class="howto">
+  <summary>How to read a taal</summary>
+  <p><strong>English:</strong> S R G M P D N, lowercase for komal (r g d n), M̂ for tivra Ma, a mark after the note (S′) for taar saptak and a dot below (Ṇ) for mandra.
+  <strong>Hindi (Bhatkhande):</strong> komal underlined (<span class="sw sw-hi sw-komal">रे</span>), tivra with a stroke above (<span class="sw sw-hi sw-tivra">म</span>), taar with a dot above (<span class="sw sw-hi sw-taar">सा</span>), mandra with a dot below (<span class="sw sw-hi sw-mandra">नि</span>).
+  <strong>|</strong> separates phrases. Taals: <strong>X</strong> is sam, numbers are tali (claps), <strong>0</strong> is khali (a wave of the hand).</p>
+  <p class="muted">These lists are what the Avartan extension shows in ℹ️ Raag &amp; Taal. They follow the common Bhatkhande-style descriptions; gharanas and teachers differ, especially on vadi, samvadi, nyas and pakad. Corrections are welcome: <a href="https://github.com/dev-sri-org/avartan-site/issues">open an issue</a>.</p>
+</details>
+
+<footer>
+  <a href="./">Avartan</a> ·
+  <a href="library.html">Library</a> ·
+  <a href="raags.html">Raags</a> ·
+  <a href="raag-prastuti.html">Raag Prastuti</a> ·
+  <a href="privacy.html">Privacy policy</a> ·
+  <a href="https://github.com/dev-sri-org/avartan-site/issues">Feedback &amp; support</a>
+</footer>
+</main>
+<script src="raags-taals.js"></script>
+</body>
+</html>

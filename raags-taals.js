@@ -1,15 +1,31 @@
-// Raags & Taals page: reads library/raags.json and library/taals.json (written
-// by tools/make_raags_taals.py), and library/index.json to link each raag and
-// taal to the library's videos and compositions. Built with DOM calls only
-// (no innerHTML), so text from the files can never become markup.
+// Raags page (raags.html) and Taals page (taals.html): read library/raags.json
+// and library/taals.json (written by tools/make_raags_taals.py), and
+// library/index.json to link each raag and taal to the library's videos and
+// compositions. <body data-page="raags|taals"> says which. Built with DOM
+// calls only (no innerHTML), so text from the files can never become markup.
 //
-// Links: raags-taals.html#raag-yaman, #taal-teentaal, ?taals, ?q=kalyan,
-// ?lang=hi.
+// Links: raags.html#raag-yaman, raags.html#thaat-kalyan, taals.html#taal-teentaal,
+// ?q=kalyan, ?lang=hi.
 (function () {
   'use strict';
 
   const LIB = new URL('library/', location.href);
+  const PAGE = document.body.dataset.page === 'taals' ? 'taals' : 'raags';
+  // The ten thaats (Bhatkhande), in his order, with their notes.
+  const THAATS = [
+    ['Bilawal', 'बिलावल', 'S R G M P D N'],
+    ['Kalyan', 'कल्याण', 'S R G M# P D N'],
+    ['Khamaj', 'खमाज', 'S R G M P D n'],
+    ['Bhairav', 'भैरव', 'S r G M P d N'],
+    ['Purvi', 'पूर्वी', 'S r G M# P d N'],
+    ['Marwa', 'मारवा', 'S r G M# P D N'],
+    ['Kafi', 'काफ़ी', 'S R g M P D n'],
+    ['Asavari', 'आसावरी', 'S R g M P d n'],
+    ['Bhairavi', 'भैरवी', 'S r g M P d n'],
+    ['Todi', 'तोड़ी', 'S r g M# P d N'],
+  ];
   const els = {
+    thaats: document.getElementById('thaat-index'),
     q: document.getElementById('q'),
     f1: document.getElementById('f-1'),
     f2: document.getElementById('f-2'),
@@ -22,7 +38,7 @@
   };
   const params = new URLSearchParams(location.search);
   const state = {
-    tab: location.hash.startsWith('#taal-') || params.has('taals') ? 'taals' : 'raags',
+    tab: PAGE,
     lang: params.get('lang') === 'hi' || (!params.get('lang') && localStorage.getItem('avartan-rt-lang') === 'hi') ? 'hi' : 'en',
   };
   let raags = [];
@@ -107,7 +123,7 @@
         h('h3', null, hi && r.nameHi ? r.nameHi : `Raag ${r.name}`, ' ', h('span', { className: 'deva rt-alt', textContent: hi ? r.name : r.nameHi || '' })),
         h('a', { className: 'rt-anchor muted', href: `#raag-${r.id}`, title: 'Link to this raag', textContent: '#' })),
       h('div', { className: 'lib-tags' },
-        r.thaat ? h('span', { className: 'lib-tag lib-tag-raag', textContent: `${r.thaat} thaat` }) : null,
+        r.thaat ? h('a', { className: 'lib-tag lib-tag-raag rt-tag-link', href: `#thaat-${r.thaat.toLowerCase()}`, title: 'The raags of this thaat', textContent: `${r.thaat} thaat` }) : null,
         r.jati ? h('span', { className: 'lib-tag', textContent: r.jati }) : null,
         r.time ? h('span', { className: 'lib-tag lib-tag-laya', textContent: r.time.replace(/\s*\(.*\)/, '') }) : null),
       h('dl', { className: 'rt-dl' },
@@ -200,11 +216,34 @@
     return [t.name, t.nameHi, t.id, t.theka, t.instrument, t.description, t.marks, ...list(t.aliases), ...list(t.laya), ...list(t.usedFor)].join(' ').toLowerCase();
   }
 
+  // Raags page: the ten thaats, each with its notes and its raags (links to their cards).
+  function renderThaats() {
+    if (!els.thaats) return;
+    const hi = state.lang === 'hi';
+    const byThaat = new Map(THAATS.map(([n]) => [n, []]));
+    const other = [];
+    for (const r of raags) (byThaat.get(r.thaat) || other).push(r);
+    const raagLink = (r) => h('a', { href: `#raag-${r.id}`, textContent: hi && r.nameHi ? r.nameHi : r.name, title: `${r.name} — aroh ${r.aroh}` });
+    const box = (name, nameHi, scale, rs) =>
+      h('section', { className: 'rt-thaat', id: `thaat-${name.toLowerCase()}` },
+        h('div', { className: 'rt-thaat-head' },
+          h('strong', { textContent: hi ? nameHi : name }), ' ', h('span', { className: 'deva rt-alt', textContent: hi ? name : nameHi }),
+          h('span', { className: 'lib-spacer' }),
+          h('span', { className: 'muted rt-small', textContent: `${rs.length} raag${rs.length === 1 ? '' : 's'}` })),
+        scale ? notes(scale) : null,
+        rs.length
+          ? h('div', { className: 'rt-thaat-raags' }, rs.flatMap((r, i) => [i ? h('span', { className: 'muted', textContent: '·' }) : null, raagLink(r)]))
+          : h('div', { className: 'muted rt-small', textContent: 'None in the list yet.' }));
+    els.thaats.replaceChildren(
+      ...THAATS.map(([n, nh, scale]) => box(n, nh, scale, byThaat.get(n).sort((a, b) => a.name.localeCompare(b.name)))),
+      ...(other.length ? [box('Other', 'अन्य', '', other)] : [])
+    );
+  }
+
   function render() {
-    els.tabR.classList.toggle('rt-tab-on', state.tab === 'raags');
-    els.tabT.classList.toggle('rt-tab-on', state.tab === 'taals');
-    els.tabR.setAttribute('aria-selected', String(state.tab === 'raags'));
-    els.tabT.setAttribute('aria-selected', String(state.tab === 'taals'));
+    if (els.tabR) els.tabR.classList.toggle('rt-tab-on', state.tab === 'raags');
+    if (els.tabT) els.tabT.classList.toggle('rt-tab-on', state.tab === 'taals');
+    renderThaats();
     els.en.classList.toggle('rt-lang-on', state.lang === 'en');
     els.hi.classList.toggle('rt-lang-on', state.lang === 'hi');
     const words = els.q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
@@ -221,14 +260,6 @@
     if (!shown.length && (raags.length || taals.length)) els.list.append(h('p', { className: 'muted', textContent: 'Nothing matches — try fewer words or clear a filter.' }));
   }
 
-  function setTab(tab) {
-    if (state.tab === tab) return;
-    state.tab = tab;
-    els.q.value = '';
-    fillFilters();
-    render();
-    history.replaceState(null, '', tab === 'taals' ? '?taals' : location.pathname);
-  }
   function setLang(lang) {
     state.lang = lang;
     try {
@@ -239,14 +270,15 @@
     render();
   }
 
-  // a #raag-… / #taal-… link: its tab, and scroll to it
+  // a #raag-… / #taal-… link: show it (all of the list), and scroll to it;
+  // one for the other page goes there
   function goToHash() {
     const m = /^#(raag|taal)-(.+)$/.exec(location.hash);
     if (!m) return;
     const tab = m[1] === 'raag' ? 'raags' : 'taals';
     if (state.tab !== tab) {
-      state.tab = tab;
-      fillFilters();
+      location.replace(`${tab}.html${location.hash}`);
+      return;
     }
     els.q.value = '';
     els.f1.value = '';
@@ -280,8 +312,6 @@
     goToHash();
   }
 
-  els.tabR.addEventListener('click', () => setTab('raags'));
-  els.tabT.addEventListener('click', () => setTab('taals'));
   els.en.addEventListener('click', () => setLang('en'));
   els.hi.addEventListener('click', () => setLang('hi'));
   els.q.addEventListener('input', render);
