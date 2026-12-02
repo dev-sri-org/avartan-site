@@ -234,7 +234,7 @@
 <p>Library videos come ready. For any other video, you tell Avartan the taal, the tempo and where the first sam is; it works out every avartan from there.</p>
 
 <figure class="shot">
-  <img src="guide/settings-taal.png" width="1600" height="987" alt="Settings, Taal tab: the taal picker, the tempo with Tap and fine steps, the bandish, sthayi, antara and mukhda matras, the lanes list with marker and tihai lanes, and the click.">
+  <img src="guide/settings-taal.png" width="1600" height="987" alt="Settings, Taal tab: the taal picker, the tempo with Tap and fine steps, the bandish, sthayi and antara matras, the lanes list with marker and tihai lanes, and the click.">
   <figcaption>Settings › Taal: taal, tempo, bandish, lanes and click.</figcaption>
 </figure>
 
@@ -245,7 +245,7 @@
   <li><strong>Tempo.</strong> Type the BPM, or press <strong>Tap</strong> on each matra while the video plays to measure it; −0.1 / +0.1 fine-tune it.</li>
   <li><strong>First sam.</strong> Play the video and, exactly on a sam, press <strong>Mark sam</strong> in the main pane. Now every avartan lines up.</li>
   <li><strong>Fine-tune.</strong> If the boxes run slightly ahead or behind, <strong>▼ / ▲</strong> move the sam by 10 ms. <strong>Re-sync</strong> snaps the nearest sam to this moment without renumbering, which is useful where a live performer drifts. <strong>⤒</strong> takes the first avartan in the table as the first sam.</li>
-  <li><strong>Bandish.</strong> Set the matra where the mukhda begins (and, if you like, where the sthayi, antara and mukhda start), so that ⇤ Bandish and the Bandish countdown work.</li>
+  <li><strong>Bandish.</strong> Set the matra where the bandish begins (and, if you like, where the sthayi and antara start), so that ⇤ Bandish and the Bandish countdown work. With a composition picked, a second row sets that composition’s own; what it leaves as “Video’s” follows the video.</li>
 </ol>
 <p class="note"><strong>Live performances</strong> rarely keep a perfect tempo. Mark the sam where you start practising, and use Re-sync when it drifts; or let 🧮 / 🥁 (below) make avartans from the times you mark.</p>
 </section>
@@ -275,7 +275,7 @@
   <li><strong>Tihai</strong> — a tihai of a length you choose that lands on a target matra (sam, or the bandish). The lane shows its three palas, numbered 1 2 3, and where it lands.</li>
   <li><strong>Taan</strong> — the length of a taan and where it should finish.</li>
 </ul>
-<p>👁 hides a lane from the beat view without deleting it.</p>
+<p>👁 hides a lane from the beat view without deleting it. The tihai lanes start hidden: set them up, then turn them on with 👁. Lanes on the bandish, sthayi or antara show only while a <strong>Bandish</strong> composition is picked.</p>
 <p class="practice"><strong>Why it helps:</strong> a tihai lane is a visual tihai calculator. Set a 3-matra tihai to sam and you see exactly on which matra to start the first pala, in every avartan, as the recording plays.</p>
 </section>
 
@@ -326,7 +326,7 @@
 
 <section id="editor">
 <h3>17. Writing a composition</h3>
-<p>⚙️ Settings › <strong>Composition</strong> (or ✎ next to the picker) is the editor. Fill in the details — title, raag (suggested from the raag list, with its aroh and avroh shown), taal and kind — and then one block per sanchay: its name, ang (alankar, sthayi, antara, taan…), how many times it plays, where it starts (◎ Now takes the avartan playing), and its avartans, one line each.</p>
+<p>⚙️ Settings › <strong>Composition</strong> (or ✎ next to the picker) is the editor. Fill in the details — title, raag (suggested from the raag list, with its aroh and avroh shown), taal and kind (<strong>Bandish</strong>, <strong>Practice set</strong> or <strong>Performance breakdown</strong>; a bandish also gets a Bandish section for where its bandish, sthayi and antara start, and shows the bandish lanes) — and then one block per sanchay: its name, ang (alankar, sthayi, antara, taan…), how many times it plays, where it starts (◎ Now takes the avartan playing), and its avartans, one line each.</p>
 <p>Write the matras of each line separated by spaces:</p>
 <table>
   <tr><th>Type</th><th>Means</th></tr>
@@ -338,7 +338,7 @@
   <tr><td><code>M~</code></td><td>gamak on M</td></tr>
   <tr><td><code>{G}M</code></td><td>kan swar: a grace G before M</td></tr>
 </table>
-<p>Mistakes and matra counts are checked as you type, with a preview of every avartan. <strong>Save</strong> keeps it on your computer and shows it; <strong>⬇ Download</strong> saves a file you can share.</p>
+<p>Mistakes and matra counts are checked as you type, with a preview of every avartan. <strong>Go round again</strong> repeats the set until the recording ends; with it off, a bandish or practice set ends the recording: the avartans after it leave the Avartans table and playing stops there. Every change is saved on your computer as you make it (a new composition as soon as it has a title) and shown on the video. <strong>↶</strong> and <strong>↷</strong> next to the picker (or <kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd>) undo and redo; <strong>⬇ Download</strong> saves a file you can share.</p>
 <p class="practice"><strong>Why it helps:</strong> a teacher can write a riyaz set once — 1-note, 2-note, 3-note thah alankars, a bandish — and every student practises it against the same recording, with the notes in time.</p>
 </section>
 
@@ -357,7 +357,7 @@
 <h2 class="part">Playlists, library and sharing</h2>
 
 <figure class="shot">
-  <img src="guide/playlists.png" width="1600" height="987" alt="The Playlists pane over the main pane, on the My Playlists tab: a field to load a shared playlist, a link to browse the library, and the playlists My Tracks and a test list with buttons to add the video, play and open, and Download and Upload at the bottom.">
+  <img src="guide/playlists.png" width="1600" height="987" alt="The Playlists pane over the main pane, on the My Playlists tab: a button to browse the library, and the playlists My Tracks and a test list with buttons to add the video, play and open, and Download and Upload at the bottom.">
   <figcaption>The Playlists pane, My Playlists tab.</figcaption>
 </figure>
 
@@ -430,7 +430,7 @@
   <dt>Display</dt><dd>Show or hide the matra boxes and the beat view.</dd>
   <dt>Lane names</dt><dd>English (SANCHAY, AVARTAN…) or Hindi (<span class="deva">संचय, आवर्तन…</span>); the notes follow.</dd>
   <dt>Panes</dt><dd>Dock or float the Avartans table and the Playlists pane.</dd>
-  <dt>Files</dt><dd>Save or load a track, load from a link, and the compositions on this computer. It also shows how much storage Avartan uses (it turns orange from 80%).</dd>
+  <dt>Files</dt><dd>Save or load a track (from a file on this computer), and the compositions on this computer. It also shows how much storage Avartan uses (it turns orange from 80%).</dd>
 </dl>
 <p class="note"><strong>Storage.</strong> Avartan keeps everything in the browser’s storage for extensions on your computer, with room for about 10 MB — thousands of videos’ settings. If a save ever fails because it is full, a message at the bottom of the page says so; delete videos, compositions or playlists you no longer need and try again. Uninstalling Avartan removes its data, so download your playlists first if you want to keep them.</p>
 </section>
@@ -483,6 +483,7 @@
   <tr><th>Do</th><th>To</th></tr>
   <tr><td><kbd>n</kbd> / <kbd>p</kbd></td><td>Next / previous avartan in the Avartans table (skipped ones are passed over)</td></tr>
   <tr><td><kbd>Enter</kbd> / <kbd>Esc</kbd></td><td>Save / cancel the field you are editing</td></tr>
+  <tr><td><kbd>Ctrl</kbd>+<kbd>Z</kbd> / <kbd>Ctrl</kbd>+<kbd>Y</kbd></td><td>Undo / redo in the composition editor (also <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd> to redo)</td></tr>
   <tr><td>Click a matra box</td><td>Jump to that matra in the current avartan</td></tr>
   <tr><td>Click or drag the beat view</td><td>Seek</td></tr>
   <tr><td>Click the main pane’s title, or ▴</td><td>Collapse / expand the main pane (and the Avartans table)</td></tr>

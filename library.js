@@ -44,22 +44,6 @@
     [...new Set(values)].filter(Boolean).sort().forEach((v) => sel.append(h('option', { value: v, textContent: v })));
   }
 
-  function copyButton(path, label) {
-    const text = label || 'Copy link';
-    const btn = h('button', { className: 'lib-btn lib-primary', type: 'button', textContent: text, title: 'Copy the link to paste into Avartan' });
-    btn.addEventListener('click', async () => {
-      const url = fileUrl(path);
-      try {
-        await navigator.clipboard.writeText(url);
-        btn.textContent = '✓ Copied';
-      } catch {
-        window.prompt('Copy this link:', url);
-      }
-      setTimeout(() => (btn.textContent = text), 1800);
-    });
-    return btn;
-  }
-
   function compositionRow(c) {
     const bits = [c.raag && `Raag ${c.raag}`, c.kind === 'performance' ? 'performance' : '', ...list(c.angs), `${c.sanchay} sanchay`, c.author && `by ${c.author}`].filter(Boolean);
     return h(
@@ -68,8 +52,7 @@
       h('div', { className: 'lib-comp-head' },
         h('span', { className: 'lib-comp-title', textContent: `♪ ${c.title}` }),
         h('span', { className: 'lib-spacer' }),
-        copyButton(c.file),
-        h('a', { className: 'lib-btn', href: fileUrl(c.file), download: '', textContent: 'Download' })
+        h('a', { className: 'lib-btn lib-primary', href: fileUrl(c.file), download: '', textContent: 'Download' })
       ),
       h('div', { className: 'muted lib-comp-bits', textContent: bits.join(' · ') }),
       c.description ? h('p', { className: 'lib-comp-desc', textContent: c.description }) : null
@@ -100,8 +83,7 @@
       h('p', { className: 'muted lib-facts', textContent: [v.avartans && `${v.avartans} avartans`, v.sanchay && `${v.sanchay} sanchay`].filter(Boolean).join(' · ') }),
       n ? h('ul', { className: 'lib-comps' }, v.compositions.map(compositionRow)) : null,
       h('div', { className: 'lib-foot' },
-        copyButton(v.file, n ? 'Copy video link' : 'Copy link'),
-        h('a', { className: 'lib-btn', href: fileUrl(v.file), download: '', textContent: 'Download' }),
+        h('a', { className: 'lib-btn lib-primary', href: fileUrl(v.file), download: '', textContent: n ? 'Download video' : 'Download' }),
         h('span', { className: 'lib-spacer' }),
         h('span', { className: 'muted lib-by' },
           v.artist ? `${v.artist} · ` : '',
