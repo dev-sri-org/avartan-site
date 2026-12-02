@@ -42,7 +42,7 @@
       "compositions": []
     },
     {
-      "videoId": "KNF9l0XR_uU",
+      "videoId": "T_AIvgA4ZNA",
       "title": "Teen Taal — E Scale, 120 BPM",
       "description": "A taal practice track at madhya laya: Teentaal at 120 BPM in E, 227 avartans. Compositions for it practise raags over the steady theka.",
       "type": "Practice track",
@@ -63,9 +63,9 @@
       "bpm": 120,
       "avartans": 227,
       "sanchay": 57,
-      "file": "videos/KNF9l0XR_uU/video.json",
-      "version": "58f368202831",
-      "updated": "2026-11-30",
+      "file": "videos/T_AIvgA4ZNA/video.json",
+      "version": "c325baf08127",
+      "updated": "2026-12-01",
       "compositions": [
         {
           "id": "kaushik-dhwani-practice",
@@ -88,14 +88,14 @@
           "description": "Alankars in Raag Kaushik Dhwani (aroh S G M D N S', avroh S' N D M G S; vadi Ma, samvadi Sa) in Teentaal, each played twice: 1-, 2-, 3- and 4-note groups, zigzag, meend and gamak in thah (one note per matra), then in dugun (two per matra), then in chaugun (four per matra; not meend and gamak). The set goes round again until the recording ends.",
           "sanchay": 19,
           "avartans": 48,
-          "file": "videos/KNF9l0XR_uU/compositions/kaushik-dhwani-practice.json",
-          "version": "b301b5dffe35",
-          "updated": "2026-11-30"
+          "file": "videos/T_AIvgA4ZNA/compositions/kaushik-dhwani-practice.json",
+          "version": "b307bdcf5445",
+          "updated": "2026-12-01"
         }
       ]
     },
     {
-      "videoId": "_sUlkwS77Ck",
+      "videoId": "YbDp45jba2Q",
       "title": "Vilambit Ek Taal — E Scale, 15 BPM",
       "description": "A taal practice track for slow vilambit: Vilambit Ektaal at 15 BPM in E, 38 avartans, gathered into sanchay of four.",
       "type": "Practice track",
@@ -116,8 +116,8 @@
       "bpm": 15,
       "avartans": 38,
       "sanchay": 10,
-      "file": "videos/_sUlkwS77Ck/video.json",
-      "version": "3688fc1db24a",
+      "file": "videos/YbDp45jba2Q/video.json",
+      "version": "ae7cdcd31d80",
       "updated": "2026-12-01",
       "compositions": [],
       "readOnly": true

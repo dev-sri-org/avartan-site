@@ -6,14 +6,14 @@
       "name": "Avartan demo",
       "items": [
         {
-          "url": "https://www.youtube.com/watch?v=_sUlkwS77Ck",
-          "videoId": "_sUlkwS77Ck",
+          "url": "https://www.youtube.com/watch?v=YbDp45jba2Q",
+          "videoId": "YbDp45jba2Q",
           "label": "Vilambit Ek Taal — E Scale, 15 BPM",
           "track": {
             "format": "avartan-track",
             "version": 2,
             "title": "Vilambit Ek Taal — E Scale, 15 BPM",
-            "audio": "youtube:_sUlkwS77Ck",
+            "audio": "youtube:YbDp45jba2Q",
             "settings": {
               "taal": "vilambitektaal",
               "custom": {
@@ -234,14 +234,14 @@
           }
         },
         {
-          "url": "https://www.youtube.com/watch?v=KNF9l0XR_uU",
-          "videoId": "KNF9l0XR_uU",
+          "url": "https://www.youtube.com/watch?v=T_AIvgA4ZNA",
+          "videoId": "T_AIvgA4ZNA",
           "label": "Teen Taal — E Scale, 120 BPM",
           "track": {
             "format": "avartan-track",
             "version": 2,
             "title": "Teen Taal — E Scale, 120 BPM",
-            "audio": "youtube:KNF9l0XR_uU",
+            "audio": "youtube:T_AIvgA4ZNA",
             "settings": {
               "taal": "teentaal",
               "custom": {

@@ -36,13 +36,13 @@ track writes) and what's said about it, written by hand:
 ```json
 {
   "format": "avartan-video", "version": 1,
-  "videoId": "KNF9l0XR_uU",
+  "videoId": "T_AIvgA4ZNA",
   "title": "Teen Taal — E Scale, 120 BPM",
   "description": "One or two sentences.",
   "type": "Practice track", "raag": "", "laya": ["Madhya"], "scale": "E",
   "artist": "", "curator": "Avartan", "curatorUrl": "https://…", "supportUrl": "https://…",
   "tags": ["beginner"], "added": "2026-11-28",
-  "track": { "format": "avartan-track", "version": 2, "audio": "youtube:KNF9l0XR_uU", "settings": {…}, "table": {…} },
+  "track": { "format": "avartan-track", "version": 2, "audio": "youtube:T_AIvgA4ZNA", "settings": {…}, "table": {…} },
   "compositions": [ … kept up to date by build_library.py … ]
 }
 ```
