@@ -116,7 +116,7 @@ def check_composition(path, vid, taal_of_video):
         'title': c.get('title', ''),
         'raag': c.get('raag', ''),
         'taal': TAALS.get(taal, (taal, None))[0],
-        'kind': c.get('kind', 'composition'),
+        'kind': c.get('kind', 'practice'),
         'author': c.get('author', ''),
         'laya': as_list(c.get('laya')),
         'tags': as_list(c.get('tags')),
