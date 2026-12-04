@@ -1,0 +1,1183 @@
+{
+  "format": "avartan-notation",
+  "version": 2,
+  "videoId": "T_AIvgA4ZNA",
+  "id": "video",
+  "title": "Teen Taal — E Scale, 120 BPM",
+  "raag": "",
+  "kind": "practice",
+  "author": "Avartan",
+  "laya": [
+    "Madhya"
+  ],
+  "tags": [
+    "beginner"
+  ],
+  "description": "A taal practice track at madhya laya: Teentaal at 120 BPM in E, 227 avartans. Compositions for it practise raags over the steady theka.",
+  "taal": "teentaal",
+  "bpm": 120,
+  "offset": 0,
+  "bandish": {
+    "start": 1
+  },
+  "lanes": [
+    {
+      "at": "bandish",
+      "type": "marker"
+    },
+    {
+      "gap": 0,
+      "hidden": true,
+      "land": "sam",
+      "pala": 3,
+      "type": "tihai"
+    },
+    {
+      "gap": 0,
+      "hidden": true,
+      "land": "bandish",
+      "pala": 3,
+      "type": "tihai"
+    }
+  ],
+  "avartans": [
+    {
+      "label": "Avartan 1",
+      "time": 0
+    },
+    {
+      "label": "Avartan 2",
+      "time": 8
+    },
+    {
+      "label": "Avartan 3",
+      "time": 16
+    },
+    {
+      "label": "Avartan 4",
+      "time": 24
+    },
+    {
+      "label": "Avartan 5",
+      "time": 32
+    },
+    {
+      "label": "Avartan 6",
+      "time": 40
+    },
+    {
+      "label": "Avartan 7",
+      "time": 48
+    },
+    {
+      "label": "Avartan 8",
+      "time": 56
+    },
+    {
+      "label": "Avartan 9",
+      "time": 64
+    },
+    {
+      "label": "Avartan 10",
+      "time": 72
+    },
+    {
+      "label": "Avartan 11",
+      "time": 80
+    },
+    {
+      "label": "Avartan 12",
+      "time": 88
+    },
+    {
+      "label": "Avartan 13",
+      "time": 96
+    },
+    {
+      "label": "Avartan 14",
+      "time": 104
+    },
+    {
+      "label": "Avartan 15",
+      "time": 112
+    },
+    {
+      "label": "Avartan 16",
+      "time": 120
+    },
+    {
+      "label": "Avartan 17",
+      "time": 128
+    },
+    {
+      "label": "Avartan 18",
+      "time": 136
+    },
+    {
+      "label": "Avartan 19",
+      "time": 144
+    },
+    {
+      "label": "Avartan 20",
+      "time": 152
+    },
+    {
+      "label": "Avartan 21",
+      "time": 160
+    },
+    {
+      "label": "Avartan 22",
+      "time": 168
+    },
+    {
+      "label": "Avartan 23",
+      "time": 176
+    },
+    {
+      "label": "Avartan 24",
+      "time": 184
+    },
+    {
+      "label": "Avartan 25",
+      "time": 192
+    },
+    {
+      "label": "Avartan 26",
+      "time": 200
+    },
+    {
+      "label": "Avartan 27",
+      "time": 208
+    },
+    {
+      "label": "Avartan 28",
+      "time": 216
+    },
+    {
+      "label": "Avartan 29",
+      "time": 224
+    },
+    {
+      "label": "Avartan 30",
+      "time": 232
+    },
+    {
+      "label": "Avartan 31",
+      "time": 240
+    },
+    {
+      "label": "Avartan 32",
+      "time": 248
+    },
+    {
+      "label": "Avartan 33",
+      "time": 256
+    },
+    {
+      "label": "Avartan 34",
+      "time": 264
+    },
+    {
+      "label": "Avartan 35",
+      "time": 272
+    },
+    {
+      "label": "Avartan 36",
+      "time": 280
+    },
+    {
+      "label": "Avartan 37",
+      "time": 288
+    },
+    {
+      "label": "Avartan 38",
+      "time": 296
+    },
+    {
+      "label": "Avartan 39",
+      "time": 304
+    },
+    {
+      "label": "Avartan 40",
+      "time": 312
+    },
+    {
+      "label": "Avartan 41",
+      "time": 320
+    },
+    {
+      "label": "Avartan 42",
+      "time": 328
+    },
+    {
+      "label": "Avartan 43",
+      "time": 336
+    },
+    {
+      "label": "Avartan 44",
+      "time": 344
+    },
+    {
+      "label": "Avartan 45",
+      "time": 352
+    },
+    {
+      "label": "Avartan 46",
+      "time": 360
+    },
+    {
+      "label": "Avartan 47",
+      "time": 368
+    },
+    {
+      "label": "Avartan 48",
+      "time": 376
+    },
+    {
+      "label": "Avartan 49",
+      "time": 384
+    },
+    {
+      "label": "Avartan 50",
+      "time": 392
+    },
+    {
+      "label": "Avartan 51",
+      "time": 400
+    },
+    {
+      "label": "Avartan 52",
+      "time": 408
+    },
+    {
+      "label": "Avartan 53",
+      "time": 416
+    },
+    {
+      "label": "Avartan 54",
+      "time": 424
+    },
+    {
+      "label": "Avartan 55",
+      "time": 432
+    },
+    {
+      "label": "Avartan 56",
+      "time": 440
+    },
+    {
+      "label": "Avartan 57",
+      "time": 448
+    },
+    {
+      "label": "Avartan 58",
+      "time": 456
+    },
+    {
+      "label": "Avartan 59",
+      "time": 464
+    },
+    {
+      "label": "Avartan 60",
+      "time": 472
+    },
+    {
+      "label": "Avartan 61",
+      "time": 480
+    },
+    {
+      "label": "Avartan 62",
+      "time": 488
+    },
+    {
+      "label": "Avartan 63",
+      "time": 496
+    },
+    {
+      "label": "Avartan 64",
+      "time": 504
+    },
+    {
+      "label": "Avartan 65",
+      "time": 512
+    },
+    {
+      "label": "Avartan 66",
+      "time": 520
+    },
+    {
+      "label": "Avartan 67",
+      "time": 528
+    },
+    {
+      "label": "Avartan 68",
+      "time": 536
+    },
+    {
+      "label": "Avartan 69",
+      "time": 544
+    },
+    {
+      "label": "Avartan 70",
+      "time": 552
+    },
+    {
+      "label": "Avartan 71",
+      "time": 560
+    },
+    {
+      "label": "Avartan 72",
+      "time": 568
+    },
+    {
+      "label": "Avartan 73",
+      "time": 576
+    },
+    {
+      "label": "Avartan 74",
+      "time": 584
+    },
+    {
+      "label": "Avartan 75",
+      "time": 592
+    },
+    {
+      "label": "Avartan 76",
+      "time": 600
+    },
+    {
+      "label": "Avartan 77",
+      "time": 608
+    },
+    {
+      "label": "Avartan 78",
+      "time": 616
+    },
+    {
+      "label": "Avartan 79",
+      "time": 624
+    },
+    {
+      "label": "Avartan 80",
+      "time": 632
+    },
+    {
+      "label": "Avartan 81",
+      "time": 640
+    },
+    {
+      "label": "Avartan 82",
+      "time": 648
+    },
+    {
+      "label": "Avartan 83",
+      "time": 656
+    },
+    {
+      "label": "Avartan 84",
+      "time": 664
+    },
+    {
+      "label": "Avartan 85",
+      "time": 672
+    },
+    {
+      "label": "Avartan 86",
+      "time": 680
+    },
+    {
+      "label": "Avartan 87",
+      "time": 688
+    },
+    {
+      "label": "Avartan 88",
+      "time": 696
+    },
+    {
+      "label": "Avartan 89",
+      "time": 704
+    },
+    {
+      "label": "Avartan 90",
+      "time": 712
+    },
+    {
+      "label": "Avartan 91",
+      "time": 720
+    },
+    {
+      "label": "Avartan 92",
+      "time": 728
+    },
+    {
+      "label": "Avartan 93",
+      "time": 736
+    },
+    {
+      "label": "Avartan 94",
+      "time": 744
+    },
+    {
+      "label": "Avartan 95",
+      "time": 752
+    },
+    {
+      "label": "Avartan 96",
+      "time": 760
+    },
+    {
+      "label": "Avartan 97",
+      "time": 768
+    },
+    {
+      "label": "Avartan 98",
+      "time": 776
+    },
+    {
+      "label": "Avartan 99",
+      "time": 784
+    },
+    {
+      "label": "Avartan 100",
+      "time": 792
+    },
+    {
+      "label": "Avartan 101",
+      "time": 800
+    },
+    {
+      "label": "Avartan 102",
+      "time": 808
+    },
+    {
+      "label": "Avartan 103",
+      "time": 816
+    },
+    {
+      "label": "Avartan 104",
+      "time": 824
+    },
+    {
+      "label": "Avartan 105",
+      "time": 832
+    },
+    {
+      "label": "Avartan 106",
+      "time": 840
+    },
+    {
+      "label": "Avartan 107",
+      "time": 848
+    },
+    {
+      "label": "Avartan 108",
+      "time": 856
+    },
+    {
+      "label": "Avartan 109",
+      "time": 864
+    },
+    {
+      "label": "Avartan 110",
+      "time": 872
+    },
+    {
+      "label": "Avartan 111",
+      "time": 880
+    },
+    {
+      "label": "Avartan 112",
+      "time": 888
+    },
+    {
+      "label": "Avartan 113",
+      "time": 896
+    },
+    {
+      "label": "Avartan 114",
+      "time": 904
+    },
+    {
+      "label": "Avartan 115",
+      "time": 912
+    },
+    {
+      "label": "Avartan 116",
+      "time": 920
+    },
+    {
+      "label": "Avartan 117",
+      "time": 928
+    },
+    {
+      "label": "Avartan 118",
+      "time": 936
+    },
+    {
+      "label": "Avartan 119",
+      "time": 944
+    },
+    {
+      "label": "Avartan 120",
+      "time": 952
+    },
+    {
+      "label": "Avartan 121",
+      "time": 960
+    },
+    {
+      "label": "Avartan 122",
+      "time": 968
+    },
+    {
+      "label": "Avartan 123",
+      "time": 976
+    },
+    {
+      "label": "Avartan 124",
+      "time": 984
+    },
+    {
+      "label": "Avartan 125",
+      "time": 992
+    },
+    {
+      "label": "Avartan 126",
+      "time": 1000
+    },
+    {
+      "label": "Avartan 127",
+      "time": 1008
+    },
+    {
+      "label": "Avartan 128",
+      "time": 1016
+    },
+    {
+      "label": "Avartan 129",
+      "time": 1024
+    },
+    {
+      "label": "Avartan 130",
+      "time": 1032
+    },
+    {
+      "label": "Avartan 131",
+      "time": 1040
+    },
+    {
+      "label": "Avartan 132",
+      "time": 1048
+    },
+    {
+      "label": "Avartan 133",
+      "time": 1056
+    },
+    {
+      "label": "Avartan 134",
+      "time": 1064
+    },
+    {
+      "label": "Avartan 135",
+      "time": 1072
+    },
+    {
+      "label": "Avartan 136",
+      "time": 1080
+    },
+    {
+      "label": "Avartan 137",
+      "time": 1088
+    },
+    {
+      "label": "Avartan 138",
+      "time": 1096
+    },
+    {
+      "label": "Avartan 139",
+      "time": 1104
+    },
+    {
+      "label": "Avartan 140",
+      "time": 1112
+    },
+    {
+      "label": "Avartan 141",
+      "time": 1120
+    },
+    {
+      "label": "Avartan 142",
+      "time": 1128
+    },
+    {
+      "label": "Avartan 143",
+      "time": 1136
+    },
+    {
+      "label": "Avartan 144",
+      "time": 1144
+    },
+    {
+      "label": "Avartan 145",
+      "time": 1152
+    },
+    {
+      "label": "Avartan 146",
+      "time": 1160
+    },
+    {
+      "label": "Avartan 147",
+      "time": 1168
+    },
+    {
+      "label": "Avartan 148",
+      "time": 1176
+    },
+    {
+      "label": "Avartan 149",
+      "time": 1184
+    },
+    {
+      "label": "Avartan 150",
+      "time": 1192
+    },
+    {
+      "label": "Avartan 151",
+      "time": 1200
+    },
+    {
+      "label": "Avartan 152",
+      "time": 1208
+    },
+    {
+      "label": "Avartan 153",
+      "time": 1216
+    },
+    {
+      "label": "Avartan 154",
+      "time": 1224
+    },
+    {
+      "label": "Avartan 155",
+      "time": 1232
+    },
+    {
+      "label": "Avartan 156",
+      "time": 1240
+    },
+    {
+      "label": "Avartan 157",
+      "time": 1248
+    },
+    {
+      "label": "Avartan 158",
+      "time": 1256
+    },
+    {
+      "label": "Avartan 159",
+      "time": 1264
+    },
+    {
+      "label": "Avartan 160",
+      "time": 1272
+    },
+    {
+      "label": "Avartan 161",
+      "time": 1280
+    },
+    {
+      "label": "Avartan 162",
+      "time": 1288
+    },
+    {
+      "label": "Avartan 163",
+      "time": 1296
+    },
+    {
+      "label": "Avartan 164",
+      "time": 1304
+    },
+    {
+      "label": "Avartan 165",
+      "time": 1312
+    },
+    {
+      "label": "Avartan 166",
+      "time": 1320
+    },
+    {
+      "label": "Avartan 167",
+      "time": 1328
+    },
+    {
+      "label": "Avartan 168",
+      "time": 1336
+    },
+    {
+      "label": "Avartan 169",
+      "time": 1344
+    },
+    {
+      "label": "Avartan 170",
+      "time": 1352
+    },
+    {
+      "label": "Avartan 171",
+      "time": 1360
+    },
+    {
+      "label": "Avartan 172",
+      "time": 1368
+    },
+    {
+      "label": "Avartan 173",
+      "time": 1376
+    },
+    {
+      "label": "Avartan 174",
+      "time": 1384
+    },
+    {
+      "label": "Avartan 175",
+      "time": 1392
+    },
+    {
+      "label": "Avartan 176",
+      "time": 1400
+    },
+    {
+      "label": "Avartan 177",
+      "time": 1408
+    },
+    {
+      "label": "Avartan 178",
+      "time": 1416
+    },
+    {
+      "label": "Avartan 179",
+      "time": 1424
+    },
+    {
+      "label": "Avartan 180",
+      "time": 1432
+    },
+    {
+      "label": "Avartan 181",
+      "time": 1440
+    },
+    {
+      "label": "Avartan 182",
+      "time": 1448
+    },
+    {
+      "label": "Avartan 183",
+      "time": 1456
+    },
+    {
+      "label": "Avartan 184",
+      "time": 1464
+    },
+    {
+      "label": "Avartan 185",
+      "time": 1472
+    },
+    {
+      "label": "Avartan 186",
+      "time": 1480
+    },
+    {
+      "label": "Avartan 187",
+      "time": 1488
+    },
+    {
+      "label": "Avartan 188",
+      "time": 1496
+    },
+    {
+      "label": "Avartan 189",
+      "time": 1504
+    },
+    {
+      "label": "Avartan 190",
+      "time": 1512
+    },
+    {
+      "label": "Avartan 191",
+      "time": 1520
+    },
+    {
+      "label": "Avartan 192",
+      "time": 1528
+    },
+    {
+      "label": "Avartan 193",
+      "time": 1536
+    },
+    {
+      "label": "Avartan 194",
+      "time": 1544
+    },
+    {
+      "label": "Avartan 195",
+      "time": 1552
+    },
+    {
+      "label": "Avartan 196",
+      "time": 1560
+    },
+    {
+      "label": "Avartan 197",
+      "time": 1568
+    },
+    {
+      "label": "Avartan 198",
+      "time": 1576
+    },
+    {
+      "label": "Avartan 199",
+      "time": 1584
+    },
+    {
+      "label": "Avartan 200",
+      "time": 1592
+    },
+    {
+      "label": "Avartan 201",
+      "time": 1600
+    },
+    {
+      "label": "Avartan 202",
+      "time": 1608
+    },
+    {
+      "label": "Avartan 203",
+      "time": 1616
+    },
+    {
+      "label": "Avartan 204",
+      "time": 1624
+    },
+    {
+      "label": "Avartan 205",
+      "time": 1632
+    },
+    {
+      "label": "Avartan 206",
+      "time": 1640
+    },
+    {
+      "label": "Avartan 207",
+      "time": 1648
+    },
+    {
+      "label": "Avartan 208",
+      "time": 1656
+    },
+    {
+      "label": "Avartan 209",
+      "time": 1664
+    },
+    {
+      "label": "Avartan 210",
+      "time": 1672
+    },
+    {
+      "label": "Avartan 211",
+      "time": 1680
+    },
+    {
+      "label": "Avartan 212",
+      "time": 1688
+    },
+    {
+      "label": "Avartan 213",
+      "time": 1696
+    },
+    {
+      "label": "Avartan 214",
+      "time": 1704
+    },
+    {
+      "label": "Avartan 215",
+      "time": 1712
+    },
+    {
+      "label": "Avartan 216",
+      "time": 1720
+    },
+    {
+      "label": "Avartan 217",
+      "time": 1728
+    },
+    {
+      "label": "Avartan 218",
+      "time": 1736
+    },
+    {
+      "label": "Avartan 219",
+      "time": 1744
+    },
+    {
+      "label": "Avartan 220",
+      "time": 1752
+    },
+    {
+      "label": "Avartan 221",
+      "time": 1760
+    },
+    {
+      "label": "Avartan 222",
+      "time": 1768
+    },
+    {
+      "label": "Avartan 223",
+      "time": 1776
+    },
+    {
+      "label": "Avartan 224",
+      "time": 1784
+    },
+    {
+      "label": "Avartan 225",
+      "time": 1792
+    },
+    {
+      "label": "Avartan 226",
+      "time": 1800
+    },
+    {
+      "label": "Avartan 227",
+      "time": 1808
+    }
+  ],
+  "sanchay": [
+    {
+      "name": "Sanchay 1",
+      "startTime": 0
+    },
+    {
+      "name": "Sanchay 2",
+      "startTime": 32
+    },
+    {
+      "name": "Sanchay 3",
+      "startTime": 64
+    },
+    {
+      "name": "Sanchay 4",
+      "startTime": 96
+    },
+    {
+      "name": "Sanchay 5",
+      "startTime": 128
+    },
+    {
+      "name": "Sanchay 6",
+      "startTime": 160
+    },
+    {
+      "name": "Sanchay 7",
+      "startTime": 192
+    },
+    {
+      "name": "Sanchay 8",
+      "startTime": 224
+    },
+    {
+      "name": "Sanchay 9",
+      "startTime": 256
+    },
+    {
+      "name": "Sanchay 10",
+      "startTime": 288
+    },
+    {
+      "name": "Sanchay 11",
+      "startTime": 320
+    },
+    {
+      "name": "Sanchay 12",
+      "startTime": 352
+    },
+    {
+      "name": "Sanchay 13",
+      "startTime": 384
+    },
+    {
+      "name": "Sanchay 14",
+      "startTime": 416
+    },
+    {
+      "name": "Sanchay 15",
+      "startTime": 448
+    },
+    {
+      "name": "Sanchay 16",
+      "startTime": 480
+    },
+    {
+      "name": "Sanchay 17",
+      "startTime": 512
+    },
+    {
+      "name": "Sanchay 18",
+      "startTime": 544
+    },
+    {
+      "name": "Sanchay 19",
+      "startTime": 576
+    },
+    {
+      "name": "Sanchay 20",
+      "startTime": 608
+    },
+    {
+      "name": "Sanchay 21",
+      "startTime": 640
+    },
+    {
+      "name": "Sanchay 22",
+      "startTime": 672
+    },
+    {
+      "name": "Sanchay 23",
+      "startTime": 704
+    },
+    {
+      "name": "Sanchay 24",
+      "startTime": 736
+    },
+    {
+      "name": "Sanchay 25",
+      "startTime": 768
+    },
+    {
+      "name": "Sanchay 26",
+      "startTime": 800
+    },
+    {
+      "name": "Sanchay 27",
+      "startTime": 832
+    },
+    {
+      "name": "Sanchay 28",
+      "startTime": 864
+    },
+    {
+      "name": "Sanchay 29",
+      "startTime": 896
+    },
+    {
+      "name": "Sanchay 30",
+      "startTime": 928
+    },
+    {
+      "name": "Sanchay 31",
+      "startTime": 960
+    },
+    {
+      "name": "Sanchay 32",
+      "startTime": 992
+    },
+    {
+      "name": "Sanchay 33",
+      "startTime": 1024
+    },
+    {
+      "name": "Sanchay 34",
+      "startTime": 1056
+    },
+    {
+      "name": "Sanchay 35",
+      "startTime": 1088
+    },
+    {
+      "name": "Sanchay 36",
+      "startTime": 1120
+    },
+    {
+      "name": "Sanchay 37",
+      "startTime": 1152
+    },
+    {
+      "name": "Sanchay 38",
+      "startTime": 1184
+    },
+    {
+      "name": "Sanchay 39",
+      "startTime": 1216
+    },
+    {
+      "name": "Sanchay 40",
+      "startTime": 1248
+    },
+    {
+      "name": "Sanchay 41",
+      "startTime": 1280
+    },
+    {
+      "name": "Sanchay 42",
+      "startTime": 1312
+    },
+    {
+      "name": "Sanchay 43",
+      "startTime": 1344
+    },
+    {
+      "name": "Sanchay 44",
+      "startTime": 1376
+    },
+    {
+      "name": "Sanchay 45",
+      "startTime": 1408
+    },
+    {
+      "name": "Sanchay 46",
+      "startTime": 1440
+    },
+    {
+      "name": "Sanchay 47",
+      "startTime": 1472
+    },
+    {
+      "name": "Sanchay 48",
+      "startTime": 1504
+    },
+    {
+      "name": "Sanchay 49",
+      "startTime": 1536
+    },
+    {
+      "name": "Sanchay 50",
+      "startTime": 1568
+    },
+    {
+      "name": "Sanchay 51",
+      "startTime": 1600
+    },
+    {
+      "name": "Sanchay 52",
+      "startTime": 1632
+    },
+    {
+      "name": "Sanchay 53",
+      "startTime": 1664
+    },
+    {
+      "name": "Sanchay 54",
+      "startTime": 1696
+    },
+    {
+      "name": "Sanchay 55",
+      "startTime": 1728
+    },
+    {
+      "name": "Sanchay 56",
+      "startTime": 1760
+    },
+    {
+      "name": "Sanchay 57",
+      "startTime": 1792
+    }
+  ]
+}

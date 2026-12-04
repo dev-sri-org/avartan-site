@@ -1,0 +1,39 @@
+{
+  "format": "avartan-video",
+  "version": 2,
+  "videoId": "T_AIvgA4ZNA",
+  "title": "Teen Taal — E Scale, 120 BPM",
+  "description": "A taal practice track at madhya laya: Teentaal at 120 BPM in E, 227 avartans. Compositions for it practise raags over the steady theka.",
+  "type": "Practice track",
+  "raag": "",
+  "laya": [
+    "Madhya"
+  ],
+  "scale": "E",
+  "tags": [
+    "beginner"
+  ],
+  "artist": "",
+  "curator": "Avartan",
+  "curatorUrl": "https://dev-sri-org.github.io/avartan-site/",
+  "supportUrl": "https://ko-fi.com/devsri",
+  "added": "2026-11-28",
+  "compositions": [
+    {
+      "id": "kaushik-dhwani-practice",
+      "title": "Raag Kaushik Dhwani — practice",
+      "raag": "Kaushik Dhwani",
+      "kind": "practice",
+      "author": "Avartan",
+      "file": "compositions/kaushik-dhwani-practice.json"
+    },
+    {
+      "id": "video",
+      "title": "Teen Taal — E Scale, 120 BPM",
+      "raag": "",
+      "kind": "practice",
+      "author": "Avartan",
+      "file": "compositions/video.json"
+    }
+  ]
+}

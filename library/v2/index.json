@@ -1,0 +1,130 @@
+{
+  "format": "avartan-library-index",
+  "version": 2,
+  "name": "Avartan library",
+  "generated": "2026-12-04",
+  "raags": {
+    "file": "../raags.json",
+    "version": "6751e8cc56f2",
+    "count": 32
+  },
+  "taals": {
+    "file": "../taals.json",
+    "version": "dc41c79e5a84",
+    "count": 14
+  },
+  "videos": [
+    {
+      "videoId": "kvtYYBQ4q70",
+      "title": "Kaushik Dhwani — vilambit jod",
+      "description": "A recording with its avartans already marked, to show how a marked-up track looks in the Table view.",
+      "type": "Recording",
+      "raag": "Kaushik Dhwani",
+      "laya": [
+        "Vilambit"
+      ],
+      "scale": "",
+      "artist": "",
+      "curator": "Avartan",
+      "curatorUrl": "https://dev-sri-org.github.io/avartan-site/",
+      "supportUrl": "https://ko-fi.com/devsri",
+      "tags": [
+        "jod"
+      ],
+      "added": "2026-11-28",
+      "kind": "performance",
+      "taal": "",
+      "bpm": 15,
+      "avartans": 16,
+      "sanchay": 2,
+      "file": "videos/kvtYYBQ4q70/compositions/video.json",
+      "version": "c665dc1d3c3a",
+      "updated": "2026-12-04",
+      "compositions": []
+    },
+    {
+      "videoId": "T_AIvgA4ZNA",
+      "title": "Teen Taal — E Scale, 120 BPM",
+      "description": "A taal practice track at madhya laya: Teentaal at 120 BPM in E, 227 avartans. Compositions for it practise raags over the steady theka.",
+      "type": "Practice track",
+      "raag": "",
+      "laya": [
+        "Madhya"
+      ],
+      "scale": "E",
+      "artist": "",
+      "curator": "Avartan",
+      "curatorUrl": "https://dev-sri-org.github.io/avartan-site/",
+      "supportUrl": "https://ko-fi.com/devsri",
+      "tags": [
+        "beginner"
+      ],
+      "added": "2026-11-28",
+      "kind": "practice",
+      "taal": "Teentaal",
+      "bpm": 120,
+      "avartans": 227,
+      "sanchay": 57,
+      "file": "videos/T_AIvgA4ZNA/compositions/video.json",
+      "version": "fefa9a959eeb",
+      "updated": "2026-12-04",
+      "compositions": [
+        {
+          "id": "kaushik-dhwani-practice",
+          "title": "Raag Kaushik Dhwani — practice",
+          "raag": "Kaushik Dhwani",
+          "kind": "practice",
+          "author": "Avartan",
+          "laya": [
+            "Madhya"
+          ],
+          "tags": [
+            "alankar",
+            "sargam",
+            "dugun",
+            "chaugun"
+          ],
+          "angs": [
+            "alankar"
+          ],
+          "description": "Alankars in Raag Kaushik Dhwani (aroh S G M D N S', avroh S' N D M G S; vadi Ma, samvadi Sa) in Teentaal, each played twice: 1-, 2-, 3- and 4-note groups, zigzag, meend and gamak in thah (one note per matra), then in dugun (two per matra), then in chaugun (four per matra; not meend and gamak). The set goes round again until the recording ends.",
+          "sanchay": 89,
+          "avartans": 227,
+          "withNotes": 227,
+          "file": "videos/T_AIvgA4ZNA/compositions/kaushik-dhwani-practice.json",
+          "version": "010df07fe054",
+          "updated": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "videoId": "YbDp45jba2Q",
+      "title": "Vilambit Ek Taal — E Scale, 15 BPM",
+      "description": "A taal practice track for slow vilambit: Vilambit Ektaal at 15 BPM in E, 38 avartans, gathered into sanchay of four.",
+      "type": "Practice track",
+      "raag": "",
+      "laya": [
+        "Vilambit"
+      ],
+      "scale": "E",
+      "artist": "",
+      "curator": "Avartan",
+      "curatorUrl": "https://dev-sri-org.github.io/avartan-site/",
+      "supportUrl": "https://ko-fi.com/devsri",
+      "tags": [
+        "beginner"
+      ],
+      "added": "2026-11-28",
+      "kind": "practice",
+      "taal": "Vilambit Ektaal",
+      "bpm": 15,
+      "avartans": 38,
+      "sanchay": 10,
+      "file": "videos/YbDp45jba2Q/compositions/video.json",
+      "version": "707035ebdf65",
+      "updated": "2026-12-04",
+      "compositions": [],
+      "readOnly": true
+    }
+  ]
+}

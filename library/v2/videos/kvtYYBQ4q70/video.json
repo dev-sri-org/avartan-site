@@ -1,0 +1,31 @@
+{
+  "format": "avartan-video",
+  "version": 2,
+  "videoId": "kvtYYBQ4q70",
+  "title": "Kaushik Dhwani — vilambit jod",
+  "description": "A recording with its avartans already marked, to show how a marked-up track looks in the Table view.",
+  "type": "Recording",
+  "raag": "Kaushik Dhwani",
+  "laya": [
+    "Vilambit"
+  ],
+  "scale": "",
+  "tags": [
+    "jod"
+  ],
+  "artist": "",
+  "curator": "Avartan",
+  "curatorUrl": "https://dev-sri-org.github.io/avartan-site/",
+  "supportUrl": "https://ko-fi.com/devsri",
+  "added": "2026-11-28",
+  "compositions": [
+    {
+      "id": "video",
+      "title": "Kaushik Dhwani — vilambit jod",
+      "raag": "Kaushik Dhwani",
+      "kind": "performance",
+      "author": "Avartan",
+      "file": "compositions/video.json"
+    }
+  ]
+}

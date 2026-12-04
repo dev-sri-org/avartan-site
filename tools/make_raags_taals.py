@@ -132,6 +132,14 @@ RAAGS = [
     raag('tilak-kamod', 'Tilak Kamod', 'तिलक कामोद', 'Khamaj', 'Audav–Sampurna', "P, N, S R G S | R M P D M P S'", "S' P D M G | S R G S N, P,", 'R', 'P', NIGHT2,
          'P, N, S R G S | R P M G | S N,', nyas=['G', 'S', 'P'],
          notes='Vakra (zigzag) phrases; komal Ni appears only in passing.'),
+    raag('pahadi', 'Pahadi', 'पहाड़ी', 'Bilawal', 'Audav–Sampurna', "S R G P D S'", "S' N D P M G R S", 'S', 'P', NIGHT1,
+         "G R S D, | P, D, S | G P D P G | R S", nyas=['S', 'P', 'G'], varjit=['M (aroh)', 'N (aroh)'],
+         chalan="S R G | P G R S | D, P, D, S | G P D S' | N D P | M G R S | D, S",
+         notes='A light (kshudra) raag from the folk songs of the hills, sung and played freely in dhuns, '
+               'thumri and film music. Like Bhupali going up, but it rests on Sa and dwells in the lower octave '
+               '(D, P, D, S); Ma and Ni come in coming down. Mishra Pahadi mixes in other notes '
+               '(komal Ga, Dha and Ni, tivra Ma) as the melody needs.',
+         similar=['bhupali'], aliases=['Pahari', 'Mishra Pahadi', 'Mishra Pahari']),
 ]
 
 TAALS = [
