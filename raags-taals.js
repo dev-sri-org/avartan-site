@@ -1,3 +1,4 @@
+// Copyright © 2026 Sri Dev. All rights reserved.
 // Raags page (raags.html) and Taals page (taals.html): read library/raags.json
 // and library/taals.json (written by tools/make_raags_taals.py), and
 // library/index.json to link each raag and taal to the library's videos and

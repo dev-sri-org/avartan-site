@@ -109,7 +109,7 @@
 <h3>3. The panes at a glance</h3>
 <dl class="terms">
   <dt>Main pane</dt>
-  <dd>The taal, the beat view, the transport and the speed. Its header holds the buttons for everything else: 🔗 notation link, ℹ️ Raag &amp; Taal, ❔ help, ⚙️ settings, 🎵 Playlists, 📑 Avartans table and ▴ collapse. Drag the header to move it; click ▴ (or the title) to fold it, which also hides the Avartans table so the whole video shows.</dd>
+  <dd>The taal, the beat view, the transport and the speed. Its header holds the buttons for everything else: 🔗 notation link, ℹ️ Raag &amp; Taal, ❔ help, ⚙️ settings, 🎵 Playlists, 📑 Avartans table, ▭ compact and ▴ collapse. Drag the header to move it; click ▴ (or the title) to fold it, which also hides the Avartans table so the whole video shows. <strong>▭ Compact</strong> keeps only the beat view, at the pane’s width, with no buttons and the Avartans table hidden: drag the bar above it up or down to see the video behind it, and double-click that bar for the full pane again.</dd>
   <dt>Avartans table</dt>
   <dd>Every avartan of the video, with its time and name, grouped into sanchay. It docks to the right of the main pane and moves with it; drag it by an empty spot of its bottom bar to place it anywhere, and drop it next to the main pane to dock it again. ✕ on its title bar or 📑 hides it.</dd>
   <dt>Playlists pane</dt>
@@ -165,7 +165,7 @@
 
 <section id="status">
 <h3>6. Where you are: the status line</h3>
-<p>At the start of the Divisions line: the avartan number (<strong>Av 6</strong>), the tempo, the matra number and its bol, and two countdowns — <strong>Bandish in</strong> and <strong>Sam in</strong> — that count the matras left before the mukhda and the next sam. While Silence waits, it shows <em>Your turn</em> with the seconds left.</p>
+<p>At the start of the Divisions line: the avartan number (<strong>Av 6</strong>), the tempo, the matra number and its bol, and two countdowns — <strong>Bandish in</strong> and <strong>Sam in</strong> — that count the matras left before the mukhda and the next sam, then the name of the taal that is playing. While Silence waits, it shows <em>Your turn</em> with the seconds left.</p>
 <p class="practice"><strong>Why it helps:</strong> “Sam in 3” tells you when to start a tihai or a mukhda so that it lands on sam, which is what you’re practising.</p>
 </section>
 
@@ -185,6 +185,7 @@
   <dt>⇤ Bandish</dt><dd>Back to the bandish matra of this avartan, to hear the mukhda again.</dd>
   <dt>↻ Loop</dt><dd>Loop 1, 2 or 4 avartans, sam to sam, from the one playing. The loop follows the taal, so it never cuts a phrase in the middle of a matra.</dd>
   <dt>Avartans table ↻</dt><dd>Loop one avartan or a whole sanchay from the table.</dd>
+  <dt>🔁</dt><dd>Next to ⇤ Bandish: replay this video when it ends, instead of going on to the next one.</dd>
   <dt>A / B</dt><dd>On the table’s bottom bar: set A and B at any two moments to loop exactly that stretch.</dd>
   <dt>n / p</dt><dd>Keyboard: next or previous avartan in the table, passing over the ones you’ve marked 🚫 skip.</dd>
 </dl>
@@ -218,6 +219,7 @@
 <p>Turn on <strong>🤫 Silence</strong> and the recording pauses after every avartan for exactly one avartan. During the pause the pane replays the avartan you just heard — its matras and, with a composition, its notes — with a countdown, and then the recording goes on.</p>
 <ul>
   <li>With <strong>↻ Loop</strong>, it pauses after each avartan of the loop and then goes round again.</li>
+  <li>With an <strong>A / B</strong> loop (Avartans table), it pauses once, at B, for as long as A → B, replaying it, and then goes round from A. Use it for a phrase that doesn't start or end on sam.</li>
   <li>Press play or seek to end a pause early.</li>
 </ul>
 <p class="practice"><strong>Why it helps:</strong> this is the guru–shishya pattern — the teacher sings, you sing it back. Silence turns any recording into that lesson: you hear one avartan, then sing it in the same laya while the boxes keep the count and the notes are in front of you.</p>
@@ -251,19 +253,21 @@
 </section>
 
 <figure class="shot narrow">
-  <img src="guide/avartans-table.png" width="712" height="1128" alt="The Avartans table: avartans numbered with times, grouped under sanchay headers like 1-note thah alankar, each with retime, loop, skip and delete buttons, and the bottom bar with add, new sanchay, layout, A and B, and loop video.">
+  <img src="guide/avartans-table.png" width="712" height="1128" alt="The Avartans table: avartans numbered with times, grouped under sanchay headers like 1-note thah alankar, each with retime, loop, skip and delete buttons, and the bottom bar with add, new sanchay, layout, and A and B.">
   <figcaption>The Avartans table, grouped into sanchay.</figcaption>
 </figure>
 
 <section id="table">
 <h3>13. The Avartans table and sanchay</h3>
-<p>The table lists the avartans of the video with their start times. Click a row to play from it; click a name to rename it (“Sthayi 1st line”, “Taan 3”, “Tihai to sam”…).</p>
+<p>The table lists the avartans of the video with their start times. Click an avartan’s number (it has a faint ▶ behind it) to play from it, or a sanchay’s number to play the whole sanchay from its start; click a name to rename it (“Sthayi 1st line”, “Taan 3”, “Tihai to sam”…).</p>
 <ul>
   <li><strong>+</strong> (bottom bar) adds an avartan at the current time; <strong>⏱</strong> sets a row’s time to now; <strong>🗑</strong> deletes it.</li>
   <li><strong>🧮</strong> (main pane) makes the avartans from the gap between the first two you marked; <strong>🥁</strong> makes one per avartan of the taal from the first sam to the end.</li>
-  <li><strong>↻</strong> loops one avartan; <strong>🚫</strong> skips it when stepping with n / p.</li>
+  <li><strong>↻</strong> loops one avartan; <strong>🚫</strong> skips it: it is passed over when playing, and by n / p.</li>
+  <li><strong>🙈</strong> (bottom bar) hides the skipped avartans and sanchay, so only the ones you practise are listed; click it again to show them.</li>
 </ul>
-<p><strong>Sanchay</strong> (<span class="deva">संचय</span>) are named runs of avartans: the alankars of a practice set, the sthayi and the antara, the vistar and the taans of a performance. <strong>🗂️</strong> starts a new sanchay at the playing avartan; it gathers every avartan after it up to the next sanchay. Loop, skip, rename, fold or remove a whole sanchay from its header. Until you start one, every avartan is in <em>Sanchay 0</em>.</p>
+<p><strong>Sanchay</strong> (<span class="deva">संचय</span>) are named runs of avartans: the alankars of a practice set, the sthayi and the antara, the vistar and the taans of a performance. <strong>🗂️</strong> starts a new sanchay: on the bottom bar at the playing avartan, on a row (it shows when the mouse is over it) at that avartan. It gathers every avartan after it up to the next sanchay. <strong>＋</strong> on a sanchay’s header adds an empty sanchay after it, so you can map out all the sections of a piece first (with no avartans yet, 🗂️ on the bottom bar adds one) and fill them as you mark the avartans. To move avartans between sanchay, drag one onto the sanchay above or below, past any empty ones: the boundary moves to it, and the avartans between go along, so the avartans always stay in time order. A sanchay left with no avartans stays, empty, to fill again or remove with 🗑. Loop, skip, rename, fold or remove a whole sanchay from its header. Until you start one, every avartan is in <em>Sanchay 0</em>.</p>
+<p>Skips are saved: a video’s skipped avartans and sanchay go into its track file, and a skipped sanchay of a composition into the composition (<code>"skip": true</code>), so they are still skipped when you share or load the file.</p>
 <p class="practice"><strong>Why it helps:</strong> a 30-minute recording becomes a map of its parts. Skip what you’ve mastered, loop the sanchay you’re working on, and press n to move through the avartans you’ve named.</p>
 </section>
 
@@ -497,6 +501,7 @@
   <tr><td>Click a matra box</td><td>Jump to that matra in the current avartan</td></tr>
   <tr><td>Click or drag the beat view</td><td>Seek</td></tr>
   <tr><td>Click the main pane’s title, or ▴</td><td>Collapse / expand the main pane (and the Avartans table)</td></tr>
+  <tr><td>▭, then double-click the bar above the beat view</td><td>Only the beat view, and back to the full pane</td></tr>
   <tr><td>Right-click 🔗</td><td>Edit the notation link</td></tr>
   <tr><td>Drag a pane’s header</td><td>Move it</td></tr>
 </table>
@@ -525,6 +530,7 @@
   <a href="raag-prastuti.html">Raag Prastuti</a> ·
   <a href="privacy.html">Privacy policy</a> ·
   <a href="https://github.com/dev-sri-org/avartan-site/issues">Feedback &amp; support</a>
+<p class="copyright">© 2026 Sri Dev. All rights reserved.</p>
 </footer>
 </main>
 </body>

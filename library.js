@@ -1,3 +1,4 @@
+// Copyright © 2026 Sri Dev. All rights reserved.
 // Library page: reads library/index.json (written by tools/build_library.py)
 // and lists every video with its compositions, with search and filters.
 // Built with DOM calls only (no innerHTML), so text from the index can never

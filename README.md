@@ -90,3 +90,7 @@ Opening it up later: contributors send a pull request adding a composition file
 is wrong, so it can run as a GitHub Actions check on each pull request.
 
 Feedback and support: open an issue in this repository.
+
+## Copyright
+
+Copyright © 2026 Sri Dev. All rights reserved. This site is proprietary; see [LICENSE](LICENSE).
