@@ -1,12 +1,12 @@
 // Copyright © 2026 Sri Dev. All rights reserved.
-// Library page: reads library/index.json (written by tools/build_library.py)
+// Library page: reads library/v2/index.json (written by tools/build_library.py)
 // and lists every video with its compositions, with search and filters.
 // Built with DOM calls only (no innerHTML), so text from the index can never
 // become markup.
 (function () {
   'use strict';
 
-  const BASE = new URL('library/', location.href);
+  const BASE = new URL('library/v2/', location.href);
   const els = {
     q: document.getElementById('q'),
     taal: document.getElementById('f-taal'),
@@ -32,6 +32,8 @@
   const list = (v) => (Array.isArray(v) ? v : v ? [v] : []).filter(Boolean);
   const safeUrl = (u) => (typeof u === 'string' && /^https:\/\//.test(u) ? u : null);
   const fileUrl = (path) => new URL(path, BASE).href;
+  // what a composition is, when it isn't a bandish or a practice set
+  const KIND = { performance: 'performance', dhun: 'light music / dhun' };
   const raagsOf = (v) => [v.raag, ...v.compositions.map((c) => c.raag)].filter(Boolean);
 
   function haystack(v) {
@@ -46,7 +48,7 @@
   }
 
   function compositionRow(c) {
-    const bits = [c.raag && `Raag ${c.raag}`, c.kind === 'performance' ? 'performance' : '', ...list(c.angs), `${c.sanchay} sanchay`, c.author && `by ${c.author}`].filter(Boolean);
+    const bits = [c.raag && `Raag ${c.raag}`, KIND[c.kind] || '', c.taal || '', ...list(c.angs), `${c.sanchay} sanchay`, c.author && `by ${c.author}`].filter(Boolean);
     return h(
       'li',
       { className: 'lib-comp' },
@@ -84,7 +86,7 @@
       h('p', { className: 'muted lib-facts', textContent: [v.avartans && `${v.avartans} avartans`, v.sanchay && `${v.sanchay} sanchay`].filter(Boolean).join(' · ') }),
       n ? h('ul', { className: 'lib-comps' }, v.compositions.map(compositionRow)) : null,
       h('div', { className: 'lib-foot' },
-        h('a', { className: 'lib-btn lib-primary', href: fileUrl(v.file), download: '', textContent: n ? 'Download video' : 'Download' }),
+        h('a', { className: 'lib-btn lib-primary', href: fileUrl(v.file), download: `${v.videoId}.json`, textContent: n ? 'Download video' : 'Download' }),
         h('span', { className: 'lib-spacer' }),
         h('span', { className: 'muted lib-by' },
           v.artist ? `${v.artist} · ` : '',
