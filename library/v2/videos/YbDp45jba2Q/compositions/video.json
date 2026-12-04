@@ -1,0 +1,240 @@
+{
+  "format": "avartan-notation",
+  "version": 2,
+  "videoId": "YbDp45jba2Q",
+  "id": "video",
+  "title": "Vilambit Ek Taal — E Scale, 15 BPM",
+  "raag": "",
+  "kind": "practice",
+  "author": "Avartan",
+  "laya": [
+    "Vilambit"
+  ],
+  "tags": [
+    "beginner"
+  ],
+  "description": "A taal practice track for slow vilambit: Vilambit Ektaal at 15 BPM in E, 38 avartans, gathered into sanchay of four.",
+  "readOnly": true,
+  "taal": "vilambitektaal",
+  "bpm": 15,
+  "offset": 0,
+  "bandish": {
+    "start": 1
+  },
+  "lanes": [
+    {
+      "at": "bandish",
+      "type": "marker"
+    },
+    {
+      "gap": 0,
+      "hidden": true,
+      "land": "sam",
+      "pala": 3,
+      "type": "tihai"
+    },
+    {
+      "gap": 0,
+      "hidden": true,
+      "land": "bandish",
+      "pala": 3,
+      "type": "tihai"
+    }
+  ],
+  "avartans": [
+    {
+      "label": "Avartan 1",
+      "time": 0
+    },
+    {
+      "label": "Avartan 2",
+      "time": 48
+    },
+    {
+      "label": "Avartan 3",
+      "time": 96
+    },
+    {
+      "label": "Avartan 4",
+      "time": 144
+    },
+    {
+      "label": "Avartan 5",
+      "time": 192
+    },
+    {
+      "label": "Avartan 6",
+      "time": 240
+    },
+    {
+      "label": "Avartan 7",
+      "time": 288
+    },
+    {
+      "label": "Avartan 8",
+      "time": 336
+    },
+    {
+      "label": "Avartan 9",
+      "time": 384
+    },
+    {
+      "label": "Avartan 10",
+      "time": 432
+    },
+    {
+      "label": "Avartan 11",
+      "time": 480
+    },
+    {
+      "label": "Avartan 12",
+      "time": 528
+    },
+    {
+      "label": "Avartan 13",
+      "time": 576
+    },
+    {
+      "label": "Avartan 14",
+      "time": 624
+    },
+    {
+      "label": "Avartan 15",
+      "time": 672
+    },
+    {
+      "label": "Avartan 16",
+      "time": 720
+    },
+    {
+      "label": "Avartan 17",
+      "time": 768
+    },
+    {
+      "label": "Avartan 18",
+      "time": 816
+    },
+    {
+      "label": "Avartan 19",
+      "time": 864
+    },
+    {
+      "label": "Avartan 20",
+      "time": 912
+    },
+    {
+      "label": "Avartan 21",
+      "time": 960
+    },
+    {
+      "label": "Avartan 22",
+      "time": 1008
+    },
+    {
+      "label": "Avartan 23",
+      "time": 1056
+    },
+    {
+      "label": "Avartan 24",
+      "time": 1104
+    },
+    {
+      "label": "Avartan 25",
+      "time": 1152
+    },
+    {
+      "label": "Avartan 26",
+      "time": 1200
+    },
+    {
+      "label": "Avartan 27",
+      "time": 1248
+    },
+    {
+      "label": "Avartan 28",
+      "time": 1296
+    },
+    {
+      "label": "Avartan 29",
+      "time": 1344
+    },
+    {
+      "label": "Avartan 30",
+      "time": 1392
+    },
+    {
+      "label": "Avartan 31",
+      "time": 1440
+    },
+    {
+      "label": "Avartan 32",
+      "time": 1488
+    },
+    {
+      "label": "Avartan 33",
+      "time": 1536
+    },
+    {
+      "label": "Avartan 34",
+      "time": 1584
+    },
+    {
+      "label": "Avartan 35",
+      "time": 1632
+    },
+    {
+      "label": "Avartan 36",
+      "time": 1680
+    },
+    {
+      "label": "Avartan 37",
+      "time": 1728
+    },
+    {
+      "label": "Avartan 38",
+      "time": 1776
+    }
+  ],
+  "sanchay": [
+    {
+      "name": "Sanchay 1",
+      "startTime": 0
+    },
+    {
+      "name": "Sanchay 2",
+      "startTime": 192
+    },
+    {
+      "name": "Sanchay 3",
+      "startTime": 384
+    },
+    {
+      "name": "Sanchay 4",
+      "startTime": 576
+    },
+    {
+      "name": "Sanchay 5",
+      "startTime": 768
+    },
+    {
+      "name": "Sanchay 6",
+      "startTime": 960
+    },
+    {
+      "name": "Sanchay 7",
+      "startTime": 1152
+    },
+    {
+      "name": "Sanchay 8",
+      "startTime": 1344
+    },
+    {
+      "name": "Sanchay 9",
+      "startTime": 1536
+    },
+    {
+      "name": "Sanchay 10",
+      "startTime": 1728
+    }
+  ]
+}

@@ -1,0 +1,1719 @@
+{
+  "format": "avartan-notation",
+  "version": 2,
+  "videoId": "T_AIvgA4ZNA",
+  "id": "kaushik-dhwani-practice",
+  "title": "Raag Kaushik Dhwani — practice",
+  "raag": "Kaushik Dhwani",
+  "kind": "practice",
+  "author": "Avartan",
+  "laya": [
+    "Madhya"
+  ],
+  "tags": [
+    "alankar",
+    "sargam",
+    "dugun",
+    "chaugun"
+  ],
+  "description": "Alankars in Raag Kaushik Dhwani (aroh S G M D N S', avroh S' N D M G S; vadi Ma, samvadi Sa) in Teentaal, each played twice: 1-, 2-, 3- and 4-note groups, zigzag, meend and gamak in thah (one note per matra), then in dugun (two per matra), then in chaugun (four per matra; not meend and gamak). The set goes round again until the recording ends.",
+  "taal": "teentaal",
+  "bpm": 120,
+  "offset": 0,
+  "bandish": {
+    "start": 1
+  },
+  "lanes": [
+    {
+      "at": "bandish",
+      "type": "marker"
+    },
+    {
+      "gap": 0,
+      "hidden": true,
+      "land": "sam",
+      "pala": 3,
+      "type": "tihai"
+    },
+    {
+      "gap": 0,
+      "hidden": true,
+      "land": "bandish",
+      "pala": 3,
+      "type": "tihai"
+    }
+  ],
+  "avartans": [
+    {
+      "time": 0,
+      "label": "Avartan 1",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 8,
+      "label": "Avartan 2",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 16,
+      "label": "Avartan 3",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 24,
+      "label": "Avartan 4",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 32,
+      "label": "Avartan 5",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 40,
+      "label": "Avartan 6",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 48,
+      "label": "Avartan 7",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 56,
+      "label": "Avartan 8",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 64,
+      "label": "Avartan 9",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 72,
+      "label": "Avartan 10",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 80,
+      "label": "Avartan 11",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 88,
+      "label": "Avartan 12",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 96,
+      "label": "Avartan 13",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 104,
+      "label": "Avartan 14",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 112,
+      "label": "Avartan 15",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 120,
+      "label": "Avartan 16",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 128,
+      "label": "Avartan 17",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 136,
+      "label": "Avartan 18",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 144,
+      "label": "Avartan 19",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 152,
+      "label": "Avartan 20",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 160,
+      "label": "Avartan 21",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 168,
+      "label": "Avartan 22",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 176,
+      "label": "Avartan 23",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 184,
+      "label": "Avartan 24",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 192,
+      "label": "Avartan 25",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 200,
+      "label": "Avartan 26",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 208,
+      "label": "Avartan 27",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 216,
+      "label": "Avartan 28",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 224,
+      "label": "Avartan 29",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 232,
+      "label": "Avartan 30",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 240,
+      "label": "Avartan 31",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 248,
+      "label": "Avartan 32",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 256,
+      "label": "Avartan 33",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 264,
+      "label": "Avartan 34",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 272,
+      "label": "Avartan 35",
+      "notes": "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+    },
+    {
+      "time": 280,
+      "label": "Avartan 36",
+      "notes": "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+    },
+    {
+      "time": 288,
+      "label": "Avartan 37",
+      "notes": "G~M~ D~N~ S'~S'~ N~D~ M~G~ SS G~M~ D~N~ S'~S'~ N~D~ M~G~ SS : : : :"
+    },
+    {
+      "time": 296,
+      "label": "Avartan 38",
+      "notes": "G~M~ D~N~ S'~S'~ N~D~ M~G~ SS G~M~ D~N~ S'~S'~ N~D~ M~G~ SS : : : :"
+    },
+    {
+      "time": 304,
+      "label": "Avartan 39",
+      "notes": "SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS :"
+    },
+    {
+      "time": 312,
+      "label": "Avartan 40",
+      "notes": "SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS :"
+    },
+    {
+      "time": 320,
+      "label": "Avartan 41",
+      "notes": "N,SSG GMMD DNNS' S'NND DMMG GSSN, N,SSG GMMD DNNS' S'NND DMMG GSSN, : : : :"
+    },
+    {
+      "time": 328,
+      "label": "Avartan 42",
+      "notes": "N,SSG GMMD DNNS' S'NND DMMG GSSN, N,SSG GMMD DNNS' S'NND DMMG GSSN, : : : :"
+    },
+    {
+      "time": 336,
+      "label": "Avartan 43",
+      "notes": "SGMG MDMD NDNS' S'NDN DMDM GMGS SGMG MDMD NDNS' S'NDN DMDM GMGS : : : :"
+    },
+    {
+      "time": 344,
+      "label": "Avartan 44",
+      "notes": "SGMG MDMD NDNS' S'NDN DMDM GMGS SGMG MDMD NDNS' S'NDN DMDM GMGS : : : :"
+    },
+    {
+      "time": 352,
+      "label": "Avartan 45",
+      "notes": "SGMD GMDN MDNS' S'NDM NDMG DMGS SGMD GMDN MDNS' S'NDM NDMG DMGS : : : :"
+    },
+    {
+      "time": 360,
+      "label": "Avartan 46",
+      "notes": "SGMD GMDN MDNS' S'NDM NDMG DMGS SGMD GMDN MDNS' S'NDM NDMG DMGS : : : :"
+    },
+    {
+      "time": 368,
+      "label": "Avartan 47",
+      "notes": "SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS"
+    },
+    {
+      "time": 376,
+      "label": "Avartan 48",
+      "notes": "SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS"
+    },
+    {
+      "time": 384,
+      "label": "Avartan 49",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 392,
+      "label": "Avartan 50",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 400,
+      "label": "Avartan 51",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 408,
+      "label": "Avartan 52",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 416,
+      "label": "Avartan 53",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 424,
+      "label": "Avartan 54",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 432,
+      "label": "Avartan 55",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 440,
+      "label": "Avartan 56",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 448,
+      "label": "Avartan 57",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 456,
+      "label": "Avartan 58",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 464,
+      "label": "Avartan 59",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 472,
+      "label": "Avartan 60",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 480,
+      "label": "Avartan 61",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 488,
+      "label": "Avartan 62",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 496,
+      "label": "Avartan 63",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 504,
+      "label": "Avartan 64",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 512,
+      "label": "Avartan 65",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 520,
+      "label": "Avartan 66",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 528,
+      "label": "Avartan 67",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 536,
+      "label": "Avartan 68",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 544,
+      "label": "Avartan 69",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 552,
+      "label": "Avartan 70",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 560,
+      "label": "Avartan 71",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 568,
+      "label": "Avartan 72",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 576,
+      "label": "Avartan 73",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 584,
+      "label": "Avartan 74",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 592,
+      "label": "Avartan 75",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 600,
+      "label": "Avartan 76",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 608,
+      "label": "Avartan 77",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 616,
+      "label": "Avartan 78",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 624,
+      "label": "Avartan 79",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 632,
+      "label": "Avartan 80",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 640,
+      "label": "Avartan 81",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 648,
+      "label": "Avartan 82",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 656,
+      "label": "Avartan 83",
+      "notes": "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+    },
+    {
+      "time": 664,
+      "label": "Avartan 84",
+      "notes": "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+    },
+    {
+      "time": 672,
+      "label": "Avartan 85",
+      "notes": "G~M~ D~N~ S'~S'~ N~D~ M~G~ SS G~M~ D~N~ S'~S'~ N~D~ M~G~ SS : : : :"
+    },
+    {
+      "time": 680,
+      "label": "Avartan 86",
+      "notes": "G~M~ D~N~ S'~S'~ N~D~ M~G~ SS G~M~ D~N~ S'~S'~ N~D~ M~G~ SS : : : :"
+    },
+    {
+      "time": 688,
+      "label": "Avartan 87",
+      "notes": "SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS :"
+    },
+    {
+      "time": 696,
+      "label": "Avartan 88",
+      "notes": "SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS :"
+    },
+    {
+      "time": 704,
+      "label": "Avartan 89",
+      "notes": "N,SSG GMMD DNNS' S'NND DMMG GSSN, N,SSG GMMD DNNS' S'NND DMMG GSSN, : : : :"
+    },
+    {
+      "time": 712,
+      "label": "Avartan 90",
+      "notes": "N,SSG GMMD DNNS' S'NND DMMG GSSN, N,SSG GMMD DNNS' S'NND DMMG GSSN, : : : :"
+    },
+    {
+      "time": 720,
+      "label": "Avartan 91",
+      "notes": "SGMG MDMD NDNS' S'NDN DMDM GMGS SGMG MDMD NDNS' S'NDN DMDM GMGS : : : :"
+    },
+    {
+      "time": 728,
+      "label": "Avartan 92",
+      "notes": "SGMG MDMD NDNS' S'NDN DMDM GMGS SGMG MDMD NDNS' S'NDN DMDM GMGS : : : :"
+    },
+    {
+      "time": 736,
+      "label": "Avartan 93",
+      "notes": "SGMD GMDN MDNS' S'NDM NDMG DMGS SGMD GMDN MDNS' S'NDM NDMG DMGS : : : :"
+    },
+    {
+      "time": 744,
+      "label": "Avartan 94",
+      "notes": "SGMD GMDN MDNS' S'NDM NDMG DMGS SGMD GMDN MDNS' S'NDM NDMG DMGS : : : :"
+    },
+    {
+      "time": 752,
+      "label": "Avartan 95",
+      "notes": "SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS"
+    },
+    {
+      "time": 760,
+      "label": "Avartan 96",
+      "notes": "SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS"
+    },
+    {
+      "time": 768,
+      "label": "Avartan 97",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 776,
+      "label": "Avartan 98",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 784,
+      "label": "Avartan 99",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 792,
+      "label": "Avartan 100",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 800,
+      "label": "Avartan 101",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 808,
+      "label": "Avartan 102",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 816,
+      "label": "Avartan 103",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 824,
+      "label": "Avartan 104",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 832,
+      "label": "Avartan 105",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 840,
+      "label": "Avartan 106",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 848,
+      "label": "Avartan 107",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 856,
+      "label": "Avartan 108",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 864,
+      "label": "Avartan 109",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 872,
+      "label": "Avartan 110",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 880,
+      "label": "Avartan 111",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 888,
+      "label": "Avartan 112",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 896,
+      "label": "Avartan 113",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 904,
+      "label": "Avartan 114",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 912,
+      "label": "Avartan 115",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 920,
+      "label": "Avartan 116",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 928,
+      "label": "Avartan 117",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 936,
+      "label": "Avartan 118",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 944,
+      "label": "Avartan 119",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 952,
+      "label": "Avartan 120",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 960,
+      "label": "Avartan 121",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 968,
+      "label": "Avartan 122",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 976,
+      "label": "Avartan 123",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 984,
+      "label": "Avartan 124",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 992,
+      "label": "Avartan 125",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 1000,
+      "label": "Avartan 126",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 1008,
+      "label": "Avartan 127",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 1016,
+      "label": "Avartan 128",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 1024,
+      "label": "Avartan 129",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 1032,
+      "label": "Avartan 130",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 1040,
+      "label": "Avartan 131",
+      "notes": "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+    },
+    {
+      "time": 1048,
+      "label": "Avartan 132",
+      "notes": "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+    },
+    {
+      "time": 1056,
+      "label": "Avartan 133",
+      "notes": "G~M~ D~N~ S'~S'~ N~D~ M~G~ SS G~M~ D~N~ S'~S'~ N~D~ M~G~ SS : : : :"
+    },
+    {
+      "time": 1064,
+      "label": "Avartan 134",
+      "notes": "G~M~ D~N~ S'~S'~ N~D~ M~G~ SS G~M~ D~N~ S'~S'~ N~D~ M~G~ SS : : : :"
+    },
+    {
+      "time": 1072,
+      "label": "Avartan 135",
+      "notes": "SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS :"
+    },
+    {
+      "time": 1080,
+      "label": "Avartan 136",
+      "notes": "SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS :"
+    },
+    {
+      "time": 1088,
+      "label": "Avartan 137",
+      "notes": "N,SSG GMMD DNNS' S'NND DMMG GSSN, N,SSG GMMD DNNS' S'NND DMMG GSSN, : : : :"
+    },
+    {
+      "time": 1096,
+      "label": "Avartan 138",
+      "notes": "N,SSG GMMD DNNS' S'NND DMMG GSSN, N,SSG GMMD DNNS' S'NND DMMG GSSN, : : : :"
+    },
+    {
+      "time": 1104,
+      "label": "Avartan 139",
+      "notes": "SGMG MDMD NDNS' S'NDN DMDM GMGS SGMG MDMD NDNS' S'NDN DMDM GMGS : : : :"
+    },
+    {
+      "time": 1112,
+      "label": "Avartan 140",
+      "notes": "SGMG MDMD NDNS' S'NDN DMDM GMGS SGMG MDMD NDNS' S'NDN DMDM GMGS : : : :"
+    },
+    {
+      "time": 1120,
+      "label": "Avartan 141",
+      "notes": "SGMD GMDN MDNS' S'NDM NDMG DMGS SGMD GMDN MDNS' S'NDM NDMG DMGS : : : :"
+    },
+    {
+      "time": 1128,
+      "label": "Avartan 142",
+      "notes": "SGMD GMDN MDNS' S'NDM NDMG DMGS SGMD GMDN MDNS' S'NDM NDMG DMGS : : : :"
+    },
+    {
+      "time": 1136,
+      "label": "Avartan 143",
+      "notes": "SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS"
+    },
+    {
+      "time": 1144,
+      "label": "Avartan 144",
+      "notes": "SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS"
+    },
+    {
+      "time": 1152,
+      "label": "Avartan 145",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 1160,
+      "label": "Avartan 146",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 1168,
+      "label": "Avartan 147",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 1176,
+      "label": "Avartan 148",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 1184,
+      "label": "Avartan 149",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 1192,
+      "label": "Avartan 150",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 1200,
+      "label": "Avartan 151",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 1208,
+      "label": "Avartan 152",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 1216,
+      "label": "Avartan 153",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 1224,
+      "label": "Avartan 154",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 1232,
+      "label": "Avartan 155",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 1240,
+      "label": "Avartan 156",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 1248,
+      "label": "Avartan 157",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 1256,
+      "label": "Avartan 158",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 1264,
+      "label": "Avartan 159",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 1272,
+      "label": "Avartan 160",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 1280,
+      "label": "Avartan 161",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 1288,
+      "label": "Avartan 162",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 1296,
+      "label": "Avartan 163",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 1304,
+      "label": "Avartan 164",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 1312,
+      "label": "Avartan 165",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 1320,
+      "label": "Avartan 166",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 1328,
+      "label": "Avartan 167",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 1336,
+      "label": "Avartan 168",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 1344,
+      "label": "Avartan 169",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 1352,
+      "label": "Avartan 170",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 1360,
+      "label": "Avartan 171",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 1368,
+      "label": "Avartan 172",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 1376,
+      "label": "Avartan 173",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 1384,
+      "label": "Avartan 174",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 1392,
+      "label": "Avartan 175",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 1400,
+      "label": "Avartan 176",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 1408,
+      "label": "Avartan 177",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 1416,
+      "label": "Avartan 178",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 1424,
+      "label": "Avartan 179",
+      "notes": "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+    },
+    {
+      "time": 1432,
+      "label": "Avartan 180",
+      "notes": "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+    },
+    {
+      "time": 1440,
+      "label": "Avartan 181",
+      "notes": "G~M~ D~N~ S'~S'~ N~D~ M~G~ SS G~M~ D~N~ S'~S'~ N~D~ M~G~ SS : : : :"
+    },
+    {
+      "time": 1448,
+      "label": "Avartan 182",
+      "notes": "G~M~ D~N~ S'~S'~ N~D~ M~G~ SS G~M~ D~N~ S'~S'~ N~D~ M~G~ SS : : : :"
+    },
+    {
+      "time": 1456,
+      "label": "Avartan 183",
+      "notes": "SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS :"
+    },
+    {
+      "time": 1464,
+      "label": "Avartan 184",
+      "notes": "SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS SGMD NS'S'N DMGS :"
+    },
+    {
+      "time": 1472,
+      "label": "Avartan 185",
+      "notes": "N,SSG GMMD DNNS' S'NND DMMG GSSN, N,SSG GMMD DNNS' S'NND DMMG GSSN, : : : :"
+    },
+    {
+      "time": 1480,
+      "label": "Avartan 186",
+      "notes": "N,SSG GMMD DNNS' S'NND DMMG GSSN, N,SSG GMMD DNNS' S'NND DMMG GSSN, : : : :"
+    },
+    {
+      "time": 1488,
+      "label": "Avartan 187",
+      "notes": "SGMG MDMD NDNS' S'NDN DMDM GMGS SGMG MDMD NDNS' S'NDN DMDM GMGS : : : :"
+    },
+    {
+      "time": 1496,
+      "label": "Avartan 188",
+      "notes": "SGMG MDMD NDNS' S'NDN DMDM GMGS SGMG MDMD NDNS' S'NDN DMDM GMGS : : : :"
+    },
+    {
+      "time": 1504,
+      "label": "Avartan 189",
+      "notes": "SGMD GMDN MDNS' S'NDM NDMG DMGS SGMD GMDN MDNS' S'NDM NDMG DMGS : : : :"
+    },
+    {
+      "time": 1512,
+      "label": "Avartan 190",
+      "notes": "SGMD GMDN MDNS' S'NDM NDMG DMGS SGMD GMDN MDNS' S'NDM NDMG DMGS : : : :"
+    },
+    {
+      "time": 1520,
+      "label": "Avartan 191",
+      "notes": "SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS"
+    },
+    {
+      "time": 1528,
+      "label": "Avartan 192",
+      "notes": "SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS SMGD MNDS' S'DNM DGMS"
+    },
+    {
+      "time": 1536,
+      "label": "Avartan 193",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 1544,
+      "label": "Avartan 194",
+      "notes": "S G M D N S' : : S' N D M G S : :"
+    },
+    {
+      "time": 1552,
+      "label": "Avartan 195",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 1560,
+      "label": "Avartan 196",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 1568,
+      "label": "Avartan 197",
+      "notes": "N, S S G G M M D D N N S' : : : :"
+    },
+    {
+      "time": 1576,
+      "label": "Avartan 198",
+      "notes": "S' N N D D M M G G S S N, S : : :"
+    },
+    {
+      "time": 1584,
+      "label": "Avartan 199",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 1592,
+      "label": "Avartan 200",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 1600,
+      "label": "Avartan 201",
+      "notes": "S G M G M D M D N D N S' : : : :"
+    },
+    {
+      "time": 1608,
+      "label": "Avartan 202",
+      "notes": "S' N D N D M D M G M G S : : : :"
+    },
+    {
+      "time": 1616,
+      "label": "Avartan 203",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 1624,
+      "label": "Avartan 204",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 1632,
+      "label": "Avartan 205",
+      "notes": "S G M D G M D N M D N S' : : : :"
+    },
+    {
+      "time": 1640,
+      "label": "Avartan 206",
+      "notes": "S' N D M N D M G D M G S : : : :"
+    },
+    {
+      "time": 1648,
+      "label": "Avartan 207",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 1656,
+      "label": "Avartan 208",
+      "notes": "S M G D M N D S' S' D N M D G M S"
+    },
+    {
+      "time": 1664,
+      "label": "Avartan 209",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 1672,
+      "label": "Avartan 210",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 1680,
+      "label": "Avartan 211",
+      "notes": "(G : M) : (M : D) : (D : N) : (N : S') :"
+    },
+    {
+      "time": 1688,
+      "label": "Avartan 212",
+      "notes": "(S' : N) : (N : D) : (D : M) : (M : G) :"
+    },
+    {
+      "time": 1696,
+      "label": "Avartan 213",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 1704,
+      "label": "Avartan 214",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 1712,
+      "label": "Avartan 215",
+      "notes": "G~ : M~ : D~ : N~ : S'~ : : : - - - -"
+    },
+    {
+      "time": 1720,
+      "label": "Avartan 216",
+      "notes": "S'~ : N~ : D~ : M~ : G~ : S : : : - -"
+    },
+    {
+      "time": 1728,
+      "label": "Avartan 217",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 1736,
+      "label": "Avartan 218",
+      "notes": "SG MD NS' S'N DM GS SG MD NS' S'N DM GS : : : :"
+    },
+    {
+      "time": 1744,
+      "label": "Avartan 219",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 1752,
+      "label": "Avartan 220",
+      "notes": "N,S SG GM MD DN NS' S'N ND DM MG GS SN, : : : :"
+    },
+    {
+      "time": 1760,
+      "label": "Avartan 221",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 1768,
+      "label": "Avartan 222",
+      "notes": "SG MG MD MD ND NS' S'N DN DM DM GM GS : : : :"
+    },
+    {
+      "time": 1776,
+      "label": "Avartan 223",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 1784,
+      "label": "Avartan 224",
+      "notes": "SG MD GM DN MD NS' S'N DM ND MG DM GS : : : :"
+    },
+    {
+      "time": 1792,
+      "label": "Avartan 225",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 1800,
+      "label": "Avartan 226",
+      "notes": "SM GD MN DS' S'D NM DG MS SM GD MN DS' S'D NM DG MS"
+    },
+    {
+      "time": 1808,
+      "label": "Avartan 227",
+      "notes": "(GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG) (GM) (MD) (DN) (NS') (S'N) (ND) (DM) (MG)"
+    }
+  ],
+  "sanchay": [
+    {
+      "name": "1-note · thah",
+      "startTime": 0,
+      "ang": "alankar",
+      "note": "Aroh and avroh, one note per matra."
+    },
+    {
+      "name": "2-note · thah",
+      "startTime": 16,
+      "ang": "alankar",
+      "note": "Pairs going up and coming down: N,S SG GM MD DN NS′ · S′N ND DM MG GS SN,."
+    },
+    {
+      "name": "3-note · thah",
+      "startTime": 48,
+      "ang": "alankar",
+      "note": "Groups of three: SGM GMD MDN DNS′ · S′ND NDM DMG MGS."
+    },
+    {
+      "name": "4-note · thah",
+      "startTime": 80,
+      "ang": "alankar",
+      "note": "Groups of four: SGMD GMDN MDNS′ · S′NDM NDMG DMGS."
+    },
+    {
+      "name": "Zigzag · thah",
+      "startTime": 112,
+      "ang": "alankar",
+      "note": "Up two, back one: SM GD MN DS′, then down the same way."
+    },
+    {
+      "name": "Meend · thah",
+      "startTime": 128,
+      "ang": "alankar",
+      "note": "Glide between neighbouring notes, holding each glide over two matras."
+    },
+    {
+      "name": "Gamak · thah",
+      "startTime": 160,
+      "ang": "alankar",
+      "note": "A gamak on each note, up to Sa and back."
+    },
+    {
+      "name": "1-note · dugun",
+      "startTime": 192,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "2-note · dugun",
+      "startTime": 208,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "3-note · dugun",
+      "startTime": 224,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "4-note · dugun",
+      "startTime": 240,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Zigzag · dugun",
+      "startTime": 256,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Meend · dugun",
+      "startTime": 272,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Gamak · dugun",
+      "startTime": 288,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "1-note · chaugun",
+      "startTime": 304,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "2-note · chaugun",
+      "startTime": 320,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "3-note · chaugun",
+      "startTime": 336,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "4-note · chaugun",
+      "startTime": 352,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "Zigzag · chaugun",
+      "startTime": 368,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "1-note · thah · 2",
+      "startTime": 384,
+      "ang": "alankar",
+      "note": "Aroh and avroh, one note per matra."
+    },
+    {
+      "name": "2-note · thah · 2",
+      "startTime": 400,
+      "ang": "alankar",
+      "note": "Pairs going up and coming down: N,S SG GM MD DN NS′ · S′N ND DM MG GS SN,."
+    },
+    {
+      "name": "3-note · thah · 2",
+      "startTime": 432,
+      "ang": "alankar",
+      "note": "Groups of three: SGM GMD MDN DNS′ · S′ND NDM DMG MGS."
+    },
+    {
+      "name": "4-note · thah · 2",
+      "startTime": 464,
+      "ang": "alankar",
+      "note": "Groups of four: SGMD GMDN MDNS′ · S′NDM NDMG DMGS."
+    },
+    {
+      "name": "Zigzag · thah · 2",
+      "startTime": 496,
+      "ang": "alankar",
+      "note": "Up two, back one: SM GD MN DS′, then down the same way."
+    },
+    {
+      "name": "Meend · thah · 2",
+      "startTime": 512,
+      "ang": "alankar",
+      "note": "Glide between neighbouring notes, holding each glide over two matras."
+    },
+    {
+      "name": "Gamak · thah · 2",
+      "startTime": 544,
+      "ang": "alankar",
+      "note": "A gamak on each note, up to Sa and back."
+    },
+    {
+      "name": "1-note · dugun · 2",
+      "startTime": 576,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "2-note · dugun · 2",
+      "startTime": 592,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "3-note · dugun · 2",
+      "startTime": 608,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "4-note · dugun · 2",
+      "startTime": 624,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Zigzag · dugun · 2",
+      "startTime": 640,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Meend · dugun · 2",
+      "startTime": 656,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Gamak · dugun · 2",
+      "startTime": 672,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "1-note · chaugun · 2",
+      "startTime": 688,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "2-note · chaugun · 2",
+      "startTime": 704,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "3-note · chaugun · 2",
+      "startTime": 720,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "4-note · chaugun · 2",
+      "startTime": 736,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "Zigzag · chaugun · 2",
+      "startTime": 752,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "1-note · thah · 3",
+      "startTime": 768,
+      "ang": "alankar",
+      "note": "Aroh and avroh, one note per matra."
+    },
+    {
+      "name": "2-note · thah · 3",
+      "startTime": 784,
+      "ang": "alankar",
+      "note": "Pairs going up and coming down: N,S SG GM MD DN NS′ · S′N ND DM MG GS SN,."
+    },
+    {
+      "name": "3-note · thah · 3",
+      "startTime": 816,
+      "ang": "alankar",
+      "note": "Groups of three: SGM GMD MDN DNS′ · S′ND NDM DMG MGS."
+    },
+    {
+      "name": "4-note · thah · 3",
+      "startTime": 848,
+      "ang": "alankar",
+      "note": "Groups of four: SGMD GMDN MDNS′ · S′NDM NDMG DMGS."
+    },
+    {
+      "name": "Zigzag · thah · 3",
+      "startTime": 880,
+      "ang": "alankar",
+      "note": "Up two, back one: SM GD MN DS′, then down the same way."
+    },
+    {
+      "name": "Meend · thah · 3",
+      "startTime": 896,
+      "ang": "alankar",
+      "note": "Glide between neighbouring notes, holding each glide over two matras."
+    },
+    {
+      "name": "Gamak · thah · 3",
+      "startTime": 928,
+      "ang": "alankar",
+      "note": "A gamak on each note, up to Sa and back."
+    },
+    {
+      "name": "1-note · dugun · 3",
+      "startTime": 960,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "2-note · dugun · 3",
+      "startTime": 976,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "3-note · dugun · 3",
+      "startTime": 992,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "4-note · dugun · 3",
+      "startTime": 1008,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Zigzag · dugun · 3",
+      "startTime": 1024,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Meend · dugun · 3",
+      "startTime": 1040,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Gamak · dugun · 3",
+      "startTime": 1056,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "1-note · chaugun · 3",
+      "startTime": 1072,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "2-note · chaugun · 3",
+      "startTime": 1088,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "3-note · chaugun · 3",
+      "startTime": 1104,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "4-note · chaugun · 3",
+      "startTime": 1120,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "Zigzag · chaugun · 3",
+      "startTime": 1136,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "1-note · thah · 4",
+      "startTime": 1152,
+      "ang": "alankar",
+      "note": "Aroh and avroh, one note per matra."
+    },
+    {
+      "name": "2-note · thah · 4",
+      "startTime": 1168,
+      "ang": "alankar",
+      "note": "Pairs going up and coming down: N,S SG GM MD DN NS′ · S′N ND DM MG GS SN,."
+    },
+    {
+      "name": "3-note · thah · 4",
+      "startTime": 1200,
+      "ang": "alankar",
+      "note": "Groups of three: SGM GMD MDN DNS′ · S′ND NDM DMG MGS."
+    },
+    {
+      "name": "4-note · thah · 4",
+      "startTime": 1232,
+      "ang": "alankar",
+      "note": "Groups of four: SGMD GMDN MDNS′ · S′NDM NDMG DMGS."
+    },
+    {
+      "name": "Zigzag · thah · 4",
+      "startTime": 1264,
+      "ang": "alankar",
+      "note": "Up two, back one: SM GD MN DS′, then down the same way."
+    },
+    {
+      "name": "Meend · thah · 4",
+      "startTime": 1280,
+      "ang": "alankar",
+      "note": "Glide between neighbouring notes, holding each glide over two matras."
+    },
+    {
+      "name": "Gamak · thah · 4",
+      "startTime": 1312,
+      "ang": "alankar",
+      "note": "A gamak on each note, up to Sa and back."
+    },
+    {
+      "name": "1-note · dugun · 4",
+      "startTime": 1344,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "2-note · dugun · 4",
+      "startTime": 1360,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "3-note · dugun · 4",
+      "startTime": 1376,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "4-note · dugun · 4",
+      "startTime": 1392,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Zigzag · dugun · 4",
+      "startTime": 1408,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Meend · dugun · 4",
+      "startTime": 1424,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Gamak · dugun · 4",
+      "startTime": 1440,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "1-note · chaugun · 4",
+      "startTime": 1456,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "2-note · chaugun · 4",
+      "startTime": 1472,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "3-note · chaugun · 4",
+      "startTime": 1488,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "4-note · chaugun · 4",
+      "startTime": 1504,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "Zigzag · chaugun · 4",
+      "startTime": 1520,
+      "ang": "alankar",
+      "note": "4 notes per matra."
+    },
+    {
+      "name": "1-note · thah · 5",
+      "startTime": 1536,
+      "ang": "alankar",
+      "note": "Aroh and avroh, one note per matra."
+    },
+    {
+      "name": "2-note · thah · 5",
+      "startTime": 1552,
+      "ang": "alankar",
+      "note": "Pairs going up and coming down: N,S SG GM MD DN NS′ · S′N ND DM MG GS SN,."
+    },
+    {
+      "name": "3-note · thah · 5",
+      "startTime": 1584,
+      "ang": "alankar",
+      "note": "Groups of three: SGM GMD MDN DNS′ · S′ND NDM DMG MGS."
+    },
+    {
+      "name": "4-note · thah · 5",
+      "startTime": 1616,
+      "ang": "alankar",
+      "note": "Groups of four: SGMD GMDN MDNS′ · S′NDM NDMG DMGS."
+    },
+    {
+      "name": "Zigzag · thah · 5",
+      "startTime": 1648,
+      "ang": "alankar",
+      "note": "Up two, back one: SM GD MN DS′, then down the same way."
+    },
+    {
+      "name": "Meend · thah · 5",
+      "startTime": 1664,
+      "ang": "alankar",
+      "note": "Glide between neighbouring notes, holding each glide over two matras."
+    },
+    {
+      "name": "Gamak · thah · 5",
+      "startTime": 1696,
+      "ang": "alankar",
+      "note": "A gamak on each note, up to Sa and back."
+    },
+    {
+      "name": "1-note · dugun · 5",
+      "startTime": 1728,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "2-note · dugun · 5",
+      "startTime": 1744,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "3-note · dugun · 5",
+      "startTime": 1760,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "4-note · dugun · 5",
+      "startTime": 1776,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Zigzag · dugun · 5",
+      "startTime": 1792,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    },
+    {
+      "name": "Meend · dugun · 5",
+      "startTime": 1808,
+      "ang": "alankar",
+      "note": "2 notes per matra."
+    }
+  ]
+}
