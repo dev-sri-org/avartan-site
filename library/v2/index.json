@@ -2,7 +2,7 @@
   "format": "avartan-library-index",
   "version": 2,
   "name": "Avartan library",
-  "generated": "2026-12-04",
+  "generated": "2026-12-05",
   "raags": {
     "file": "../raags.json",
     "version": "6751e8cc56f2",
@@ -64,14 +64,14 @@
       ],
       "added": "2026-11-28",
       "kind": "performance",
-      "taal": "",
+      "taal": "Vilambit Ektaal",
       "bpm": 15,
       "avartans": 16,
       "sanchay": 2,
       "withNotes": 0,
       "file": "videos/kvtYYBQ4q70/compositions/video.json",
-      "version": "c665dc1d3c3a",
-      "updated": "2026-12-04",
+      "version": "471d2b8b56b7",
+      "updated": "2026-12-05",
       "compositions": []
     },
     {

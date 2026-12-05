@@ -109,13 +109,11 @@
   "sanchay": [
     {
       "name": "Alaap",
-      "startTime": 88,
-      "taal": false
+      "startTime": 88
     },
     {
       "name": "Jod",
-      "startTime": 232,
-      "taal": false
+      "startTime": 232
     }
   ]
 }
