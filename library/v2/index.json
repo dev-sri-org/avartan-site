@@ -15,6 +15,36 @@
   },
   "videos": [
     {
+      "videoId": "EwOhxp1y7rg",
+      "title": "Mishra Pahadi Dhun — flute, with notation",
+      "description": "A light-music dhun in Mishra Pahadi, played on flute in C, in Dadra at 130 BPM: an introduction, a free alaap, then the mukhra and antara with their notes on every avartan, and the vistar. The introduction and the student playing are marked skip.",
+      "type": "Tutorial",
+      "raag": "Mishra Pahadi",
+      "laya": [
+        "Madhya"
+      ],
+      "scale": "C",
+      "artist": "",
+      "curator": "Avartan",
+      "curatorUrl": "https://dev-sri-org.github.io/avartan-site/",
+      "supportUrl": "https://ko-fi.com/devsri",
+      "tags": [
+        "flute",
+        "dhun",
+        "notation"
+      ],
+      "added": "2026-12-04",
+      "kind": "dhun",
+      "taal": "Dadra",
+      "bpm": 130,
+      "avartans": 58,
+      "sanchay": 5,
+      "file": "videos/EwOhxp1y7rg/compositions/video.json",
+      "version": "8c47f7018cf3",
+      "updated": "2026-12-04",
+      "compositions": []
+    },
+    {
       "videoId": "kvtYYBQ4q70",
       "title": "Kaushik Dhwani — vilambit jod",
       "description": "A recording with its avartans already marked, to show how a marked-up track looks in the Table view.",

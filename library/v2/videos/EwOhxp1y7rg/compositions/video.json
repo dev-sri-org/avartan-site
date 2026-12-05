@@ -1,0 +1,360 @@
+{
+  "format": "avartan-notation",
+  "version": 2,
+  "videoId": "EwOhxp1y7rg",
+  "id": "video",
+  "title": "Mishra Pahadi Dhun — flute, with notation",
+  "raag": "Mishra Pahadi",
+  "kind": "dhun",
+  "author": "Avartan",
+  "laya": [
+    "Madhya"
+  ],
+  "tags": [
+    "flute",
+    "dhun",
+    "notation"
+  ],
+  "description": "A light-music dhun in Mishra Pahadi, played on flute in C, in Dadra at 130 BPM: an introduction, a free alaap, then the mukhra and antara with their notes on every avartan, and the vistar. The introduction and the student playing are marked skip.",
+  "taal": "dadra",
+  "bpm": 130,
+  "offset": 445.46,
+  "bandish": {
+    "start": 1
+  },
+  "lanes": [
+    {
+      "at": "bandish",
+      "type": "marker"
+    },
+    {
+      "gap": 0,
+      "hidden": true,
+      "land": "sam",
+      "pala": 3,
+      "type": "tihai"
+    },
+    {
+      "gap": 0,
+      "hidden": true,
+      "land": "bandish",
+      "pala": 3,
+      "type": "tihai"
+    }
+  ],
+  "avartans": [
+    {
+      "label": "Introduction",
+      "time": 0.24
+    },
+    {
+      "label": "Alaap",
+      "time": 131.621
+    },
+    {
+      "label": "Recitation",
+      "skip": true,
+      "time": 436.075
+    },
+    {
+      "label": "Mukhra",
+      "notes": "G :G RS R R SD",
+      "time": 459.42
+    },
+    {
+      "label": "Avartan 5",
+      "notes": "S S - P,D,S P,D,: P",
+      "time": 462.189
+    },
+    {
+      "label": "Avartan 6",
+      "notes": "G :G RS R R SD",
+      "time": 464.958
+    },
+    {
+      "label": "Avartan 7",
+      "notes": "S - - - - -",
+      "time": 467.728
+    },
+    {
+      "label": "Avartan 8",
+      "notes": "G :G RS R R SD",
+      "time": 470.497
+    },
+    {
+      "label": "Avartan 9",
+      "notes": "S S - P,D,S P,D,: P",
+      "time": 473.266
+    },
+    {
+      "label": "Avartan 10",
+      "notes": "G :G RS R R SD",
+      "time": 476.035
+    },
+    {
+      "label": "Avartan 11",
+      "notes": "S - - - - -",
+      "time": 478.805
+    },
+    {
+      "label": "Avartan 12",
+      "notes": "S D S' PD P :",
+      "time": 481.574
+    },
+    {
+      "label": "Avartan 13",
+      "notes": "P DNS' N D P :",
+      "time": 484.343
+    },
+    {
+      "label": "Avartan 14",
+      "notes": "S D S' PD P :",
+      "time": 487.112
+    },
+    {
+      "label": "Avartan 15",
+      "notes": "P DNS' N D P :",
+      "time": 489.882
+    },
+    {
+      "label": "Avartan 16",
+      "notes": "P D: P G R S",
+      "time": 492.651
+    },
+    {
+      "label": "Avartan 17",
+      "notes": "SG R - - - -",
+      "time": 495.42
+    },
+    {
+      "label": "Avartan 18",
+      "notes": "P D: P G GRSR :S",
+      "time": 498.189
+    },
+    {
+      "label": "Avartan 19",
+      "notes": "S - - P,D, SR gG",
+      "time": 500.958
+    },
+    {
+      "label": "Avartan 20",
+      "notes": "G :G RS R R SD",
+      "time": 503.728
+    },
+    {
+      "label": "Avartan 21",
+      "notes": "S S - P,D,S P,D,: P",
+      "time": 506.497
+    },
+    {
+      "label": "Avartan 22",
+      "notes": "G :G RS R R SD",
+      "time": 509.266
+    },
+    {
+      "label": "Avartan 23",
+      "notes": "S - - - - -",
+      "time": 512.035
+    },
+    {
+      "label": "Avartan 24",
+      "skip": true,
+      "time": 514.805
+    },
+    {
+      "label": "Avartan 25",
+      "skip": true,
+      "time": 517.574
+    },
+    {
+      "label": "Avartan 26",
+      "skip": true,
+      "time": 520.343
+    },
+    {
+      "label": "Avartan 27",
+      "notes": "G G: g G - -",
+      "time": 523.112
+    },
+    {
+      "label": "Avartan 28",
+      "notes": "G P D PDP G RS",
+      "time": 525.882
+    },
+    {
+      "label": "Avartan 29",
+      "notes": "G P D S': S' R'G'",
+      "time": 528.651
+    },
+    {
+      "label": "Avartan 30",
+      "notes": "R' - - - - -",
+      "time": 531.42
+    },
+    {
+      "label": "Avartan 31",
+      "notes": "R' R' (:R' D) - -",
+      "time": 534.189
+    },
+    {
+      "label": "Avartan 32",
+      "notes": "R' R' M'G'R' D - -",
+      "time": 536.958
+    },
+    {
+      "label": "Avartan 33",
+      "notes": "R' R' :R' D :R' :S'",
+      "time": 539.728
+    },
+    {
+      "label": "Avartan 34",
+      "notes": "S' - - - - -",
+      "time": 542.497
+    },
+    {
+      "label": "Avartan 35",
+      "notes": "G G: g G - -",
+      "time": 545.266
+    },
+    {
+      "label": "Avartan 36",
+      "notes": "G P D PDP G RS",
+      "time": 548.035
+    },
+    {
+      "label": "Avartan 37",
+      "notes": "G G: g G - -",
+      "time": 550.805
+    },
+    {
+      "label": "Avartan 38",
+      "notes": "G G: g G - -",
+      "time": 553.574
+    },
+    {
+      "label": "Avartan 39",
+      "notes": "G P D PDP G RS",
+      "time": 556.343
+    },
+    {
+      "label": "Avartan 40",
+      "notes": "G P D S': S' R'G'",
+      "time": 559.112
+    },
+    {
+      "label": "Avartan 41",
+      "notes": "R' - - - - -",
+      "time": 561.882
+    },
+    {
+      "label": "Avartan 42",
+      "notes": "R' R' (:R' D) - -",
+      "time": 564.651
+    },
+    {
+      "label": "Avartan 43",
+      "notes": "R' R' M'G'R' D - -",
+      "time": 567.42
+    },
+    {
+      "label": "Avartan 44",
+      "notes": "R' R' :R' D :R' :S'",
+      "time": 570.189
+    },
+    {
+      "label": "Avartan 45",
+      "notes": "S' - - - - -",
+      "time": 572.958
+    },
+    {
+      "label": "Avartan 46",
+      "notes": "S' S': N D :P M",
+      "time": 575.728
+    },
+    {
+      "label": "Avartan 47",
+      "notes": "PD PD PM G - -",
+      "time": 578.497
+    },
+    {
+      "label": "Avartan 48",
+      "notes": "S' S': N D :P M",
+      "time": 581.266
+    },
+    {
+      "label": "Avartan 49",
+      "notes": "PD PD PM G - -",
+      "time": 584.035
+    },
+    {
+      "label": "Avartan 50",
+      "notes": "G G DP GR - -",
+      "time": 586.805
+    },
+    {
+      "label": "Avartan 51",
+      "notes": "MG :R :S SP, D,S Rg",
+      "time": 589.574
+    },
+    {
+      "label": "Avartan 52",
+      "notes": "G :G RS R R SD",
+      "time": 592.343
+    },
+    {
+      "label": "Avartan 53",
+      "notes": "S S - P,D,S P,D,: P",
+      "time": 595.112
+    },
+    {
+      "label": "Avartan 54",
+      "notes": "G :G RS R R SD",
+      "time": 597.882
+    },
+    {
+      "label": "Avartan 55",
+      "notes": "S S - P,D,S P,D,: P",
+      "time": 600.651
+    },
+    {
+      "label": "Students",
+      "time": 602.277
+    },
+    {
+      "label": "Vistar",
+      "time": 1005.006
+    },
+    {
+      "label": "Students",
+      "skip": true,
+      "time": 1374.902
+    }
+  ],
+  "sanchay": [
+    {
+      "name": "Introduction",
+      "skip": true,
+      "startTime": 0.24,
+      "taal": false
+    },
+    {
+      "name": "Alaap",
+      "startTime": 131.621,
+      "taal": false
+    },
+    {
+      "bpm": 130,
+      "name": "Mukhra - Antara",
+      "startTime": 459.42
+    },
+    {
+      "name": "Student Playing",
+      "skip": true,
+      "startTime": 602.277
+    },
+    {
+      "name": "Vistar",
+      "startTime": 1005.006
+    }
+  ]
+}
