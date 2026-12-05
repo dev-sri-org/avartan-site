@@ -310,6 +310,8 @@ def main():
             'bpm': own['bpm'],
             'avartans': own['avartans'],
             'sanchay': own['sanchay'],
+            # its own composition's avartans with notes (the Library says it comes with notes)
+            'withNotes': own['withNotes'],
             # importing the video = its own composition
             'file': own['file'],
             'version': own['version'],

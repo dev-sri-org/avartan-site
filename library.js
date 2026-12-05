@@ -38,7 +38,7 @@
 
   function haystack(v) {
     return [
-      v.title, v.description, v.type, v.raag, v.artist, v.curator, v.scale, v.taal, ...list(v.laya), ...list(v.tags),
+      v.title, v.description, v.type, v.raag, v.artist, v.curator, v.scale, v.taal, v.kind, KIND[v.kind], ...list(v.laya), ...list(v.tags),
       ...v.compositions.flatMap((c) => [c.title, c.raag, c.author, c.kind, c.description, ...list(c.tags), ...list(c.angs)]),
     ].join(' ').toLowerCase();
   }
@@ -73,7 +73,8 @@
     ].filter(Boolean);
     const curatorUrl = safeUrl(v.curatorUrl);
     const supportUrl = safeUrl(v.supportUrl);
-    const n = v.compositions.length;
+    // its own composition (the video's file) counts too
+    const n = v.compositions.length + 1;
     return h(
       'article',
       { className: 'lib-card', id: v.videoId },
@@ -83,10 +84,10 @@
       ),
       h('div', { className: 'lib-tags' }, tags.map(([k, t]) => h('span', { className: `lib-tag lib-tag-${k}`, textContent: t }))),
       v.description ? h('p', { textContent: v.description }) : null,
-      h('p', { className: 'muted lib-facts', textContent: [v.avartans && `${v.avartans} avartans`, v.sanchay && `${v.sanchay} sanchay`].filter(Boolean).join(' · ') }),
-      n ? h('ul', { className: 'lib-comps' }, v.compositions.map(compositionRow)) : null,
+      h('p', { className: 'muted lib-facts', textContent: [KIND[v.kind] || '', v.avartans && `${v.avartans} avartans`, v.sanchay && `${v.sanchay} sanchay`, v.withNotes > 0 ? `notes on ${v.withNotes} of ${v.avartans} avartans` : ''].filter(Boolean).join(' · ') }),
+      v.compositions.length ? h('ul', { className: 'lib-comps' }, v.compositions.map(compositionRow)) : null,
       h('div', { className: 'lib-foot' },
-        h('a', { className: 'lib-btn lib-primary', href: fileUrl(v.file), download: `${v.videoId}.json`, textContent: n ? 'Download video' : 'Download' }),
+        h('a', { className: 'lib-btn lib-primary', href: fileUrl(v.file), download: `${v.videoId}.json`, textContent: v.compositions.length ? 'Download video' : 'Download' }),
         h('span', { className: 'lib-spacer' }),
         h('span', { className: 'muted lib-by' },
           v.artist ? `${v.artist} · ` : '',
@@ -105,11 +106,11 @@
       (v) =>
         (!els.taal.value || v.taal === els.taal.value) &&
         (!els.raag.value || raagsOf(v).includes(els.raag.value)) &&
-        (els.kind.value !== 'with' || v.compositions.length) &&
+        (els.kind.value !== 'with' || v.withNotes > 0 || v.compositions.some((c) => c.withNotes > 0)) &&
         words.every((w) => v._hay.includes(w))
     );
     els.list.replaceChildren(...shown.map(card));
-    const comps = shown.reduce((n, v) => n + v.compositions.length, 0);
+    const comps = shown.reduce((n, v) => n + v.compositions.length + 1, 0);
     els.count.textContent = shown.length
       ? `${shown.length} of ${videos.length} video${videos.length === 1 ? '' : 's'} · ${comps} composition${comps === 1 ? '' : 's'}`
       : 'Nothing matches — try fewer words or clear a filter.';
