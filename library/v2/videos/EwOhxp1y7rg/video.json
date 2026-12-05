@@ -1,0 +1,33 @@
+{
+  "format": "avartan-video",
+  "version": 2,
+  "videoId": "EwOhxp1y7rg",
+  "title": "Mishra Pahadi Dhun — flute, with notation",
+  "description": "A light-music dhun in Mishra Pahadi, played on flute in C, in Dadra at 130 BPM: an introduction, a free alaap, then the mukhra and antara with their notes on every avartan, and the vistar. The introduction and the student playing are marked skip.",
+  "type": "Tutorial",
+  "raag": "Mishra Pahadi",
+  "laya": [
+    "Madhya"
+  ],
+  "scale": "C",
+  "tags": [
+    "flute",
+    "dhun",
+    "notation"
+  ],
+  "artist": "",
+  "curator": "Avartan",
+  "curatorUrl": "https://dev-sri-org.github.io/avartan-site/",
+  "supportUrl": "https://ko-fi.com/devsri",
+  "added": "2026-12-04",
+  "compositions": [
+    {
+      "id": "video",
+      "title": "Mishra Pahadi Dhun — flute, with notation",
+      "raag": "Mishra Pahadi",
+      "kind": "dhun",
+      "author": "Avartan",
+      "file": "compositions/video.json"
+    }
+  ]
+}
