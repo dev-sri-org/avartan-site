@@ -16,7 +16,7 @@
   "description": "A recording with its avartans already marked, to show how a marked-up track looks in the Table view.",
   "taal": "vilambitektaal",
   "bpm": 15,
-  "offset": 88,
+  "offset": 87.437,
   "bandish": {
     "start": 1
   },
@@ -43,77 +43,77 @@
   "avartans": [
     {
       "label": "Avartan 1",
-      "time": 88
+      "time": 87.437
     },
     {
       "label": "Avartan 2",
-      "time": 136
+      "time": 135.437
     },
     {
       "label": "Avartan 3",
-      "time": 184
+      "time": 183.437
     },
     {
       "label": "Avartan 4",
-      "time": 232
+      "time": 231.437
     },
     {
       "label": "Avartan 5",
-      "time": 280
+      "time": 279.437
     },
     {
       "label": "Avartan 6",
-      "time": 328
+      "time": 327.437
     },
     {
       "label": "Avartan 7",
-      "time": 376
+      "time": 375.437
     },
     {
       "label": "Avartan 8",
-      "time": 424
+      "time": 423.437
     },
     {
       "label": "Avartan 9",
-      "time": 472
+      "time": 471.437
     },
     {
       "label": "Avartan 10",
-      "time": 520
+      "time": 519.437
     },
     {
       "label": "Avartan 11",
-      "time": 568
+      "time": 567.437
     },
     {
       "label": "Avartan 12",
-      "time": 616
+      "time": 615.437
     },
     {
       "label": "Avartan 13",
-      "time": 664
+      "time": 663.437
     },
     {
       "label": "Avartan 14",
-      "time": 712
+      "time": 711.437
     },
     {
       "label": "Avartan 15",
-      "time": 760
+      "time": 759.437
     },
     {
       "label": "Avartan 16",
-      "time": 808
+      "time": 807.437
     }
   ],
   "sanchay": [
     {
       "name": "Alaap",
-      "startTime": 88
+      "startTime": 87.437
     },
     {
       "name": "Jod",
-      "startTime": 232
+      "startTime": 231.437
     }
   ]
 }
