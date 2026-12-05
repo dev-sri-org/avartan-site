@@ -1,6 +1,7 @@
+// Copyright © 2026 Sri Dev. All rights reserved.
 // Raags page (raags.html) and Taals page (taals.html): read library/raags.json
 // and library/taals.json (written by tools/make_raags_taals.py), and
-// library/index.json to link each raag and taal to the library's videos and
+// library/v2/index.json to link each raag and taal to the library's videos and
 // compositions. <body data-page="raags|taals"> says which. Built with DOM
 // calls only (no innerHTML), so text from the files can never become markup.
 //
@@ -297,7 +298,7 @@
         return null;
       }
     };
-    const [r, t, ix] = await Promise.all([get('raags.json'), get('taals.json'), get('index.json')]);
+    const [r, t, ix] = await Promise.all([get('raags.json'), get('taals.json'), get('v2/index.json')]);
     raags = (r && Array.isArray(r.raags) ? r.raags : []).slice().sort((a, b) => a.name.localeCompare(b.name));
     taals = (t && Array.isArray(t.taals) ? t.taals : []).slice();
     videos = ix && Array.isArray(ix.videos) ? ix.videos : [];
