@@ -271,12 +271,12 @@
     render();
   }
 
-  // a #raag-… / #taal-… link: show it (all of the list), and scroll to it;
+  // a #raag-… / #taal-… / #thaat-… link: show it (all of the list), and scroll to it;
   // one for the other page goes there
   function goToHash() {
-    const m = /^#(raag|taal)-(.+)$/.exec(location.hash);
+    const m = /^#(raag|taal|thaat)-(.+)$/.exec(location.hash);
     if (!m) return;
-    const tab = m[1] === 'raag' ? 'raags' : 'taals';
+    const tab = m[1] === 'taal' ? 'taals' : 'raags';
     if (state.tab !== tab) {
       location.replace(`${tab}.html${location.hash}`);
       return;
@@ -285,7 +285,7 @@
     els.f1.value = '';
     els.f2.value = '';
     render();
-    const el = document.getElementById(`${m[1]}-${m[2]}`);
+    const el = document.getElementById(`${m[1]}-${decodeURIComponent(m[2])}`);
     if (el) el.scrollIntoView({ block: 'start' });
   }
 

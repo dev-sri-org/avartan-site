@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thaats — Avartan</title>
+<meta name="description" content="The thaats one swar at a time: from all shuddh (Bilawal) to all komal (Bhairavi), all 32 seven-swar scales, and the raags of each from sampurna to audav.">
+<link rel="icon" href="icon-128.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body data-page="thaats">
+<main class="library rt th-page">
+<header class="hero">
+  <img src="icon-128.png" width="72" height="72" alt="">
+  <div>
+    <h1>Thaats, one swar at a time <span class="deva">थाट</span></h1>
+    <p class="lead">Start with every swar shuddh (Bilawal) and make one swar komal at each step until Re, Ga, Dha and Ni are all komal (Bhairavi). Each step is a thaat, and each thaat is the parent of raags from sampurna (7 swaras) down to audav (5). Click a raag for its pakad, chalan, vadi and time.</p>
+  </div>
+</header>
+
+<div class="rt-tabs">
+  <a class="rt-tab" href="raags.html">Raags <span class="deva">राग</span></a>
+  <a class="rt-tab rt-tab-on" href="thaats.html">Thaats <span class="deva">थाट</span></a>
+  <a class="rt-tab" href="taals.html">Taals <span class="deva">ताल</span></a>
+</div>
+
+<div class="th-legend">
+  <span><i class="th-dot th-s"></i>shuddh</span>
+  <span><i class="th-dot th-k"></i>komal (lower case: r g d n)</span>
+  <span><i class="th-dot th-t"></i>tivra Ma (M♯)</span>
+  <span><i class="th-grad"></i>bright to dark: tivra to all komal</span>
+</div>
+<nav class="th-nav"><a href="#ladder">The ladders</a><a href="#all">All 32 scales</a><a href="#jati">Sampurna to audav</a><a href="#raags">Raags</a></nav>
+
+<section id="ladder">
+  <h2 class="rt-h2">Two ladders, one swar per rung</h2>
+  <p class="muted">The ringed swar is the one that changed from the rung above. With shuddh Ma the ladder runs from all shuddh to all komal; with tivra Ma it runs from Kalyan to Todi and one rung past it.</p>
+  <div class="th-ladders" id="ladders"></div>
+  <p class="muted rt-small">Bhairav (S r G M P d N) sits off both ladders: it is Purvi with shuddh Ma, and two swaras (Ga, Ni) from Bhairavi.</p>
+</section>
+
+<section id="all">
+  <h2 class="rt-h2">All 32 scales of seven swaras</h2>
+  <p class="muted">Sa and Pa never change; Re, Ga, Dha and Ni can each be shuddh or komal, and Ma shuddh or tivra: 2 × 2 × 2 × 2 × 2 = 32 scales. Bhatkhande named ten of them as thaats.</p>
+  <div class="th-ctl" role="group" aria-label="Show">
+    <span class="muted">Show</span>
+    <button id="f-all" type="button" aria-pressed="true">All 32</button>
+    <button id="f-thaat" type="button" aria-pressed="false">The 10 thaats</button>
+  </div>
+  <div class="th-ctl" role="group" aria-label="Sort by">
+    <span class="muted">Sort by</span>
+    <button id="s-komal" type="button" aria-pressed="true">Komal swaras, 0 to 4</button>
+    <button id="s-bright" type="button" aria-pressed="false">Brightness (tivra +1, komal −1)</button>
+  </div>
+  <div class="th-scroll"><table class="th-table th-stack" id="scales">
+    <thead><tr><th>#</th><th>Swaras</th><th>Thaat</th><th>Komal</th><th>Ma</th><th>Raags (sampurna to audav)</th><th>One swar away</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+</section>
+
+<section id="jati">
+  <h2 class="rt-h2">From sampurna to audav</h2>
+  <p class="muted">A raag’s jati counts its swaras going up (aroh) and coming down (avroh): sampurna has all 7, shadav 6, audav 5. Rows are the aroh, columns the avroh; each raag takes its thaat’s colour.</p>
+  <div class="th-jg" id="jgrid"></div>
+</section>
+
+<section id="raags">
+  <h2 class="rt-h2">The raags, with the swaras they actually use</h2>
+  <p class="muted">A raag borrows its thaat’s swaras but may drop some (varjit) or add a second form of one, like both Ni in Khamaj or both Ma in Bihag.</p>
+  <div class="th-ctl" role="group" aria-label="Sort raags by">
+    <span class="muted">Sort by</span>
+    <button id="r-ladder" type="button" aria-pressed="true">Thaat, bright to dark</button>
+    <button id="r-jati" type="button" aria-pressed="false">Jati, sampurna to audav</button>
+    <button id="r-name" type="button" aria-pressed="false">Name</button>
+  </div>
+  <p id="count" class="muted" aria-live="polite">Loading the raags…</p>
+  <div class="th-scroll"><table class="th-table th-stack" id="rtab">
+    <thead><tr><th>Raag</th><th>Thaat</th><th>Jati</th><th>Swaras used</th><th>Varjit</th><th>Aroh</th><th>Avroh</th></tr></thead>
+    <tbody></tbody>
+  </table></div>
+  <p class="muted rt-small">The raags are the Avartan library’s raag list, the same one as on the <a href="raags.html">Raags</a> page. Swar letters: S r R g G M M♯ P d D n N, lower case komal, M♯ tivra. Corrections are welcome: <a href="https://github.com/dev-sri-org/avartan-site/issues">open an issue</a>.</p>
+</section>
+
+<footer>
+  <a href="guide.html">Guide</a> ·
+  <a href="./">Avartan</a> ·
+  <a href="library.html">Library</a> ·
+  <a href="raags.html">Raags</a> ·
+  <a href="thaats.html">Thaats</a> ·
+  <a href="taals.html">Taals</a> ·
+  <a href="raag-prastuti.html">Raag Prastuti</a> ·
+  <a href="privacy.html">Privacy policy</a> ·
+  <a href="https://github.com/dev-sri-org/avartan-site/issues">Feedback &amp; support</a>
+<p class="copyright">© 2026 Sri Dev. All rights reserved.</p>
+</footer>
+</main>
+<script src="thaats.js"></script>
+</body>
+</html>
