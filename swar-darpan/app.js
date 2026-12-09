@@ -76,7 +76,9 @@
   function swarHTML(deva, octave) {
     const n = Math.min(2, Math.abs(octave));
     const dots = n ? `<span class="dots ${octave < 0 ? 'below' : 'above'}">${'<i></i>'.repeat(n)}</span>` : '';
-    return `<span class="sw">${deva}${dots}</span>`;
+    // komal (॒) and tivra (॑) are drawn by CSS too: fonts render the Unicode marks poorly.
+    const cls = deva.includes('\u0952') ? ' komal' : deva.includes('\u0951') ? ' tivra-hi' : '';
+    return `<span class="sw${cls}">${deva.replace(/[\u0951\u0952]/g, '')}${dots}</span>`;
   }
 
   // Bansuri range: mandra Pa (all holes closed) up to taar Pa = two octaves.
@@ -104,7 +106,7 @@
       const b = document.createElement('button');
       b.className = 'chip' + (allowed.has(i) ? ' in-raga' : '');
       b.dataset.index = i;
-      b.innerHTML = `<span class="d">${s.deva}</span><span class="l">${s.name}</span>`;
+      b.innerHTML = `<span class="d">${swarHTML(s.deva, 0)}</span><span class="l">${s.name}</span>`;
       b.title = allowed.has(i) ? 'In raga — click to remove' : 'Not in raga — click to add';
       b.addEventListener('click', () => toggleSwar(i));
       el.chips.appendChild(b);
@@ -135,7 +137,7 @@
   async function start() {
     if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
       el.status.textContent = 'Microphone not available. Open this page via http://localhost or https://';
-      return;
+      return false;
     }
     try {
       stream = await navigator.mediaDevices.getUserMedia({
@@ -143,7 +145,7 @@
       });
     } catch (e) {
       el.status.textContent = 'Microphone permission denied: ' + e.message;
-      return;
+      return false;
     }
     audioCtx = new (window.AudioContext || window.webkitAudioContext)();
     const src = audioCtx.createMediaStreamSource(stream);
@@ -158,6 +160,7 @@
     requestAnimationFrame(loop);
     keepAwake();
     if (window.matchMedia('(max-width: 860px)').matches) el.startBtn.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    return true;
   }
 
   // Keep a phone screen on while listening (where supported).
@@ -179,6 +182,7 @@
     el.startBtn.classList.remove('on');
     el.status.textContent = 'Stopped.';
     showIdle();
+    stopListeners.forEach((fn) => fn());
   }
 
   function gateLevel() {
@@ -208,12 +212,13 @@
       if (recent.length > 5) recent.shift();
       const fm = median(recent);
       lastStableFreq = fm;
-      showPitch(fm, now);
+      emit(showPitch(fm, now));
     } else {
       recent.length = 0;
       if (lastStableFreq !== null) showIdle();
       lastStableFreq = null;
       history.push({ t: now, cents: null });
+      emit(null);
     }
 
     trimHistory(now);
@@ -238,14 +243,14 @@
     } else {
       const rn = a.ragaNearest;
       const dir = rn.dev > 0 ? 'above' : 'below';
-      el.ragaWarn.textContent = `Not in this raga — nearest raga swar: ${SWARS[rn.index].name} (${Math.abs(rn.dev).toFixed(0)} cents ${dir})`;
+      el.ragaWarn.textContent = `Not in raag · nearest ${SWARS[rn.index].name} (${Math.abs(rn.dev).toFixed(0)}¢ ${dir})`;
     }
 
     const c = Math.max(-50, Math.min(50, smoothCents));
     el.needle.style.left = `${50 + c}%`;
     el.needle.className = 'meter-needle ' + (inTune ? 'good' : 'warn');
     const sign = smoothCents > 0 ? '+' : '';
-    el.cents.textContent = `${sign}${smoothCents.toFixed(0)}¢ ${inTune ? '✓ in tune' : smoothCents > 0 ? '↑ sharp (higher)' : '↓ flat (lower)'}`;
+    el.cents.textContent = `${sign}${smoothCents.toFixed(0)}¢ ${inTune ? '✓' : smoothCents > 0 ? '↑ sharp' : '↓ flat'}`;
     el.cents.className = 'val ' + (inTune ? 'good' : 'warn');
     el.freq.textContent = `${freq.toFixed(1)} Hz`;
     el.target.textContent = `${sw.targetFreq.toFixed(1)} Hz`;
@@ -254,6 +259,18 @@
     const pos = sw.octave * 12 + sw.index;
     document.querySelectorAll('.rung').forEach((r) => r.classList.toggle('active', +r.dataset.pos === pos));
     history.push({ t: now, cents: a.cents, inTune, inRaga: a.inRaga });
+    return { pos, index: sw.index, octave: sw.octave, dev: smoothCents, inTune, inRaga: a.inRaga };
+  }
+
+  // ---------- frames for other views (capture) ----------
+  const frameListeners = [], stopListeners = [];
+  function emit(p) {
+    if (!frameListeners.length || !audioCtx) return;
+    // Time of this frame on the AudioContext clock, as the player heard the clicks:
+    // centre of the analysis window, minus output + approximate input latency.
+    const lat = (audioCtx.outputLatency || audioCtx.baseLatency || 0) + 0.015;
+    const t = audioCtx.currentTime - analyser.fftSize / 2 / audioCtx.sampleRate - lat;
+    frameListeners.forEach((fn) => fn(t, p));
   }
 
 
@@ -297,6 +314,7 @@
     const cv = el.trace;
     const dpr = window.devicePixelRatio || 1;
     const w = cv.clientWidth, h = cv.clientHeight;
+    if (!w || !h) return; // tuner tab hidden
     if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) {
       cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr);
     }
@@ -320,10 +338,14 @@
         ctx.lineWidth = i === 0 ? 1.5 : 1;
         ctx.beginPath(); ctx.moveTo(left, yy); ctx.lineTo(w, yy); ctx.stroke();
         ctx.fillStyle = i === 0 ? '#ffc85a' : '#9aa4b8';
-        ctx.fillText(SWARS[i].deva, 8, yy);
+        const label = SWARS[i].deva.replace(/[\u0951\u0952]/g, '');
+        const lw = ctx.measureText(label).width;
+        ctx.fillText(label, 8, yy);
+        if (/[rgdn]/.test(SWARS[i].key)) ctx.fillRect(8, yy + 6, lw, 1.2);      // komal: line under
+        if (SWARS[i].key === 'M') ctx.fillRect(8 + lw / 2 - 0.6, yy - 13, 1.2, 5); // tivra: stroke above
         // saptak dots: below = mandra, above = taar
         if (o !== 0) {
-          const cx = 8 + ctx.measureText(SWARS[i].deva).width / 2;
+          const cx = 8 + lw / 2;
           const dy = o < 0 ? 9 : -10;
           ctx.beginPath(); ctx.arc(cx, yy + dy, 1.8, 0, Math.PI * 2); ctx.fill();
         }
@@ -345,6 +367,30 @@
 
   function idleDraw() { if (!running) { drawTrace(performance.now()); } }
   window.addEventListener('resize', idleDraw);
+
+  // ---------- tabs ----------
+  document.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach((x) => x.classList.toggle('active', x === b));
+    document.querySelectorAll('.panel').forEach((p) => { p.hidden = p.id !== 'panel-' + b.dataset.tab; });
+    try { localStorage.setItem('swarDarpan.tab', b.dataset.tab); } catch {}
+    idleDraw();
+  }));
+  try { const t = localStorage.getItem('swarDarpan.tab'); if (t) document.querySelector(`.tab[data-tab="${t}"]`)?.click(); } catch {}
+
+  // ---------- API for capture-ui.js ----------
+  window.SD = {
+    start: () => (running ? Promise.resolve(true) : start()),
+    isRunning: () => running,
+    ctx: () => audioCtx,
+    onFrame: (fn) => frameListeners.push(fn),
+    onStop: (fn) => stopListeners.push(fn),
+    swarHTML,
+    setStatus: (t) => { el.status.textContent = t; },
+    describe: () => {
+      const r = RAGAS.find((x) => x.id === settings.raga);
+      return `Raag ${r ? r.name : ''} · Sa = ${WEST[settings.saNote]} (bansuri)`;
+    },
+  };
 
   refresh();
   showIdle();

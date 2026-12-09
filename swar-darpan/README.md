@@ -9,6 +9,9 @@ many cents sharp (higher) or flat (lower) you are.
 - Click swar chips to build a custom raga.
 - "Set from my Sa" calibrates for a flute that is slightly sharp/flat.
 - Equal-tempered or just-intonation swar positions.
+- **Capture notes** tab: pick a taal, tempo and starting matra, press Record; after a 4-beat
+  count-in (metronome clicks optional) the notes you play are written into the matras, with
+  vibhag marks (X 2 0 3). 1, 2 or 4 notes per matra; – rest, : held. Copy or download as text.
 
 ## Run locally
 Microphone access needs `localhost` or HTTPS. From the `avartan-site` folder:

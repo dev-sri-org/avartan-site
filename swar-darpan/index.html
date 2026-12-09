@@ -11,7 +11,7 @@
 </head>
 <body>
   <header>
-    <h1>Swar Darpan <span class="deva">स्वर दर्पण</span> <span class="sub">bansuri swar &amp; raag tuner</span></h1>
+    <h1>Swar Darpan <span class="deva">स्वर दर्पण</span> <span class="sub">bansuri swar &amp; raag tuner · capture notes in taal</span></h1>
     <a class="home" href="../index.html">← Avartan</a>
   </header>
 
@@ -67,6 +67,12 @@
       <button id="startBtn" class="primary">🎤 Start listening</button>
       <div id="status" class="status">Choose your flute scale and raga, then press Start.</div>
 
+      <div class="tabs" role="tablist">
+        <button class="tab active" role="tab" data-tab="tuner">🎯 Tuner</button>
+        <button class="tab" role="tab" data-tab="capture">📝 Capture notes</button>
+      </div>
+
+      <div id="panel-tuner" class="panel">
       <div class="swar-box">
         <div id="swarDeva" class="swar-deva">–</div>
         <div id="swarName" class="swar-name">&nbsp;</div>
@@ -93,6 +99,38 @@
       <div id="chips" class="chips"></div>
 
       <canvas id="trace" width="900" height="320"></canvas>
+      </div>
+
+      <div id="panel-capture" class="panel" hidden>
+        <div class="cap-settings">
+          <div class="field"><label for="capTaal">Taal</label><select id="capTaal"></select></div>
+          <div class="field"><label for="capBpm">Tempo: <span id="capBpmVal">80</span> BPM</label>
+            <input type="range" id="capBpm" min="20" max="320" step="1" value="80" /></div>
+          <div class="field"><label for="capStart">Start on matra</label><select id="capStart"></select></div>
+          <div class="field"><label for="capSub">Notes per matra</label>
+            <select id="capSub"><option value="1">1 (thah)</option><option value="2">up to 2 (dugun)</option><option value="4">up to 4 (chaugun)</option></select></div>
+          <div class="field"><label for="capScript">Notation</label>
+            <select id="capScript"><option value="hi">Hindi सा रे ग</option><option value="en">English S R G</option></select></div>
+          <div class="field check"><label><input type="checkbox" id="capClick" checked /> Metronome clicks</label></div>
+        </div>
+
+        <div class="cap-live">
+          <button id="capRec" class="primary rec">● Record</button>
+          <div class="cap-now">
+            <div id="capBeat" class="cap-beat">–</div>
+            <div id="capSwar" class="cap-swar">–</div>
+          </div>
+        </div>
+
+        <div id="capGrid" class="cap-grid"></div>
+        <p class="hint center">– rest · : previous note held · notes joined by an arc share one matra.
+          Headphones help: the clicks can leak into the mic.</p>
+        <div class="cap-actions">
+          <button id="capCopy" class="secondary">Copy as text</button>
+          <button id="capSave" class="secondary">Download .txt</button>
+          <button id="capClear" class="secondary">Clear</button>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -102,6 +140,8 @@
 
   <script src="pitch.js"></script>
   <script src="music.js"></script>
+  <script src="capture.js"></script>
   <script src="app.js"></script>
+  <script src="capture-ui.js"></script>
 </body>
 </html>
