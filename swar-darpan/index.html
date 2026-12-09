@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1320" />
+  <title>Swar Darpan — Bansuri Swar &amp; Raag Tuner</title>
+  <link rel="icon" href="../icon-128.png" />
+  <meta name="description" content="Listen to your bansuri and see the swar (Sa Re Ga Ma…) for your flute's scale and chosen raga, with how sharp or flat you are." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Swar Darpan <span class="deva">स्वर दर्पण</span> <span class="sub">bansuri swar &amp; raag tuner</span></h1>
+    <a class="home" href="../index.html">← Avartan</a>
+  </header>
+
+  <main>
+    <section class="controls card">
+      <div class="field wide">
+        <label for="saNote">Bansuri scale (Sa)</label>
+        <div class="row">
+          <select id="saNote"></select>
+          <select id="saOctave" title="Octave of Sa">
+            <option value="3">3 (very low)</option>
+            <option value="4">4 (bass / medium)</option>
+            <option value="5">5 (high / small)</option>
+          </select>
+        </div>
+        <small id="saHz" class="hint"></small>
+      </div>
+
+      <div class="field wide">
+        <label for="raga">Raga</label>
+        <select id="raga"></select>
+        <small id="ragaInfo" class="hint"></small>
+      </div>
+
+      <div class="field wide">
+        <label for="tuning">Swar positions</label>
+        <select id="tuning">
+          <option value="et">Equal tempered (harmonium / tanpura apps)</option>
+          <option value="just">Just intonation (natural ratios)</option>
+        </select>
+      </div>
+
+      <div class="field wide">
+        <label for="fineTune">Flute fine-tune: <span id="fineTuneVal">0</span> cents</label>
+        <div class="row">
+          <input type="range" id="fineTune" min="-100" max="100" step="1" value="0" />
+          <button id="calibrate" class="secondary" title="Play your Sa steadily, then click">Set from my Sa</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="tolerance">In-tune window: ±<span id="toleranceVal">10</span> cents</label>
+        <input type="range" id="tolerance" min="3" max="30" step="1" value="10" />
+      </div>
+
+      <div class="field">
+        <label for="sensitivity">Mic sensitivity</label>
+        <input type="range" id="sensitivity" min="1" max="100" step="1" value="60" />
+      </div>
+    </section>
+
+    <section class="display card">
+      <button id="startBtn" class="primary">🎤 Start listening</button>
+      <div id="status" class="status">Choose your flute scale and raga, then press Start.</div>
+
+      <div class="swar-box">
+        <div id="swarDeva" class="swar-deva">–</div>
+        <div id="swarName" class="swar-name">&nbsp;</div>
+        <div id="saptak" class="saptak">&nbsp;</div>
+        <div id="ragaWarn" class="raga-warn"></div>
+      </div>
+
+      <div class="meter" aria-label="Tuning meter">
+        <div class="meter-zone" id="meterZone"></div>
+        <div class="meter-center"></div>
+        <div class="meter-needle" id="needle"></div>
+        <div class="meter-labels"><span>-50</span><span>flat</span><span>0</span><span>sharp</span><span>+50</span></div>
+      </div>
+      <div class="readout">
+        <div><span class="lbl">Deviation</span><span id="cents" class="val">–</span></div>
+        <div><span class="lbl">Frequency</span><span id="freq" class="val">–</span></div>
+        <div><span class="lbl">Target</span><span id="target" class="val">–</span></div>
+      </div>
+
+      <div class="section-title">Bansuri range — mandra Pa to taar Pa (raag swars)</div>
+      <div id="ladder" class="ladder"></div>
+
+      <div class="section-title">Raag swars — click to add / remove (custom)</div>
+      <div id="chips" class="chips"></div>
+
+      <canvas id="trace" width="900" height="320"></canvas>
+    </section>
+  </main>
+
+  <footer>
+    Works best in Chrome / Edge / Safari with headphones off and a quiet room. Audio never leaves your device.
+  </footer>
+
+  <script src="pitch.js"></script>
+  <script src="music.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
